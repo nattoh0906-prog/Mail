@@ -81,7 +81,7 @@ BRANDS = {
     "イープラス": (["イープラス", "eplus", r"re:(?<![a-z0-9])e\+"], ["eplus.co.jp", "eplus.jp"]),
     "ソフトバンク": (["softbank", "ソフトバンク"], ["softbank.jp", "softbank.ne.jp", "softbank.co.jp"]),
     "メルカリ": (["mercari", "メルカリ"], ["mercari.com", "mercari.jp", "merpay.com"]),
-    "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp"]),
+    "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp", "ts3card.com"]),
     "VISA": (["visa"], ["visa.co.jp", "visa.com"]),
     "イオン": (["イオンカード", "イオン銀行", "aeon"], ["aeon.co.jp", "aeonbank.co.jp", "aeon.com", "aeonfinancial.co.jp"]),
     "エポス": (["エポス", "epos"], ["eposcard.co.jp", "0101.co.jp"]),
@@ -172,7 +172,7 @@ PHISHING_PHRASES = [
     r"\d+万円.{0,6}(受取|受け取|支援|振込|入金|進呈)",
     r"(セフレ|人妻|エロ|写メ|出会い|大人の関係|恋人.{0,4}見つか)",
     r"(副業|在宅.{0,4}(求人|ワーク)|稼げ)",
-    r"(当サイト|受給申請|ご入金(処理)?を受け付け)",
+    r"(受給申請|ご入金(処理)?を受け付け)",
 ]
 
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.gd",
@@ -425,7 +425,8 @@ def spam_score(msg):
     name, addr = email.utils.parseaddr(from_raw)
     from_domain = domain_of(addr)
     name_l = normalize(name)
-    subject_l = normalize(subject)
+    # 「Amazonギフト券が当たる」のような景品の話は、なりすましとは見なさない
+    subject_l = re.sub(r"(amazon|アマゾン|apple|googleplay|itunes)(ギフト|gift)", "", normalize(subject))
 
     # 1. サーバーが既に迷惑メール判定している
     if (msg.get("X-Spam-Flag", "").strip().upper() == "YES"

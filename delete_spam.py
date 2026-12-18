@@ -468,8 +468,9 @@ def spam_score(msg):
     raw_local = addr.rsplit("@", 1)[0] if "@" in addr else ""
     mixed_case = (sum(c.isupper() for c in raw_local) >= 2 and sum(c.islower() for c in raw_local) >= 2
                   and any(c.isdigit() for c in raw_local) and len(raw_local) >= 10)
-    if (len(lp) >= 10 and digits >= 3 and letters >= 4 and flips >= 3) \
-            or re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", lp) or mixed_case:
+    rewritten = "_at_" in local  # 転送サービスが書き換えたアドレス（no_reply_at_example_co_jp_xxxx）
+    if not rewritten and ((len(lp) >= 10 and digits >= 3 and letters >= 4 and flips >= 3)
+                          or re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", lp) or mixed_case):
         score += 2
         reasons.append("でたらめな文字列のアドレス")
 

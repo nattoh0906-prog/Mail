@@ -23,7 +23,7 @@ on:
         required: false
         default: ""
       days:
-        description: "直近何日分を調べるか"
+        description: "直近何日分を調べるか（0 = 全期間）"
         required: false
         default: "365"
 

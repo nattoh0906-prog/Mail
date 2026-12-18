@@ -616,7 +616,7 @@ def fetch(conn, uids, items, batch=100):
 
 def search(conn, args):
     criteria = []
-    if args.days is not None:
+    if args.days:  # 0 は「全期間」
         since = datetime.date.today() - datetime.timedelta(days=args.days)
         criteria += ["SINCE", since.strftime("%d-%b-%Y")]
     if args.older_than is not None:
@@ -798,7 +798,7 @@ def main(argv=None, conn_factory=None):
                    help="対象フォルダ（複数指定可）。省略時: --subject/--detect は受信箱、それ以外は迷惑メールフォルダ")
     p.add_argument("--all-folders", action="store_true",
                    help="ゴミ箱・送信済み・下書き・迷惑メール以外の全フォルダを対象にする")
-    p.add_argument("--days", type=int, metavar="日数", help="直近この日数に届いたメールだけを対象にする")
+    p.add_argument("--days", type=int, metavar="日数", help="直近この日数に届いたメールだけを対象にする（0 なら全期間）")
     p.add_argument("--older-than", type=int, metavar="日数", help="この日数より前に届いたメールだけを対象にする")
     p.add_argument("--threshold", type=int, default=4,
                    help="--detect で迷惑メールとみなす点数（既定 4。上げるほど慎重）")

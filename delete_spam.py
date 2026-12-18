@@ -549,6 +549,15 @@ def apply_action(conn, raw_folder, uids, move_to):
     return done
 
 
+def clean_credential(text: str) -> str:
+    """iPhone の自動変換で入りがちな文字を直す（“ ” → "、‘ ’ → '、前後の空白、全体を囲む引用符）。"""
+    text = (text or "").strip()
+    text = text.translate(str.maketrans({"“": '"', "”": '"', "„": '"', "‘": "'", "’": "'", "\u3000": " "}))
+    if len(text) >= 2 and text[0] == text[-1] and text[0] in "\"'":
+        text = text[1:-1]
+    return text.strip()
+
+
 def connect(host, port, conn_factory=None):
     """IMAP サーバーに暗号化して接続する。つながらなければ古い暗号方式でもう一度試す。"""
     if conn_factory:
@@ -683,6 +692,7 @@ def main(argv=None, conn_factory=None):
             write_json(args.json, args.provider, {}, error=code, detail=detail)
         return 1
 
+    user, password = clean_credential(user), clean_credential(password)
     try:
         conn = connect(host, port, conn_factory)
     except (OSError, imaplib.IMAP4.error) as e:
@@ -696,6 +706,9 @@ def main(argv=None, conn_factory=None):
             print(f"ログインに失敗しました: {e}")
             print(f"メールアドレスとパスワードを確認してください。パスワード: {pw_hint}")
             return fail("login_failed", str(e))
+        except UnicodeEncodeError:
+            print("ユーザー名かパスワードに、全角文字などメールサーバーに送れない文字が入っています。")
+            return fail("bad_characters", "non-ASCII character in user name or password")
 
         folders = list_folders(conn)
         if args.list_folders:

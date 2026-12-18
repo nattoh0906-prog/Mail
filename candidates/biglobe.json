@@ -1,20 +1,7 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-18T17:29:25+00:00",
+ "checked_at": "2026-12-18T17:30:18+00:00",
  "items": [
-  {
-   "uid": "92432",
-   "folder": "INBOX",
-   "date": "2026-12-02T05:44:50+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "「ロケットナウサービス利用規約」 等改訂のお知らせ",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "でたらめな文字列のアドレス"
-   ]
-  },
   {
    "uid": "92412",
    "folder": "INBOX",
@@ -42,19 +29,6 @@
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「還付」など 1 種類）",
     "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "92161",
-   "folder": "INBOX",
-   "date": "2026-11-21T08:46:59+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【最大2,000円OFF】 ４日限定で、ハズレなしのご褒美くじ♪",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "でたらめな文字列のアドレス"
    ]
   }
  ]

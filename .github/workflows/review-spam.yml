@@ -16,7 +16,7 @@ on:
       action:
         description: "list = 候補を調べる / delete = UID を指定して削除"
         type: choice
-        options: [list, delete]
+        options: [list, delete, debug]
         default: list
       uids:
         description: "delete のとき：削除する UID（カンマ区切り）"
@@ -66,8 +66,11 @@ jobs:
       - name: 選んだメールを削除
         if: steps.check.outputs.skip != 'true' && env.ACTION == 'delete'
         run: python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
+      - name: 全メールの点数を表示（調整用）
+        if: steps.check.outputs.skip != 'true' && env.ACTION == 'debug'
+        run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 300
       - name: 迷惑メールの候補を調べる
-        if: steps.check.outputs.skip != 'true'
+        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug'
         run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"
       - name: 未登録であることを記録
         if: steps.check.outputs.skip == 'true'

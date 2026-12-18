@@ -1,35 +1,124 @@
 #!/usr/bin/env python3
-"""BIGLOBE メールの迷惑メールフォルダを IMAP で確認・削除するスクリプト。
+"""迷惑メールを IMAP で探して、確認してから削除（または移動）するスクリプト。
 
 Python 3.8 以上の標準ライブラリだけで動きます（追加インストール不要）。
 
-使い方:
-    python3 delete_spam.py --list-folders      # フォルダ一覧を表示
-    python3 delete_spam.py                     # 迷惑メールを一覧表示（削除しない）
-    python3 delete_spam.py --delete            # 確認してから削除
-    python3 delete_spam.py --delete --older-than 7   # 7日より前の分だけ削除
+主な使い方:
+  # BIGLOBE: 件名に [spam] が付いたメールを探す（受信箱）
+  python3 delete_spam.py --subject "[spam]"
+  python3 delete_spam.py --subject "[spam]" --delete
+
+  # iPhone 標準メールで使っているアカウント（例: iCloud）から迷惑メールらしいものを探す
+  python3 delete_spam.py --provider icloud --detect
+  python3 delete_spam.py --provider icloud --detect --move-to junk
+
+  # 迷惑メールフォルダの中身を確認・削除
+  python3 delete_spam.py
+  python3 delete_spam.py --delete
+
+  # フォルダ一覧
+  python3 delete_spam.py --list-folders
+
+--delete や --move-to を付けない限り、何も変更しません（一覧表示のみ）。
 """
 
 import argparse
 import base64
 import datetime
 import email
+import email.utils
 import getpass
 import imaplib
+import ipaddress
 import os
 import re
 import sys
-from email.header import decode_header, make_header
+from email.header import decode_header
+from urllib.parse import urlparse
 
-IMAP_HOST = "imap.biglobe.ne.jp"
-IMAP_PORT = 993
+# ---------------------------------------------------------------------------
+# メールサービスごとの接続先
+# ---------------------------------------------------------------------------
+PROVIDERS = {
+    "biglobe": ("imap.biglobe.ne.jp", 993,
+                "メールパスワード（BIGLOBE ID のパスワードとは別の場合あり）"),
+    "icloud": ("imap.mail.me.com", 993,
+               "App 用パスワード（https://account.apple.com で作成。Apple アカウントの通常パスワードは使えません）"),
+    "gmail": ("imap.gmail.com", 993,
+              "アプリ パスワード（Google アカウントの 2 段階認証を有効にして作成）"),
+    "yahoo": ("imap.mail.yahoo.co.jp", 993,
+              "Yahoo! JAPAN のパスワード（メール設定で IMAP を有効にしておく）"),
+}
 
 # 自動判定で迷惑メールフォルダとみなす名前（大文字小文字は無視）
-SPAM_FOLDER_HINTS = ["迷惑メール", "迷惑", "spam", "junk", "bulk"]
+SPAM_FOLDER_HINTS = ["迷惑メール", "迷惑", "junk", "spam", "bulk"]
+# --all-folders のときに対象外にするフォルダ
+SKIP_FOLDER_FLAGS = ["\\trash", "\\sent", "\\drafts", "\\noselect", "\\nonexistent"]
+SKIP_FOLDER_HINTS = ["ゴミ箱", "削除済み", "送信済み", "下書き", "trash", "deleted", "sent", "draft"]
+
+# ---------------------------------------------------------------------------
+# 迷惑メール判定のルール
+# ---------------------------------------------------------------------------
+# 名前によく使われるブランド → 本物が使うドメイン
+BRANDS = {
+    "Amazon": (["amazon", "アマゾン"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
+    "楽天": (["楽天", "rakuten"], ["rakuten.co.jp", "rakuten.com", "rakuten-card.co.jp",
+                                   "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp"]),
+    "Apple": (["apple", "icloud", "アップル"], ["apple.com", "icloud.com", "me.com"]),
+    "三井住友": (["三井住友", "smbc", "vpass"], ["smbc.co.jp", "smbc-card.com", "vpass.ne.jp",
+                                              "smbc-fs.co.jp", "smbc-gp.co.jp"]),
+    "三菱UFJ": (["三菱ufj", "mufg"], ["mufg.jp", "bk.mufg.jp", "cr.mufg.jp"]),
+    "ゆうちょ": (["ゆうちょ", "japan post bank"], ["jp-bank.japanpost.jp", "jp-bank.jp"]),
+    "日本郵便": (["日本郵便", "japan post"], ["japanpost.jp", "post.japanpost.jp"]),
+    "PayPay": (["paypay"], ["paypay.ne.jp", "paypay-card.co.jp", "paypay-bank.co.jp", "mail.paypay.ne.jp"]),
+    "au": (["au pay", "aupay", "auかんたん", "kddi"], ["au.com", "kddi.com", "auone.jp", "aupay.auone.jp"]),
+    "ドコモ": (["docomo", "ドコモ"], ["docomo.ne.jp", "nttdocomo.co.jp", "smt.docomo.ne.jp"]),
+    "ソフトバンク": (["softbank", "ソフトバンク"], ["softbank.jp", "softbank.ne.jp", "softbank.co.jp"]),
+    "メルカリ": (["mercari", "メルカリ"], ["mercari.com", "mercari.jp", "merpay.com"]),
+    "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp"]),
+    "VISA": (["visa"], ["visa.co.jp", "visa.com"]),
+    "イオン": (["イオンカード", "aeon"], ["aeon.co.jp", "aeonbank.co.jp", "aeon.com", "aeonfinancial.co.jp"]),
+    "エポス": (["エポス", "epos"], ["eposcard.co.jp", "0101.co.jp"]),
+    "セゾン": (["セゾン", "saison"], ["saisoncard.co.jp", "saison.co.jp"]),
+    "国税庁": (["国税庁", "e-tax", "税務署"], ["nta.go.jp", "e-tax.nta.go.jp"]),
+    "ETC": (["etc利用", "etcサービス", "etc利用照会"], ["etc-meisai.jp", "go-etc.jp", "w-nexco.co.jp",
+                                                       "c-nexco.co.jp", "e-nexco.co.jp"]),
+    "えきねっと": (["えきねっと", "eki-net", "jr東日本"], ["eki-net.com", "jreast.co.jp"]),
+    "ヤマト運輸": (["ヤマト運輸", "クロネコ"], ["kuronekoyamato.co.jp", "yamato-hd.co.jp"]),
+    "佐川急便": (["佐川急便", "sagawa"], ["sagawa-exp.co.jp"]),
+    "Microsoft": (["microsoft", "マイクロソフト", "outlook"], ["microsoft.com", "outlook.com",
+                                                              "accountprotection.microsoft.com"]),
+    "Netflix": (["netflix", "ネットフリックス"], ["netflix.com"]),
+    "BIGLOBE": (["biglobe", "ビッグローブ"], ["biglobe.ne.jp", "biglobe.co.jp"]),
+}
+
+# 件名・本文によくある「あおり文句」
+PHISHING_PHRASES = [
+    r"アカウント.{0,6}(停止|ロック|制限|凍結|無効)",
+    r"(ご)?利用.{0,4}(停止|制限)",
+    r"本人確認",
+    r"(お)?支払い?(情報|方法).{0,8}(更新|確認|変更)",
+    r"(異常|不審|不正).{0,4}(ログイン|アクセス|利用)",
+    r"(緊急|至急|重要なお知らせ)",
+    r"\d+\s*時間以内",
+    r"(未払い|未納|滞納)",
+    r"(当選|高額|無料プレゼント|ポイント.{0,4}失効)",
+    r"(確認|認証)が必要",
+    r"(セキュリティ|安全).{0,6}(警告|強化)",
+    r"(お荷物|配達).{0,10}(不在|お届けでき|保管)",
+    r"(返金|還付)",
+]
+
+SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.gd",
+              "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
+SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
+                   "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq"}
+
+URL_RE = re.compile(r"https?://[^\s\"'<>()\[\]]+", re.I)
 
 
 # ---------------------------------------------------------------------------
-# IMAP のフォルダ名は「修正 UTF-7」(RFC 3501) で表されるので変換関数を用意する
+# IMAP のフォルダ名は「修正 UTF-7」(RFC 3501) なので変換関数を用意する
 # ---------------------------------------------------------------------------
 def imap_utf7_decode(name: str) -> str:
     out, i = [], 0
@@ -37,7 +126,7 @@ def imap_utf7_decode(name: str) -> str:
         c = name[i]
         if c == "&":
             j = name.index("-", i)
-            chunk = name[i + 1 : j]
+            chunk = name[i + 1:j]
             if chunk == "":
                 out.append("&")
             else:
@@ -81,7 +170,9 @@ def list_folders(conn):
     for raw in data:
         if raw is None:
             continue
-        line = raw.decode("ascii", "replace") if isinstance(raw, bytes) else str(raw)
+        if isinstance(raw, tuple):  # 名前がリテラルで返ってきた場合
+            raw = raw[0] + b'"' + raw[1].replace(b'"', b'\\"') + b'"'
+        line = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw)
         m = LIST_RE.match(line)
         if not m:
             continue
@@ -93,123 +184,425 @@ def list_folders(conn):
 
 
 def find_spam_folder(folders):
-    # 1. サーバーが \Junk 属性を付けているフォルダを優先
-    for flags, raw in folders:
+    for flags, raw in folders:  # サーバーが \Junk 属性を付けているフォルダを優先
         if "\\junk" in flags.lower():
             return raw
-    # 2. 名前で推測
     for hint in SPAM_FOLDER_HINTS:
         for _flags, raw in folders:
-            if hint.lower() in imap_utf7_decode(raw).lower():
+            if hint in imap_utf7_decode(raw).lower():
                 return raw
     return None
 
 
-def decode_str(value) -> str:
-    if not value:
-        return ""
-    try:
-        return str(make_header(decode_header(value)))
-    except Exception:
-        return str(value)
+def normal_folders(folders):
+    result = []
+    for flags, raw in folders:
+        fl = flags.lower()
+        name = imap_utf7_decode(raw).lower()
+        if any(f in fl for f in SKIP_FOLDER_FLAGS) or "\\junk" in fl:
+            continue
+        if any(h in name for h in SKIP_FOLDER_HINTS + SPAM_FOLDER_HINTS):
+            continue
+        result.append(raw)
+    return result
 
 
 def quote(raw_name: str) -> str:
     return '"' + raw_name.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def main():
-    p = argparse.ArgumentParser(description="BIGLOBE の迷惑メールを確認・削除します")
-    p.add_argument("--user", default=os.environ.get("BIGLOBE_USER"),
-                   help="メールアドレス（環境変数 BIGLOBE_USER でも可）")
-    p.add_argument("--folder", help="対象フォルダ名（省略時は自動判定）")
-    p.add_argument("--list-folders", action="store_true", help="フォルダ一覧を表示して終了")
-    p.add_argument("--delete", action="store_true", help="実際に削除する（指定しなければ一覧表示のみ）")
-    p.add_argument("--older-than", type=int, metavar="日数",
-                   help="指定した日数より前に届いたメールだけを対象にする")
-    p.add_argument("--yes", action="store_true", help="削除前の確認を省略する")
-    p.add_argument("--show", type=int, default=30, help="一覧に表示する最大件数（既定 30）")
-    args = p.parse_args()
+# ---------------------------------------------------------------------------
+# メールの中身を扱う関数
+# ---------------------------------------------------------------------------
+def decode_str(value) -> str:
+    if not value:
+        return ""
+    try:
+        parts = decode_header(value)
+    except Exception:
+        return str(value)
+    out = []
+    for text, cs in parts:
+        if isinstance(text, str):
+            out.append(text)
+            continue
+        # cs が None / unknown-8bit のときは、エンコードされずに日本語がそのまま入ったヘッダー
+        tried = [cs] if cs and cs != "unknown-8bit" else []
+        for c in tried + ["utf-8", "iso-2022-jp", "shift_jis", "euc-jp"]:
+            try:
+                out.append(text.decode(c))
+                break
+            except (LookupError, UnicodeDecodeError):
+                continue
+        else:
+            out.append(text.decode("utf-8", "replace"))
+    return "".join(out)
 
+
+def domain_of(addr: str) -> str:
+    return addr.rsplit("@", 1)[-1].lower().strip(" >.") if "@" in addr else ""
+
+
+def domain_matches(domain: str, legit) -> bool:
+    return any(domain == d or domain.endswith("." + d) for d in legit)
+
+
+def tld_of(host: str) -> str:
+    return host.rsplit(".", 1)[-1].lower() if "." in host else ""
+
+
+def body_text(msg) -> str:
+    texts = []
+    for part in msg.walk():
+        if part.get_content_maintype() != "text":
+            continue
+        try:
+            payload = part.get_payload(decode=True) or b""
+        except Exception:
+            continue
+        charset = part.get_content_charset() or "utf-8"
+        for cs in (charset, "utf-8", "iso-2022-jp", "shift_jis", "euc-jp"):
+            try:
+                texts.append(payload.decode(cs))
+                break
+            except (LookupError, UnicodeDecodeError):
+                continue
+        else:
+            texts.append(payload.decode("utf-8", "replace"))
+    return "\n".join(texts)
+
+
+def link_hosts(text: str):
+    hosts = set()
+    for url in URL_RE.findall(text):
+        try:
+            host = (urlparse(url).hostname or "").lower()
+        except ValueError:
+            continue
+        if host:
+            hosts.add(host)
+    return hosts
+
+
+def is_ip(host: str) -> bool:
+    try:
+        ipaddress.ip_address(host)
+        return True
+    except ValueError:
+        return False
+
+
+def spam_score(msg):
+    """迷惑メールらしさを点数にする。(点数, 理由のリスト) を返す。"""
+    score, reasons = 0, []
+    subject = decode_str(msg.get("Subject"))
+    from_raw = decode_str(msg.get("From"))
+    name, addr = email.utils.parseaddr(from_raw)
+    from_domain = domain_of(addr)
+    name_l = name.lower()
+    subject_l = subject.lower()
+
+    # 1. サーバーが既に迷惑メール判定している
+    if (msg.get("X-Spam-Flag", "").strip().upper() == "YES"
+            or re.search(r"\[(spam|meiwaku|迷惑)", subject_l)):
+        score += 5
+        reasons.append("サーバーが迷惑メールと判定済み")
+
+    # 2. 送信元の認証失敗（なりすまし）
+    auth = " ".join(str(v) for v in (msg.get_all("Authentication-Results") or [])).lower()
+    rspf = " ".join(str(v).strip() for v in (msg.get_all("Received-SPF") or [])).lower()
+    if "dmarc=fail" in auth:
+        score += 3
+        reasons.append("送信元の認証に失敗（DMARC）")
+    elif re.search(r"spf=(fail|softfail)", auth) \
+            or re.match(r"(fail|softfail)", rspf) or "dkim=fail" in auth:
+        score += 2
+        reasons.append("送信元の認証に失敗（SPF/DKIM）")
+
+    # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
+    for brand, (keywords, legit) in BRANDS.items():
+        in_name = any(k in name_l for k in keywords)
+        in_subject = any(k in subject_l for k in keywords)
+        if not (in_name or in_subject):
+            continue
+        if from_domain and domain_matches(from_domain, legit):
+            continue
+        if in_name:
+            score += 4
+            reasons.append(f"「{brand}」を名乗っているが送信元が {from_domain or '不明'}")
+        else:
+            score += 2
+            reasons.append(f"件名に「{brand}」があるが送信元が {from_domain or '不明'}")
+        break
+
+    # 4. 表示名にメールアドレスが入っていて、実際のアドレスと違う
+    m = re.search(r"[\w.+-]+@([\w-]+\.[\w.-]+)", name)
+    if m and m.group(1).lower() != from_domain:
+        score += 2
+        reasons.append("表示名のアドレスと実際の送信元が違う")
+
+    # 5. 返信先が送信元と別ドメイン
+    _rn, reply_addr = email.utils.parseaddr(decode_str(msg.get("Reply-To")))
+    reply_domain = domain_of(reply_addr)
+    if reply_domain and from_domain and reply_domain != from_domain \
+            and not reply_domain.endswith("." + from_domain) \
+            and not from_domain.endswith("." + reply_domain):
+        score += 1
+        reasons.append(f"返信先が別ドメイン（{reply_domain}）")
+
+    # 6. あおり文句
+    text = body_text(msg)
+    haystack = subject + "\n" + text[:5000]
+    hits = [p for p in PHISHING_PHRASES if re.search(p, haystack)]
+    if hits:
+        pts = min(len(hits), 3)
+        score += pts
+        sample = re.search(hits[0], haystack).group(0)
+        reasons.append(f"あおり文句（「{sample}」など {len(hits)} 種類）")
+
+    # 7. リンク先
+    hosts = link_hosts(text)
+    if any(is_ip(h) for h in hosts):
+        score += 2
+        reasons.append("IP アドレス直のリンク")
+    if hosts & SHORTENERS:
+        score += 1
+        reasons.append("短縮 URL のリンク")
+    bad_tld = {h for h in hosts | ({from_domain} if from_domain else set())
+               if tld_of(h) in SUSPICIOUS_TLDS}
+    if bad_tld:
+        score += 2
+        reasons.append(f"怪しいドメイン（{', '.join(sorted(bad_tld)[:3])}）")
+
+    return score, reasons
+
+
+# ---------------------------------------------------------------------------
+# IMAP 操作
+# ---------------------------------------------------------------------------
+UID_RE = re.compile(rb"UID (\d+)")
+
+
+def fetch(conn, uids, items, batch=100):
+    """uid → 取得したバイト列 の辞書を返す。"""
+    result = {}
+    for i in range(0, len(uids), batch):
+        chunk = b",".join(uids[i:i + batch]).decode()
+        typ, data = conn.uid("FETCH", chunk, f"(UID {items})")
+        if typ != "OK":
+            continue
+        for part in data:
+            if isinstance(part, tuple):
+                m = UID_RE.search(part[0])
+                if m:
+                    result[m.group(1)] = part[1]
+    return result
+
+
+def search(conn, args):
+    criteria = []
+    if args.days is not None:
+        since = datetime.date.today() - datetime.timedelta(days=args.days)
+        criteria += ["SINCE", since.strftime("%d-%b-%Y")]
+    if args.older_than is not None:
+        before = datetime.date.today() - datetime.timedelta(days=args.older_than)
+        criteria += ["BEFORE", before.strftime("%d-%b-%Y")]
+    typ, data = conn.uid("SEARCH", None, *(criteria or ["ALL"]))
+    return data[0].split() if typ == "OK" and data and data[0] else []
+
+
+def summarize(msg):
+    return (decode_str(msg.get("Date")), decode_str(msg.get("From")), decode_str(msg.get("Subject")))
+
+
+def scan_folder(conn, raw_folder, mode, args):
+    """対象メールを探して [(uid, (日付, 差出人, 件名), 理由)] を返す。"""
+    typ, _ = conn.select(quote(raw_folder), readonly=True)
+    if typ != "OK":
+        print(f"  フォルダ「{imap_utf7_decode(raw_folder)}」を開けませんでした。")
+        return []
+    uids = search(conn, args)
+    if not uids:
+        return []
+
+    found = []
+    if mode == "folder":
+        data = fetch(conn, uids, "BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE)]")
+        for uid in uids:
+            if uid in data:
+                found.append((uid, summarize(email.message_from_bytes(data[uid])), []))
+    elif mode == "subject":
+        needle = args.subject.lower()
+        data = fetch(conn, uids, "BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE)]")
+        for uid in uids:
+            if uid not in data:
+                continue
+            msg = email.message_from_bytes(data[uid])
+            if needle in decode_str(msg.get("Subject")).lower():
+                found.append((uid, summarize(msg), []))
+    elif mode == "detect":
+        print(f"  {len(uids)} 件を調べています...")
+        data = fetch(conn, uids, "BODY.PEEK[]<0.60000>", batch=50)
+        for uid in uids:
+            if uid not in data:
+                continue
+            msg = email.message_from_bytes(data[uid])
+            score, reasons = spam_score(msg)
+            if score >= args.threshold:
+                found.append((uid, summarize(msg), [f"{score}点"] + reasons))
+    return found
+
+
+def apply_action(conn, raw_folder, uids, move_to):
+    typ, _ = conn.select(quote(raw_folder), readonly=False)
+    if typ != "OK":
+        print(f"  フォルダ「{imap_utf7_decode(raw_folder)}」を開けませんでした。")
+        return 0
+    done = 0
+    for i in range(0, len(uids), 200):
+        batch = b",".join(uids[i:i + 200]).decode()
+        if move_to:
+            typ, _ = conn.uid("COPY", batch, quote(move_to))
+            if typ != "OK":
+                print("  移動先へのコピーに失敗したため、このまとまりは削除しませんでした。")
+                continue
+        conn.uid("STORE", batch, "+FLAGS.SILENT", r"(\Deleted)")
+        done += len(uids[i:i + 200])
+    conn.expunge()
+    return done
+
+
+def main(argv=None, conn_factory=None):
+    p = argparse.ArgumentParser(description="迷惑メールを探して、確認してから削除・移動します")
+    p.add_argument("--provider", choices=sorted(PROVIDERS), default="biglobe",
+                   help="メールサービス（既定: biglobe）")
+    p.add_argument("--host", help="IMAP サーバー名を直接指定（--provider より優先）")
+    p.add_argument("--user", default=os.environ.get("MAIL_USER"),
+                   help="メールアドレス（環境変数 MAIL_USER でも可）")
+
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--list-folders", action="store_true", help="フォルダ一覧を表示して終了")
+    mode.add_argument("--subject", metavar="文字列",
+                      help='件名にこの文字列を含むメールを対象にする（例: "[spam]"）')
+    mode.add_argument("--detect", action="store_true",
+                      help="迷惑メールらしいメールを自動で探す")
+
+    p.add_argument("--folder", action="append",
+                   help="対象フォルダ（複数指定可）。省略時: --subject/--detect は受信箱、それ以外は迷惑メールフォルダ")
+    p.add_argument("--all-folders", action="store_true",
+                   help="ゴミ箱・送信済み・下書き・迷惑メール以外の全フォルダを対象にする")
+    p.add_argument("--days", type=int, metavar="日数", help="直近この日数に届いたメールだけを対象にする")
+    p.add_argument("--older-than", type=int, metavar="日数", help="この日数より前に届いたメールだけを対象にする")
+    p.add_argument("--threshold", type=int, default=4,
+                   help="--detect で迷惑メールとみなす点数（既定 4。上げるほど慎重）")
+
+    action = p.add_mutually_exclusive_group()
+    action.add_argument("--delete", action="store_true", help="見つけたメールを削除する")
+    action.add_argument("--move-to", metavar="フォルダ",
+                        help='見つけたメールをこのフォルダへ移動する（"junk" で迷惑メールフォルダ）')
+    p.add_argument("--yes", action="store_true", help="実行前の確認を省略する")
+    p.add_argument("--show", type=int, default=50, help="一覧に表示する最大件数（既定 50）")
+    args = p.parse_args(argv)
+
+    if args.detect and args.days is None and args.older_than is None:
+        args.days = 30  # 全件を本文まで調べると時間がかかるので既定は 30 日
+
+    host, port, pw_hint = PROVIDERS[args.provider]
+    host = args.host or host
     user = args.user or input("メールアドレス: ").strip()
-    password = os.environ.get("BIGLOBE_PASSWORD") or getpass.getpass("メールパスワード: ")
+    password = os.environ.get("MAIL_PASSWORD") or getpass.getpass(f"パスワード（{pw_hint}）: ")
 
-    print(f"{IMAP_HOST} に接続中...")
-    conn = imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT)
+    print(f"{host} に接続中...")
+    conn = (conn_factory or imaplib.IMAP4_SSL)(host, port)
     try:
         try:
             conn.login(user, password)
         except imaplib.IMAP4.error as e:
             print(f"ログインに失敗しました: {e}")
-            print("メールアドレスと「メールパスワード」（BIGLOBE ID のパスワードとは別の場合あり）を確認してください。")
+            print(f"メールアドレスとパスワードを確認してください。パスワード: {pw_hint}")
             return 1
 
         folders = list_folders(conn)
-
         if args.list_folders:
             print("フォルダ一覧:")
             for flags, raw in folders:
                 print(f"  {imap_utf7_decode(raw)}    [{flags}]")
             return 0
 
+        mode_name = "subject" if args.subject else "detect" if args.detect else "folder"
+        spam_folder = find_spam_folder(folders)
+
         if args.folder:
-            target = imap_utf7_encode(args.folder)
-        else:
-            target = find_spam_folder(folders)
-            if target is None:
+            targets = [imap_utf7_encode(f) for f in args.folder]
+        elif args.all_folders:
+            targets = normal_folders(folders)
+        elif mode_name == "folder":
+            if spam_folder is None:
                 print("迷惑メールフォルダが見つかりませんでした。--list-folders で確認し、--folder で指定してください。")
                 return 1
-        target_name = imap_utf7_decode(target)
+            targets = [spam_folder]
+        else:
+            targets = ["INBOX"]
 
-        typ, _ = conn.select(quote(target), readonly=not args.delete)
-        if typ != "OK":
-            print(f"フォルダ「{target_name}」を開けませんでした。")
-            return 1
+        move_to = None
+        if args.move_to:
+            if args.move_to.lower() in ("junk", "spam", "迷惑メール"):
+                move_to = spam_folder
+                if move_to is None:
+                    print("迷惑メールフォルダが見つかりませんでした。--move-to にフォルダ名を指定してください。")
+                    return 1
+            else:
+                move_to = imap_utf7_encode(args.move_to)
+            if move_to in targets:
+                print("移動先と対象フォルダが同じです。")
+                return 1
 
-        criteria = ["ALL"]
-        if args.older_than is not None:
-            since = datetime.date.today() - datetime.timedelta(days=args.older_than)
-            criteria = ["BEFORE", since.strftime("%d-%b-%Y")]
+        results = {}
+        total = 0
+        for raw in targets:
+            print(f"\nフォルダ「{imap_utf7_decode(raw)}」")
+            found = scan_folder(conn, raw, mode_name, args)
+            print(f"  該当: {len(found)} 件")
+            if found:
+                results[raw] = found
+                total += len(found)
 
-        typ, data = conn.uid("SEARCH", None, *criteria)
-        uids = data[0].split() if typ == "OK" and data and data[0] else []
-
-        cond = f"（{args.older_than}日より前）" if args.older_than is not None else ""
-        print(f"\nフォルダ「{target_name}」{cond}: {len(uids)} 件")
-        if not uids:
+        if total == 0:
+            print("\n対象のメールはありませんでした。")
             return 0
 
-        shown = uids[-args.show:] if args.show > 0 else []
-        if shown:
-            typ, msgs = conn.uid("FETCH", b",".join(shown).decode(),
-                                 "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE)])")
-            print("-" * 70)
-            for part in msgs:
-                if not isinstance(part, tuple):
-                    continue
-                h = email.message_from_bytes(part[1])
-                print(f"日付: {decode_str(h.get('Date'))}")
-                print(f"差出人: {decode_str(h.get('From'))}")
-                print(f"件名: {decode_str(h.get('Subject'))}")
+        print("\n" + "=" * 70)
+        shown = 0
+        for raw, found in results.items():
+            for uid, (date, frm, subj), reasons in found:
+                if shown >= args.show:
+                    break
+                print(f"[{imap_utf7_decode(raw)}] {date}")
+                print(f"  差出人: {frm}")
+                print(f"  件名  : {subj}")
+                if reasons:
+                    print(f"  理由  : {' / '.join(reasons)}")
                 print("-" * 70)
-            if len(uids) > len(shown):
-                print(f"（ほか {len(uids) - len(shown)} 件は省略）")
+                shown += 1
+        if total > shown:
+            print(f"（ほか {total - shown} 件は省略。--show で表示件数を増やせます）")
+        print(f"合計 {total} 件")
 
-        if not args.delete:
-            print("\n※ 確認のみです。削除するには --delete を付けて実行してください。")
+        if not (args.delete or move_to):
+            print("\n※ 確認のみです。削除は --delete、迷惑メールフォルダへの移動は --move-to junk を付けて実行してください。")
             return 0
 
+        verb = "完全に削除" if args.delete else f"「{imap_utf7_decode(move_to)}」へ移動"
         if not args.yes:
-            ans = input(f"\n「{target_name}」の {len(uids)} 件を完全に削除します。よろしいですか？ [y/N]: ")
+            ans = input(f"\n{total} 件を{verb}します。よろしいですか？ [y/N]: ")
             if ans.strip().lower() not in ("y", "yes"):
                 print("中止しました。")
                 return 0
 
-        for i in range(0, len(uids), 500):
-            batch = b",".join(uids[i:i + 500]).decode()
-            conn.uid("STORE", batch, "+FLAGS.SILENT", r"(\Deleted)")
-        conn.expunge()
-        print(f"{len(uids)} 件を削除しました。")
+        done = 0
+        for raw, found in results.items():
+            done += apply_action(conn, raw, [u for u, _s, _r in found], move_to)
+        print(f"{done} 件を{verb}しました。")
         return 0
     finally:
         try:

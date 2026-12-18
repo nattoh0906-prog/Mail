@@ -1,30 +1,53 @@
 # Mail
 
-BIGLOBE メールの迷惑メールを IMAP で確認・削除するスクリプトです。
+迷惑メールを IMAP で探して、確認してから削除・移動するスクリプトです。
+Python 3.8 以上があれば、追加インストールなしで動きます。
 
-## 必要なもの
-- Python 3.8 以上（追加インストール不要）
-- BIGLOBE のメールアドレスとメールパスワード
-
-## 使い方
+## BIGLOBE：件名に [spam] が付いたメールを消す
 ```sh
-# 1. フォルダ一覧を確認
-python3 delete_spam.py --list-folders
-
-# 2. 迷惑メールを一覧表示（まだ削除しない）
-python3 delete_spam.py
-
-# 3. 確認してから削除
-python3 delete_spam.py --delete
-
-# 7日より前に届いた迷惑メールだけ削除
-python3 delete_spam.py --delete --older-than 7
-
-# フォルダ名を自分で指定
-python3 delete_spam.py --folder "迷惑メール" --delete
+python3 delete_spam.py --subject "[spam]"            # 確認だけ（受信箱）
+python3 delete_spam.py --subject "[spam]" --delete   # 削除
+python3 delete_spam.py --subject "[spam]" --all-folders --delete   # 全フォルダ対象
 ```
 
-- 迷惑メールフォルダは自動で探します。見つからないときは `--list-folders` で名前を確認して `--folder` で指定してください。
-- `--delete` を付けない限り、何も削除しません。
+## iPhone の標準メールのアカウント：迷惑メールらしいものを探す
+iPhone の「メール」アプリは、iCloud・Gmail などのアカウントを表示しているだけです。
+そのアカウントのサーバーに直接つないで調べます。
+
+```sh
+python3 delete_spam.py --provider icloud --detect                 # 直近30日を調べて一覧表示
+python3 delete_spam.py --provider icloud --detect --move-to junk  # 迷惑メールフォルダへ移動
+python3 delete_spam.py --provider icloud --detect --delete        # 削除
+python3 delete_spam.py --provider icloud --detect --days 90       # 直近90日を調べる
+```
+
+`--provider` は `biglobe`（既定）/ `icloud` / `gmail` / `yahoo`。それ以外は `--host` でサーバー名を指定します。
+
+| サービス | パスワード |
+|---|---|
+| BIGLOBE | メールパスワード |
+| iCloud | App 用パスワード（account.apple.com →「サインインとセキュリティ」→「App 用パスワード」で作成） |
+| Gmail | アプリ パスワード（2 段階認証を有効にして作成） |
+| Yahoo! メール | パスワード（メール設定で IMAP を有効にしておく） |
+
+### 判定のしかた（--detect）
+次の点を足し合わせて、4 点以上（`--threshold` で変更可）を迷惑メール候補にします。理由も一緒に表示します。
+
+- 送信元の認証失敗（SPF / DKIM / DMARC）
+- Amazon・楽天・三井住友・ゆうちょ・佐川急便などを名乗っているのに、送信元が本物のドメインではない
+- 「アカウント停止」「本人確認」「24時間以内」などのあおり文句
+- IP アドレス直のリンク、短縮 URL、怪しいドメイン（.top / .xyz / .cn など）
+- 表示名のアドレスと実際の送信元が違う、返信先が別ドメイン
+
+自動判定なので、間違いもあり得ます。最初は一覧だけ見て、問題なければ `--move-to junk`（あとで戻せる）を使うのがおすすめです。
+
+## その他
+```sh
+python3 delete_spam.py --list-folders   # フォルダ一覧
+python3 delete_spam.py                  # 迷惑メールフォルダの中身を確認
+python3 delete_spam.py --delete         # 迷惑メールフォルダを空にする
+```
+
+- `--delete` / `--move-to` を付けない限り、何も変更しません。実行前にも確認があります。
 - 削除したメールは元に戻せません。
-- パスワードは実行時に入力します（画面には表示されません）。ファイルには保存しません。
+- パスワードは実行時に入力します（画面に表示されず、保存もしません）。

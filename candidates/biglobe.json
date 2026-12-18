@@ -1,5 +1,6995 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-18T18:03:53+00:00",
- "items": []
+ "checked_at": "2026-12-18T19:08:08+00:00",
+ "items": [
+  {
+   "uid": "81587",
+   "folder": "INBOX",
+   "date": "2025-12-07T18:53:30+08:00",
+   "name": "Amazon@sxzqex.com",
+   "address": "Amazon@sxzqex.com",
+   "subject": "Ạmazon会員資格に関する重要なお知らせ",
+   "score": 5,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が sxzqex.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "81605",
+   "folder": "INBOX",
+   "date": "2025-12-07T18:27:27+00:00",
+   "name": "BIGLOBE",
+   "address": "yuurakuan@mb.pikara.ne.jp",
+   "subject": "【BIGLOBE】  新しいメッセージを受信するには、キャッシュされたメッセージをクリアしてください。",
+   "score": 4,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が mb.pikara.ne.jp"
+   ]
+  },
+  {
+   "uid": "81552",
+   "folder": "INBOX",
+   "date": "2025-12-07T11:46:26+09:00",
+   "name": "カスタマーサポート",
+   "address": "info@fast-hdj.org",
+   "subject": "プライム特典継続のためのお手続きについて",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が fast-hdj.org",
+    "あおり文句（「アカウント制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "81465",
+   "folder": "INBOX",
+   "date": "2025-12-06T03:03:21+04:00",
+   "name": "【通知】カスタマーセンター",
+   "address": "9171dan@mail04.fontanamechanic.com",
+   "subject": "",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが mail04.fontanamechanic.com から届いている",
+    "件名が空、または意味のない文字だけ",
+    "あおり文句（「お支払い方法を確認・更新」など 3 種類）",
+    "本文で「Amazon」を名乗っているが送信元が mail04.fontanamechanic.com"
+   ]
+  },
+  {
+   "uid": "81398",
+   "folder": "INBOX",
+   "date": "2025-12-05T08:12:06+04:00",
+   "name": "【通知】カスタマーセンター",
+   "address": "9171dan@mail11.fontanamechanic.com",
+   "subject": "",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが mail11.fontanamechanic.com から届いている",
+    "件名が空、または意味のない文字だけ",
+    "あおり文句（「お支払い方法を確認・更新」など 3 種類）",
+    "本文で「Amazon」を名乗っているが送信元が mail11.fontanamechanic.com"
+   ]
+  },
+  {
+   "uid": "76433",
+   "folder": "INBOX",
+   "date": "2025-09-17T20:36:19+09:00",
+   "name": "info",
+   "address": "rn@cocolozashi.co.jp",
+   "subject": "Amazon.co.jpの3商品の注文番号503-3530276-2583031",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が cocolozashi.co.jp"
+   ]
+  },
+  {
+   "uid": "74283",
+   "folder": "INBOX",
+   "date": "2025-07-15T09:51:15+00:00",
+   "name": "オートバックスグループ",
+   "address": "ab-group_mail@pub.autobacs.com",
+   "subject": "【大チャンス！】Nintendo Switchが当たる！夏のカーライフはオートバックスで！",
+   "score": 4,
+   "reasons": [
+    "件名に「Nintendo」があるが送信元が pub.autobacs.com",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "73880",
+   "folder": "INBOX",
+   "date": "2025-06-26T16:46:43+09:00",
+   "name": "PayPayカード",
+   "address": "tv@xbit.jp",
+   "subject": "【PayPayカード】７月お支払金額確定のお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「PayPay」を名乗っているが送信元が xbit.jp"
+   ]
+  },
+  {
+   "uid": "73843",
+   "folder": "INBOX",
+   "date": "2025-06-25T08:05:35+09:00",
+   "name": "PayPayカード",
+   "address": "sprqdeitp@tadokoro.com",
+   "subject": "2025年6月27日請求金額のお知らせ（請求がない方にもご案内しています） - PayPayカード",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「PayPay」を名乗っているが送信元が tadokoro.com",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "73697",
+   "folder": "INBOX",
+   "date": "2025-06-17T08:02:58+08:00",
+   "name": "PayPayカード",
+   "address": "qoa@spafloor.com",
+   "subject": "2025年6月17日請求金額のお知らせ（請求がない方にもご案内しています）",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「PayPay」を名乗っているが送信元が spafloor.com"
+   ]
+  },
+  {
+   "uid": "70928",
+   "folder": "INBOX",
+   "date": "2025-04-22T04:37:08+09:00",
+   "name": "American Express",
+   "address": "ncq@voitech.co.jp",
+   "subject": "【当月のご請求について】お支払い日のご案内",
+   "score": 4,
+   "reasons": [
+    "「アメリカン・エキスプレス」を名乗っているが送信元が voitech.co.jp"
+   ]
+  },
+  {
+   "uid": "70929",
+   "folder": "INBOX",
+   "date": "2025-04-22T03:43:51+08:00",
+   "name": "SBI証券株式会社",
+   "address": "no-reply@webbcityfootball.com",
+   "subject": "【重要】通信環境最適化に向けた事前確認のお願い",
+   "score": 7,
+   "reasons": [
+    "「SBI」を名乗っているが送信元が webbcityfootball.com",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "70611",
+   "folder": "INBOX",
+   "date": "2025-04-15T03:58:21+02:00",
+   "name": "Rakuten楽天証券",
+   "address": "service@sec.co.jp",
+   "subject": "楽天証券より：お客様のアカウント保護に関する重要通知",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「楽天」を名乗っているが送信元が sec.co.jp",
+    "あおり文句（「セキュリティ強化」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "70459",
+   "folder": "INBOX",
+   "date": "2025-04-11T19:09:02+00:00",
+   "name": "SBI証券",
+   "address": "sendonly471@coat.fukui.jp",
+   "subject": "【重要】SBI証券口座の確認のお願い",
+   "score": 7,
+   "reasons": [
+    "「SBI」を名乗っているが送信元が coat.fukui.jp",
+    "個人名のようなアドレスが coat.fukui.jp から届いている",
+    "あおり文句（「セキュリティ強化」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "70313",
+   "folder": "INBOX",
+   "date": "2025-04-08T05:23:45+02:00",
+   "name": "Apple",
+   "address": "DevPrograms@apple.com",
+   "subject": "【復旧不可】確認がなければ一部データが失われます",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「緊急」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "69934",
+   "folder": "INBOX",
+   "date": "2025-03-30T06:24:21+02:00",
+   "name": "Apple",
+   "address": "iTSBanking@apple.com",
+   "subject": "Appleの新しいセキュリティ対策を実施しました",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「利用に制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "69900",
+   "folder": "INBOX",
+   "date": "2025-03-29T11:28:48+09:00",
+   "name": "Amazon.co.jp",
+   "address": "store-news@amazon.co.jp",
+   "subject": "Amazonプライムの自動更新設定を解除いたしました！確認番号：684726506262",
+   "score": 5,
+   "reasons": [
+    "あおり文句（「アカウントの利用制限」など 3 種類）",
+    "怪しいドメイン（amzano.co.gerxility.sbs）"
+   ]
+  },
+  {
+   "uid": "69891",
+   "folder": "INBOX",
+   "date": "2025-03-28T17:00:20+00:00",
+   "name": "ビッグローブ（BIGLOBE）",
+   "address": "kobutanosippo@gaia.eonet.ne.jp",
+   "subject": "サービス終了を回避する",
+   "score": 4,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が gaia.eonet.ne.jp"
+   ]
+  },
+  {
+   "uid": "69866",
+   "folder": "INBOX",
+   "date": "2025-03-28T00:16:56+01:00",
+   "name": "Apple",
+   "address": "DevPrograms@apple.com",
+   "subject": "未更新の場合はサービスが停止されます。",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「利用に制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "69188",
+   "folder": "INBOX",
+   "date": "2025-03-08T09:21:12+00:00",
+   "name": "",
+   "address": "no-reply@sender3.auth.digital.panasonic.com",
+   "subject": "CLUB Panasonic認証コードご入力のお願い",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（sender3.auth.digital.panasonic.com）",
+    "何階層もある使い捨てのような送信元（sender3.auth.digital.panasonic.com）"
+   ]
+  },
+  {
+   "uid": "69187",
+   "folder": "INBOX",
+   "date": "2025-03-08T09:20:06+00:00",
+   "name": "",
+   "address": "no-reply@sender3.auth.digital.panasonic.com",
+   "subject": "CLUB Panasonicパスワード再設定のお知らせ",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（sender3.auth.digital.panasonic.com）",
+    "何階層もある使い捨てのような送信元（sender3.auth.digital.panasonic.com）"
+   ]
+  },
+  {
+   "uid": "69136",
+   "folder": "INBOX",
+   "date": "2025-03-08T08:41:22+09:00",
+   "name": "iCloud",
+   "address": "solt-the-key@mos.jp",
+   "subject": "Apple ID のお支払い情報を更新！7T-9811262104）",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が mos.jp",
+    "個人名のようなアドレスが mos.jp から届いている",
+    "あおり文句（「お支払い情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "69135",
+   "folder": "INBOX",
+   "date": "2025-03-08T08:21:42+09:00",
+   "name": "iCloud",
+   "address": "Ozeki-V2@mos.jp",
+   "subject": "Apple ID のお支払い情報を更新！2D-0826268065）",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が mos.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "69133",
+   "folder": "INBOX",
+   "date": "2025-03-08T06:15:47+09:00",
+   "name": "iCloud",
+   "address": "wata-tc@mail.dmm.com",
+   "subject": "Apple ID のお支払い情報を更新！P0-2005776737）",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が mail.dmm.com",
+    "あおり文句（「お支払い情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "69095",
+   "folder": "INBOX",
+   "date": "2025-03-07T13:09:53+08:00",
+   "name": "MyJCB",
+   "address": "JCB.kikusato29@kuronekoyamato.co.jp",
+   "subject": "【重要】MyJCBご利用の安全対策についてのご案内",
+   "score": 6,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「認証が必要」など 2 種類）",
+    "怪しいドメイン（2xblhozw10.top）"
+   ]
+  },
+  {
+   "uid": "68965",
+   "folder": "INBOX",
+   "date": "2025-03-04T09:39:00+09:00",
+   "name": "iCloud",
+   "address": "shimura@tsite.jp",
+   "subject": "Apple ID のお支払い情報を更新！GT-3274006270）",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が tsite.jp",
+    "あおり文句（「お支払い情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "68955",
+   "folder": "INBOX",
+   "date": "2025-03-03T23:44:16+09:00",
+   "name": "iCloud",
+   "address": "a_u_@e.bitly.com",
+   "subject": "Apple ID のお支払い情報を更新！YC-3983455190）",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が e.bitly.com",
+    "個人名のようなアドレスが e.bitly.com から届いている",
+    "あおり文句（「お支払い情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "68946",
+   "folder": "INBOX",
+   "date": "2025-03-03T15:57:25+09:00",
+   "name": "iCloud",
+   "address": "nambaline9820@tiscali.it",
+   "subject": "Apple ID のお支払い情報を更新！Q6-8532493377）",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が tiscali.it",
+    "個人名のようなアドレスが tiscali.it から届いている",
+    "あおり文句（「お支払い情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "68927",
+   "folder": "INBOX",
+   "date": "2025-03-02T23:01:05+09:00",
+   "name": "楽天カード株式会社",
+   "address": "info-e@rakuten-caodi.com",
+   "subject": "【速報版】カード利用のお知らせ(本人ご利用分)         ",
+   "score": 4,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が rakuten-caodi.com"
+   ]
+  },
+  {
+   "uid": "68811",
+   "folder": "INBOX",
+   "date": "2025-02-27T01:42:41+09:00",
+   "name": "三井住友カード",
+   "address": "hbw@sungmntz.com",
+   "subject": "利用内容の確認にご回答ください",
+   "score": 9,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が sungmntz.com",
+    "でたらめな文字列のドメイン（sungmntz.com）",
+    "あおり文句（「利用制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "68740",
+   "folder": "INBOX",
+   "date": "2025-02-24T14:10:38+08:00",
+   "name": "Amazon.co.jp",
+   "address": "Amazon.bureikou00@santafe.gov.ar",
+   "subject": "「Amazonプライム会員資格更新のお願い」",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Amazon」を名乗っているが送信元が santafe.gov.ar",
+    "あおり文句（「お支払い情報を更新」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "68701",
+   "folder": "INBOX",
+   "date": "2025-02-23T08:26:57+09:00",
+   "name": "アマゾン",
+   "address": "sy2518@poppen.de",
+   "subject": "【重要】Amazonプライム会員情報の更新が必要です",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Amazon」を名乗っているが送信元が poppen.de",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "68694",
+   "folder": "INBOX",
+   "date": "2025-02-23T00:23:22+09:00",
+   "name": "アマゾン",
+   "address": "knoppa@golfdigest.co.jp",
+   "subject": "【重要】Amazonプライム会員情報の更新が必要です",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Amazon」を名乗っているが送信元が golfdigest.co.jp",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "68684",
+   "folder": "INBOX",
+   "date": "2025-02-22T13:29:47+09:00",
+   "name": "KAGOYA 会員",
+   "address": "zytphlvn@mirkocrocz.com",
+   "subject": "【重要】ご利用制限解除 お手続きのご案内",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "68691",
+   "folder": "INBOX",
+   "date": "2025-02-22T09:55:38+01:00",
+   "name": "Amazon.co.jp",
+   "address": "payments-messages@amazon.co.jp",
+   "subject": "セキュリティ向上のため、確認が必要です",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「利用制限」など 8 種類）"
+   ]
+  },
+  {
+   "uid": "68666",
+   "folder": "INBOX",
+   "date": "2025-02-22T02:03:17+09:00",
+   "name": "アマゾン",
+   "address": "runxsilyunn@mail.iproyal.com",
+   "subject": "【重要】Amazonプライム会員情報の更新が必要です",
+   "score": 5,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が mail.iproyal.com",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "68494",
+   "folder": "INBOX",
+   "date": "2025-02-16T18:23:09+08:00",
+   "name": "Amazon.co.jp",
+   "address": "Amazon.sanmaru7730@p-bandai.jp",
+   "subject": "【Amazon.co.jp】アカウント確認のご協力をお願いします",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Amazon」を名乗っているが送信元が p-bandai.jp",
+    "個人名のようなアドレスが p-bandai.jp から届いている",
+    "あおり文句（「アカウントの利用を制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "68370",
+   "folder": "INBOX",
+   "date": "2025-02-12T18:18:41+00:00",
+   "name": "JAネットバンク",
+   "address": "sendonly835@bell.toyama.jp",
+   "subject": "【重要】お取引目的等のご確認について",
+   "score": 4,
+   "reasons": [
+    "個人名のようなアドレスが bell.toyama.jp から届いている",
+    "あおり文句（「アカウント取引に制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "67829",
+   "folder": "INBOX",
+   "date": "2025-01-19T20:14:34+08:00",
+   "name": "PayPay",
+   "address": "paypay-customer@epark.jp",
+   "subject": "2025年！PayPayで最大25,000円分のポイントが当たるチャンス！",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「PayPay」を名乗っているが送信元が epark.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "67764",
+   "folder": "INBOX",
+   "date": "2025-01-17T11:58:30+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【JCB会員さま限定】USJ貸切ご招待が当たるチャンスをお見逃しなく！",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が tscubic.com",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "67700",
+   "folder": "INBOX",
+   "date": "2025-01-14T19:07:12-06:00",
+   "name": "すかいらーく",
+   "address": "mail@ml.skylark.co.jp",
+   "subject": "【最大100%ポイントバック⁉️】当選確率2分の1！ポイントバックキャンペーンは本日23時59分まで😆✨『実質本日最終日』最大53%OFFの楽天お買い物マラソン開催中💖",
+   "score": 4,
+   "reasons": [
+    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "67621",
+   "folder": "INBOX",
+   "date": "2025-01-13T16:38:26+09:00",
+   "name": "三井住友カード",
+   "address": "dczssob@kemigawa.co.jp",
+   "subject": "お支払い金額のお知らせ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「三井住友」を名乗っているが送信元が kemigawa.co.jp",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "67101",
+   "folder": "INBOX",
+   "date": "2025-01-03T07:03:45+09:00",
+   "name": "三井住友カード",
+   "address": "zbkx@tommys-mart.co.jp",
+   "subject": "10000円キャッシュバック！Vpassアプリログインキャンペーン",
+   "score": 4,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が tommys-mart.co.jp"
+   ]
+  },
+  {
+   "uid": "66509",
+   "folder": "INBOX",
+   "date": "2024-12-23T18:04:52+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【5万円分のJCBギフトカードが当たる！】旅行＆帰省キャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "65847",
+   "folder": "INBOX",
+   "date": "2024-12-09T22:35:48-06:00",
+   "name": "セブンマイルプログラム",
+   "address": "info@sevenmp.omni7.jp",
+   "subject": "セブンマイルをPayPayポイントに交換しよう！",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が sevenmp.omni7.jp",
+    "あおり文句（「ポイントに交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "65836",
+   "folder": "INBOX",
+   "date": "2024-12-09T19:07:21-06:00",
+   "name": "すかいらーく",
+   "address": "mail@ml.skylark.co.jp",
+   "subject": "＼最大53%OFF💗【終了間近】11日1：59まで❕❕／1等当選で100％ポイントバックのチャンス👀✨楽天スーパーSALEで人気商品が1,990円～の大特価🔥🔥🔥",
+   "score": 4,
+   "reasons": [
+    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "65544",
+   "folder": "INBOX",
+   "date": "2024-12-04T04:07:03-06:00",
+   "name": "すかいらーく",
+   "address": "mail@ml.skylark.co.jp",
+   "subject": "＼😍最大53%OFF😍／1等当選で実質無料のチャンス👀✨楽天スーパーSALE本日20時スタート💖チーズINハンバーグ入りのセットも今なら53％OFFでGET✌✨",
+   "score": 4,
+   "reasons": [
+    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "65212",
+   "folder": "INBOX",
+   "date": "2024-11-28T18:36:03+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【5万円分のJCBギフトカードが当たる！】旅行＆帰省キャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "65066",
+   "folder": "INBOX",
+   "date": "2024-11-25T07:06:51+09:00",
+   "name": "American Express",
+   "address": "smn@tsuneosasaki.com",
+   "subject": "[AMERICAN EXPRESS] ご請求金額確定のご案内",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が tsuneosasaki.com"
+   ]
+  },
+  {
+   "uid": "65063",
+   "folder": "INBOX",
+   "date": "2024-11-25T04:28:11+08:00",
+   "name": "ＪＡネットバンク",
+   "address": "no-reply@lwprrocks.com",
+   "subject": "※要返信 登録個人情報再確認のお願い",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のドメイン（lwprrocks.com）",
+    "あおり文句（「ご利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "65044",
+   "folder": "INBOX",
+   "date": "2024-11-24T14:22:41+09:00",
+   "name": "三井住友カード",
+   "address": "kitmcvc@c-offset.co.jp",
+   "subject": "お支払い金額のお知らせ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「三井住友」を名乗っているが送信元が c-offset.co.jp",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "65041",
+   "folder": "INBOX",
+   "date": "2024-11-24T12:04:24+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【JCB会員様限定】大人気のUSJハロウィーンイベントを体験しませんか",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が tscubic.com",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "65022",
+   "folder": "INBOX",
+   "date": "2024-11-24T01:24:15+09:00",
+   "name": "三井住友カード",
+   "address": "rpjssmyexw@miwaintl.jp",
+   "subject": "お支払い金額のお知らせ",
+   "score": 6,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が miwaintl.jp",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "65016",
+   "folder": "INBOX",
+   "date": "2024-11-23T17:48:24+08:00",
+   "name": "ＪＡネットバンク",
+   "address": "no-reply@jeifszhxct.com",
+   "subject": "※要返信 登録個人情報再確認のお願い",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のドメイン（jeifszhxct.com）",
+    "あおり文句（「ご利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "65011",
+   "folder": "INBOX",
+   "date": "2024-11-23T15:28:01+09:00",
+   "name": "三井住友カード",
+   "address": "nj@miwaintl.jp",
+   "subject": "ご利用のお知らせ【三井住友カード】",
+   "score": 5,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が miwaintl.jp",
+    "あおり文句（「利用制限」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "64991",
+   "folder": "INBOX",
+   "date": "2024-11-23T05:25:39+08:00",
+   "name": "ＪＡネットバンク",
+   "address": "no-reply@rospewhyyw.com",
+   "subject": "※要返信 登録個人情報再確認のお願い",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のドメイン（rospewhyyw.com）",
+    "あおり文句（「ご利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "64547",
+   "folder": "INBOX",
+   "date": "2024-11-10T04:37:16+09:00",
+   "name": "三井住友カード",
+   "address": "dgqdsqrxo@miyano-shoji.co.jp",
+   "subject": "ご利用のお知らせ【三井住友カード】",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「三井住友」を名乗っているが送信元が miyano-shoji.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "63900",
+   "folder": "INBOX",
+   "date": "2024-10-21T20:38:24+00:00",
+   "name": "BIGLOBE",
+   "address": "stnjeef2443@mb.pikara.ne.jp",
+   "subject": "*BIGLOBE* あなたのアカウントは今日中に削除されなければなりません",
+   "score": 5,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が mb.pikara.ne.jp",
+    "個人名のようなアドレスが mb.pikara.ne.jp から届いている"
+   ]
+  },
+  {
+   "uid": "63379",
+   "folder": "INBOX",
+   "date": "2024-10-06T14:12:01+09:00",
+   "name": "楽天ぐるなび",
+   "address": "plan-reserve@gnavi.co.jp",
+   "subject": "［楽天ぐるなび］サービスはお役に立ちましたか？ご感想をお聞かせください",
+   "score": 5,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が gnavi.co.jp",
+    "返信先が別ドメイン（contact-gnavi.jp）"
+   ]
+  },
+  {
+   "uid": "63389",
+   "folder": "INBOX",
+   "date": "2024-10-06T10:14:31+02:00",
+   "name": "Biglobeサポートデスク",
+   "address": "dluzon@ingeobras.com",
+   "subject": "重要なウェブメール通",
+   "score": 4,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が ingeobras.com"
+   ]
+  },
+  {
+   "uid": "63148",
+   "folder": "INBOX",
+   "date": "2024-10-02T11:28:51+09:00",
+   "name": "楽天ぐるなび",
+   "address": "plan-reserve@gnavi.co.jp",
+   "subject": "［楽天ぐるなび］来店3日前のご予約があります (3 days prior confirmation of reservation.)",
+   "score": 5,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が gnavi.co.jp",
+    "返信先が別ドメイン（contact-gnavi.jp）"
+   ]
+  },
+  {
+   "uid": "62731",
+   "folder": "INBOX",
+   "date": "2024-09-21T04:54:14+09:00",
+   "name": "三井住友カード",
+   "address": "rdgt@leflex.co.jp",
+   "subject": "お支払い金額のお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「三井住友」を名乗っているが送信元が leflex.co.jp"
+   ]
+  },
+  {
+   "uid": "62371",
+   "folder": "INBOX",
+   "date": "2024-09-09T19:07:00-06:00",
+   "name": "すかいらーく",
+   "address": "mail@ml.skylark.co.jp",
+   "subject": "🔥1等当選で実質無料のチャンス＆半額からさらに500円OFF！🔥通常10,990円『バーミヤン6種12品セット』がなんと4,995円💖楽天スーパーSALEは11日（水）01：59まで⏰✨",
+   "score": 4,
+   "reasons": [
+    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "62261",
+   "folder": "INBOX",
+   "date": "2024-09-05T03:48:03+00:00",
+   "name": "TP-Link",
+   "address": "marketing.jp@newsletter.tp-link.com",
+   "subject": "【楽天スーパーSALE】開催中！",
+   "score": 6,
+   "reasons": [
+    "件名に「楽天」があるが送信元が newsletter.tp-link.com",
+    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
+   ]
+  },
+  {
+   "uid": "62119",
+   "folder": "INBOX",
+   "date": "2024-08-29T04:25:16+00:00",
+   "name": "三井住友銀行",
+   "address": "nathanhmgg@uhvjs.com",
+   "subject": "【三井住友カード】 不正利用からアカウントを保護するために追加情報が必要",
+   "score": 8,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が uhvjs.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「本人確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "61950",
+   "folder": "INBOX",
+   "date": "2024-08-23T11:54:45+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【まだ間に合う！】JCBカードのご利用で5000ポイント当選のチャンス",
+   "score": 5,
+   "reasons": [
+    "件名に「JCB」があるが送信元が tscubic.com",
+    "あおり文句（「当選」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "61692",
+   "folder": "INBOX",
+   "date": "2024-08-13T11:25:58+09:00",
+   "name": "コスモ石油販売（株）西関東カンパニーＳ＆ＣＣＳ三条",
+   "address": "m-cosmo@b-cle.com",
+   "subject": "コミット車検でPayPayポイント3,000円分プレゼント！",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が b-cle.com",
+    "怪しいドメイン（okuru.online）"
+   ]
+  },
+  {
+   "uid": "61645",
+   "folder": "INBOX",
+   "date": "2024-08-11T11:10:16+09:00",
+   "name": "コスモ石油販売（株）西関東カンパニーＳ＆ＣＣＳ三条",
+   "address": "m-cosmo@b-cle.com",
+   "subject": "車検でPayPayポイント3,000円分プレゼント！",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が b-cle.com",
+    "怪しいドメイン（okuru.online）"
+   ]
+  },
+  {
+   "uid": "61634",
+   "folder": "INBOX",
+   "date": "2024-08-10T10:38:23+00:00",
+   "name": "SAISON ID",
+   "address": "info@saisonid.com",
+   "subject": "【セゾンNetアンサー】手続き完了のお知らせ",
+   "score": 6,
+   "reasons": [
+    "「セゾン」を名乗っているが送信元が saisonid.com",
+    "あおり文句（「本人確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "61620",
+   "folder": "INBOX",
+   "date": "2024-08-09T19:07:44-06:00",
+   "name": "すかいらーく",
+   "address": "mail@ml.skylark.co.jp",
+   "subject": "🔥1等当選で実質無料のチャンス🔥＼衝撃の1個約25円！『バーミヤン餃子』が3,000円OFF👀✨／楽天お買い物マラソンは11日（日）01：59まで💖",
+   "score": 4,
+   "reasons": [
+    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "61555",
+   "folder": "INBOX",
+   "date": "2024-08-08T10:11:59+09:00",
+   "name": "コスモ石油販売（株）西関東カンパニーＳ＆ＣＣＳ三条",
+   "address": "m-cosmo@b-cle.com",
+   "subject": "車検でPayPayポイント3,000円分プレゼント！",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が b-cle.com",
+    "怪しいドメイン（okuru.online）"
+   ]
+  },
+  {
+   "uid": "61460",
+   "folder": "INBOX",
+   "date": "2024-08-05T06:17:26+00:00",
+   "name": "SAISON ID",
+   "address": "info@saisonid.com",
+   "subject": "【セゾンNetアンサー】手続き完了のお知らせ",
+   "score": 5,
+   "reasons": [
+    "「セゾン」を名乗っているが送信元が saisonid.com",
+    "あおり文句（「本人確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "61445",
+   "folder": "INBOX",
+   "date": "2024-08-05T03:33:54+09:00",
+   "name": "American Express",
+   "address": "thumk@keisenkiki.com",
+   "subject": "[AMERICAN EXPRESS] ご請求金額確定のご案内",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が keisenkiki.com"
+   ]
+  },
+  {
+   "uid": "61218",
+   "folder": "INBOX",
+   "date": "2024-07-29T13:59:32+09:00",
+   "name": "食べログ",
+   "address": "info-noreply@tabelog.com",
+   "subject": "【再送・要対応】Facebookアカウント連携終了に伴うログイン設定のお願い（8/4まで）",
+   "score": 5,
+   "reasons": [
+    "件名に「Facebook」があるが送信元が tabelog.com",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "61170",
+   "folder": "INBOX",
+   "date": "2024-07-27T13:39:00+09:00",
+   "name": "三井住友カード",
+   "address": "fvga@statement-vpas.com",
+   "subject": "お支払い日のご案内",
+   "score": 4,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が statement-vpas.com"
+   ]
+  },
+  {
+   "uid": "61031",
+   "folder": "INBOX",
+   "date": "2024-07-22T15:50:51+09:00",
+   "name": "食べログ",
+   "address": "info-noreply@tabelog.com",
+   "subject": "【再送・要対応】Facebookアカウント連携終了に伴うログイン設定のお願い（8/4まで）",
+   "score": 5,
+   "reasons": [
+    "件名に「Facebook」があるが送信元が tabelog.com",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "60875",
+   "folder": "INBOX",
+   "date": "2024-07-16T22:26:12+00:00",
+   "name": "TP-Link",
+   "address": "marketing.jp@newsletter.tp-link.com",
+   "subject": "【いよいよ開催！】Amazonプライムデー",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
+    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
+   ]
+  },
+  {
+   "uid": "60772",
+   "folder": "INBOX",
+   "date": "2024-07-14T02:50:00+09:00",
+   "name": "三井住友カード",
+   "address": "pga@cankalozc.com",
+   "subject": "【三井住友カード】ご請求金額確定のご案内",
+   "score": 5,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が cankalozc.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "60699",
+   "folder": "INBOX",
+   "date": "2024-07-11T05:57:06+00:00",
+   "name": "TP-Link",
+   "address": "marketing.jp@newsletter.tp-link.com",
+   "subject": "Amazonプライムデー先行セール7/11（木）スタート！🎉",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
+    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
+   ]
+  },
+  {
+   "uid": "60579",
+   "folder": "INBOX",
+   "date": "2024-07-06T23:53:11+09:00",
+   "name": "メルカリ",
+   "address": "premonition@ekosistr.com",
+   "subject": "【メルカリ】メルカリの事務局からのお知らせ",
+   "score": 8,
+   "reasons": [
+    "「メルカリ」を名乗っているが送信元が ekosistr.com",
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「アカウントの⁤使用を停止」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "60492",
+   "folder": "INBOX",
+   "date": "2024-07-04T13:43:45+09:00",
+   "name": "食べログ",
+   "address": "info-noreply@tabelog.com",
+   "subject": "【重要】Facebookアカウント連携終了に伴うログイン設定のお願い（8/4まで）",
+   "score": 5,
+   "reasons": [
+    "件名に「Facebook」があるが送信元が tabelog.com",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "60005",
+   "folder": "INBOX",
+   "date": "2024-06-16T05:23:35+08:00",
+   "name": "東京電力エナジーパートナー",
+   "address": "Ralph-sawano@frazier-if.emiright.com",
+   "subject": "【重要なお知らせ】未払いの電気料金についてご連絡させていただくものです",
+   "score": 7,
+   "reasons": [
+    "「東京電力」を名乗っているが送信元が frazier-if.emiright.com",
+    "返信先が別ドメイン（mail.yahoo.co.jp）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "59939",
+   "folder": "INBOX",
+   "date": "2024-06-13T09:20:16+00:00",
+   "name": "Sarina Meyer (DT Offer Wall)",
+   "address": "support@fybercs.zendesk.com",
+   "subject": "",
+   "score": 4,
+   "reasons": [
+    "件名が空、または意味のない文字だけ"
+   ]
+  },
+  {
+   "uid": "59799",
+   "folder": "INBOX",
+   "date": "2024-06-07T14:56:47+00:00",
+   "name": "Sarina Meyer (DT Offer Wall)",
+   "address": "support@fybercs.zendesk.com",
+   "subject": "",
+   "score": 4,
+   "reasons": [
+    "件名が空、または意味のない文字だけ"
+   ]
+  },
+  {
+   "uid": "59736",
+   "folder": "INBOX",
+   "date": "2024-06-05T05:35:35+00:00",
+   "name": "TP-Link",
+   "address": "marketing.jp@newsletter.tp-link.com",
+   "subject": "《開催中》楽天スーパーSALE",
+   "score": 6,
+   "reasons": [
+    "件名に「楽天」があるが送信元が newsletter.tp-link.com",
+    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
+   ]
+  },
+  {
+   "uid": "59659",
+   "folder": "INBOX",
+   "date": "2024-06-02T12:03:10+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【JCB会員限定】東京ディズニーランド(R)完全貸切キャンペーンのご案内",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が tscubic.com",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "59613",
+   "folder": "INBOX",
+   "date": "2024-05-31T18:06:29+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【6/2まで！】 5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "59460",
+   "folder": "INBOX",
+   "date": "2024-05-26T10:10:19+08:00",
+   "name": "Amazon.co.jp",
+   "address": "sesheighrxvv@hotmail.com",
+   "subject": "Amazon.co.jpのご注文(#249-7946865-2504639)の商品 1 点が発送されました",
+   "score": 9,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が hotmail.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントを凍結」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "59409",
+   "folder": "INBOX",
+   "date": "2024-05-24T18:05:31+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【まもなく終了】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "59330",
+   "folder": "INBOX",
+   "date": "2024-05-22T10:00:26+09:00",
+   "name": "えきねっと",
+   "address": "admin@tritrugrace.com",
+   "subject": "【重要なお知らせ】会員情報変更および退会に関するお知らせ",
+   "score": 6,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が tritrugrace.com",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "59044",
+   "folder": "INBOX",
+   "date": "2024-05-13T09:37:30+09:00",
+   "name": "info",
+   "address": "hbdmfdtifh@mail-wintic.cn",
+   "subject": "【三井住友カード】ご請求金額確定のご案内",
+   "score": 8,
+   "reasons": [
+    "件名に「三井住友」があるが送信元が mail-wintic.cn",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 1 種類）",
+    "怪しいドメイン（mail-wintic.cn）"
+   ]
+  },
+  {
+   "uid": "59015",
+   "folder": "INBOX",
+   "date": "2024-05-12T01:10:47+08:00",
+   "name": "東京電力エナジーパートナー",
+   "address": "Jack-sawano@galvan-camera.tsheh.com",
+   "subject": "【重要なお知らせ】未払いの電気料金についてご連絡させていただくものです",
+   "score": 7,
+   "reasons": [
+    "「東京電力」を名乗っているが送信元が galvan-camera.tsheh.com",
+    "返信先が別ドメイン（amazon.co.jp）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "58998",
+   "folder": "INBOX",
+   "date": "2024-05-11T11:12:47+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【60名様に当たる！】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "59001",
+   "folder": "INBOX",
+   "date": "2024-05-11T10:37:35+08:00",
+   "name": "東京電力エナジーパートナー",
+   "address": "Merlin-sawano@yang-lee-better.piant.com",
+   "subject": "【重要なお知らせ】未払いの電気料金についてご連絡させていただくものです",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「東京電力」を名乗っているが送信元が yang-lee-better.piant.com",
+    "返信先が別ドメイン（mail.yahoo.co.jp）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "58835",
+   "folder": "INBOX",
+   "date": "2024-05-03T19:58:31+08:00",
+   "name": "東京電力エナジーパートナー",
+   "address": "Iver-sawano@hanson-bag.ukief.com",
+   "subject": "【重要なお知らせ】未払いの電気料金についてご連絡させていただくものです",
+   "score": 7,
+   "reasons": [
+    "「東京電力」を名乗っているが送信元が hanson-bag.ukief.com",
+    "返信先が別ドメイン（jalan.net）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "58804",
+   "folder": "INBOX",
+   "date": "2024-05-02T02:43:19+00:00",
+   "name": "出前館 ",
+   "address": "support@demae-can.com",
+   "subject": "【出前館×三菱UFJカード】キャンペーン♪",
+   "score": 4,
+   "reasons": [
+    "件名に「三菱UFJ」があるが送信元が demae-can.com",
+    "あおり文句（「ポイント5円相当の商品と交換」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "58748",
+   "folder": "INBOX",
+   "date": "2024-04-28T11:05:33+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【要エントリー】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "58520",
+   "folder": "INBOX",
+   "date": "2024-04-17T18:05:11+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【要エントリー】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "58220",
+   "folder": "INBOX",
+   "date": "2024-04-02T18:04:27+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【NEW】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "58191",
+   "folder": "INBOX",
+   "date": "2024-03-31T10:18:38+08:00",
+   "name": "東京電力エナジーパートナー",
+   "address": "theteathetbdhjdv@hotmail.com",
+   "subject": "【重要なお知らせ】未払いの電気料金についてご連絡させていただくものです。お客様のお支払い方法が承認されません",
+   "score": 10,
+   "reasons": [
+    "「東京電力」を名乗っているが送信元が hotmail.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）",
+    "怪しいドメイン（nmkv2e.cn）"
+   ]
+  },
+  {
+   "uid": "58138",
+   "folder": "INBOX",
+   "date": "2024-03-27T01:12:58-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 新生活応援セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "58119",
+   "folder": "INBOX",
+   "date": "2024-03-26T02:48:30-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "法人向け Surface 新製品登場",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57996",
+   "folder": "INBOX",
+   "date": "2024-03-19T02:26:53-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "公式ストア限定 15% off プロモーション コード",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57920",
+   "folder": "INBOX",
+   "date": "2024-03-15T01:19:00-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 新生活応援セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57892",
+   "folder": "INBOX",
+   "date": "2024-03-14T07:53:57+09:00",
+   "name": "e-Tax（国税電子申告・納税システム）",
+   "address": "succ@himaq.cn",
+   "subject": "税務署からのお知らせ【宛名の登録確認及び秘密の質問等の登録に関するお知らせ】",
+   "score": 8,
+   "reasons": [
+    "「国税庁」を名乗っているが送信元が himaq.cn",
+    "あおり文句（「24時間以内」など 2 種類）",
+    "怪しいドメイン（himaq.cn）"
+   ]
+  },
+  {
+   "uid": "57848",
+   "folder": "INBOX",
+   "date": "2024-03-12T04:21:58+00:00",
+   "name": "",
+   "address": "no-reply@sender3.auth.digital.panasonic.com",
+   "subject": "CLUB Panasonic認証コードご入力のお願い",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（sender3.auth.digital.panasonic.com）",
+    "何階層もある使い捨てのような送信元（sender3.auth.digital.panasonic.com）"
+   ]
+  },
+  {
+   "uid": "57847",
+   "folder": "INBOX",
+   "date": "2024-03-12T04:17:54+00:00",
+   "name": "",
+   "address": "no-reply@sender3.auth.digital.panasonic.com",
+   "subject": "CLUB Panasonic認証コードご入力のお願い",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（sender3.auth.digital.panasonic.com）",
+    "何階層もある使い捨てのような送信元（sender3.auth.digital.panasonic.com）"
+   ]
+  },
+  {
+   "uid": "57826",
+   "folder": "INBOX",
+   "date": "2024-03-11T16:43:22+08:00",
+   "name": "Amazon.co.jp",
+   "address": "Wood-sawano@stephens-area.tolerancet.com",
+   "subject": "Amazonアカウント情報更新とプライム特典のご案内",
+   "score": 5,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が stephens-area.tolerancet.com",
+    "あおり文句（「アカウントの制限」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "57810",
+   "folder": "INBOX",
+   "date": "2024-03-10T21:01:27+08:00",
+   "name": "三井住友カード",
+   "address": "Stranger-sawano@short-into.eventblank.com",
+   "subject": "【三井住友カード】ご利用確認のお願い",
+   "score": 6,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が short-into.eventblank.com",
+    "あおり文句（「利用を制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57758",
+   "folder": "INBOX",
+   "date": "2024-03-08T02:11:53-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57708",
+   "folder": "INBOX",
+   "date": "2024-03-07T14:07:55+09:00",
+   "name": "イオンフィナンシャルサービス株式会社",
+   "address": "information@ma2.email.aeon.co.jp",
+   "subject": "【重要】アプリ「イオンウォレット」の推奨環境外端末へのアプリ配信終了について",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（ma2.email.aeon.co.jp）",
+    "あおり文句（「セキュリティ強化」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57687",
+   "folder": "INBOX",
+   "date": "2024-03-06T06:55:03+09:00",
+   "name": "e-Tax（国税電子申告・納税システム）",
+   "address": "succ@wluwsvp.cn",
+   "subject": "税務署からのお知らせ【宛名の登録確認及び秘密の質問等の登録に関するお知らせ】",
+   "score": 8,
+   "reasons": [
+    "「国税庁」を名乗っているが送信元が wluwsvp.cn",
+    "あおり文句（「24時間以内」など 2 種類）",
+    "怪しいドメイン（wluwsvp.cn）"
+   ]
+  },
+  {
+   "uid": "57676",
+   "folder": "INBOX",
+   "date": "2024-03-05T20:38:37+08:00",
+   "name": "三井住友カード",
+   "address": "Dylan-sawano@bryant-gibson-design.buytales.com",
+   "subject": "【重要】三井住友カードからの重要なセキュリティ更新",
+   "score": 7,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が bryant-gibson-design.buytales.com",
+    "あおり文句（「アカウントの制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "57638",
+   "folder": "INBOX",
+   "date": "2024-03-03T10:45:37+08:00",
+   "name": "アマゾン",
+   "address": "Isaiah-sawano@jones-put.mikebox.com",
+   "subject": "ご注意：アカウント凍結のお知らせと更新手順",
+   "score": 6,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が jones-put.mikebox.com",
+    "あおり文句（「アカウント凍結」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57628",
+   "folder": "INBOX",
+   "date": "2024-03-02T18:35:10+08:00",
+   "name": "Amazon.co.jp",
+   "address": "Simona-sawano@price-party.bankabsicherung.com",
+   "subject": "Amazon Prime会員の皆様への重要なお知らせ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Amazon」を名乗っているが送信元が price-party.bankabsicherung.com",
+    "あおり文句（「お支払い方法に関して、問題が確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57612",
+   "folder": "INBOX",
+   "date": "2024-03-02T01:36:45+08:00",
+   "name": "アマゾン",
+   "address": "Victorious-sawano@jones-quickly.jipatha.com",
+   "subject": "ご注意：アカウント凍結のお知らせと更新手順",
+   "score": 6,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が jones-quickly.jipatha.com",
+    "あおり文句（「アカウント凍結」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57591",
+   "folder": "INBOX",
+   "date": "2024-02-29T02:13:51-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57516",
+   "folder": "INBOX",
+   "date": "2024-02-25T12:17:46+08:00",
+   "name": "三井住友カード",
+   "address": "Lolita-sawano@summers-country.ng5555.com",
+   "subject": "【重要】三井住友カードからの重要なセキュリティ更新",
+   "score": 6,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が summers-country.ng5555.com",
+    "あおり文句（「セキュリティを一層強化」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57470",
+   "folder": "INBOX",
+   "date": "2024-02-22T02:14:02-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "人気の Surface デバイスがお買い得セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57383",
+   "folder": "INBOX",
+   "date": "2024-02-16T02:23:42-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "公式ストア限定で Surface がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57298",
+   "folder": "INBOX",
+   "date": "2024-02-09T02:36:58-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "公式ストアのお得な学割とキャンペーン実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57259",
+   "folder": "INBOX",
+   "date": "2024-02-06T23:37:34+08:00",
+   "name": "イオンカード",
+   "address": "Quintessa-sawano@ryan-performance.3eit.com",
+   "subject": "【重要】イオンカードからの重要なセキュリティ更新",
+   "score": 7,
+   "reasons": [
+    "「イオン」を名乗っているが送信元が ryan-performance.3eit.com",
+    "あおり文句（「ご利用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "57256",
+   "folder": "INBOX",
+   "date": "2024-02-06T02:13:04-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Xbox お得な加入プランや先行販売商品のご案内",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57204",
+   "folder": "INBOX",
+   "date": "2024-02-02T02:12:44-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Microsoft 公式ストアのお買い得情報",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57142",
+   "folder": "INBOX",
+   "date": "2024-01-29T10:56:02+08:00",
+   "name": "エポスカード",
+   "address": "smeckeajryhic@hotmail.com",
+   "subject": "【エポスカード】重要なお知らせ ",
+   "score": 5,
+   "reasons": [
+    "「エポス」を名乗っているが送信元が hotmail.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "57113",
+   "folder": "INBOX",
+   "date": "2024-01-26T02:12:15-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Microsoft 公式ストアのお得なキャンペーン実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "57014",
+   "folder": "INBOX",
+   "date": "2024-01-19T18:41:45+09:00",
+   "name": "ぐるなびグルメニュース",
+   "address": "gnavi-member@gnavi.co.jp",
+   "subject": "★ポイント付★[PR]【新年会はJCBでもっとお得に！】総額500万ポイントプレゼントキャンペーン実施中！【ぐるなび】",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が gnavi.co.jp",
+    "返信先が別ドメイン（contact-gnavi.jp）"
+   ]
+  },
+  {
+   "uid": "57011",
+   "folder": "INBOX",
+   "date": "2024-01-19T02:12:45-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "人気の Surface デバイスがお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56986",
+   "folder": "INBOX",
+   "date": "2024-01-18T14:01:39+09:00",
+   "name": "イオンフィナンシャルサービス株式会社",
+   "address": "information@ma2.email.aeon.co.jp",
+   "subject": "【重要】ポイント交換商品の取扱いについて",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（ma2.email.aeon.co.jp）",
+    "あおり文句（「ポイント交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "56873",
+   "folder": "INBOX",
+   "date": "2024-01-12T15:32:13+09:00",
+   "name": "ぐるなびグルメニュース",
+   "address": "gnavi-member@gnavi.co.jp",
+   "subject": "＜ポイント付＞[PR]【新年会はJCBでもっとお得に！】総額500万ポイントプレゼントキャンペーン実施中！【ぐるなび】",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が gnavi.co.jp",
+    "返信先が別ドメイン（contact-gnavi.jp）"
+   ]
+  },
+  {
+   "uid": "56875",
+   "folder": "INBOX",
+   "date": "2024-01-12T02:15:33-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "人気の Surface デバイスが学割で最大 10% off",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56848",
+   "folder": "INBOX",
+   "date": "2024-01-10T17:06:08+09:00",
+   "name": "イオンスクエアメンバーニュース",
+   "address": "information@ma2.email.aeon.co.jp",
+   "subject": "【ネットショッピングの前にご確認ください】3Dセキュアのご登録をお願いします",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（ma2.email.aeon.co.jp）",
+    "あおり文句（「不正利用」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "56821",
+   "folder": "INBOX",
+   "date": "2024-01-09T15:39:48+09:00",
+   "name": "ぐるなびグルメニュース",
+   "address": "gnavi-member@gnavi.co.jp",
+   "subject": "★ポイント付★[PR]【新年会はJCBでもっとお得に！】総額500万ポイントプレゼントキャンペーン実施中！【ぐるなび】",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が gnavi.co.jp",
+    "返信先が別ドメイン（contact-gnavi.jp）"
+   ]
+  },
+  {
+   "uid": "56775",
+   "folder": "INBOX",
+   "date": "2024-01-05T02:13:22-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Go 3 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56678",
+   "folder": "INBOX",
+   "date": "2023-12-29T02:12:03-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "全ての Surface デバイスとアクセサリが学割で購入可能",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56660",
+   "folder": "INBOX",
+   "date": "2023-12-28T16:30:10+08:00",
+   "name": "Amazon.co.jp",
+   "address": "qgbdcje@hotmail.com",
+   "subject": "お知らせ",
+   "score": 7,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が hotmail.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "56636",
+   "folder": "INBOX",
+   "date": "2023-12-27T05:32:26+08:00",
+   "name": "Amazon.co.jp",
+   "address": "slathifcnfq@hotmail.com",
+   "subject": "マークしたAmazon商品は間もなく配達されます",
+   "score": 9,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が hotmail.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントを凍結」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "56601",
+   "folder": "INBOX",
+   "date": "2023-12-25T00:13:08+01:00",
+   "name": "BIGLOBEカスタマーサポート%",
+   "address": "wa25378@pk9.so-net.ne.jp",
+   "subject": "BIGLOBEクラウドメールサービス提供終了のお知らせ-sawano@mtf.biglobe.ne.jp",
+   "score": 6,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が pk9.so-net.ne.jp",
+    "使い捨てのような送信元（pk9.so-net.ne.jp）"
+   ]
+  },
+  {
+   "uid": "56599",
+   "folder": "INBOX",
+   "date": "2023-12-24T11:24:29+00:00",
+   "name": "BIGLOBEカスタマーサポート%",
+   "address": "t-onza@pk9.so-net.ne.jp",
+   "subject": "BIGLOBEクラウドメールサービス提供終了のお知らせ-sawano@mtf.biglobe.ne.jp",
+   "score": 6,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が pk9.so-net.ne.jp",
+    "使い捨てのような送信元（pk9.so-net.ne.jp）"
+   ]
+  },
+  {
+   "uid": "56561",
+   "folder": "INBOX",
+   "date": "2023-12-22T02:14:22-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "クリスマス ＆ ウインター セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56432",
+   "folder": "INBOX",
+   "date": "2023-12-15T02:13:29-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "クリスマス ＆ ウインター セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56389",
+   "folder": "INBOX",
+   "date": "2023-12-13T10:47:06+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "《即時付与ですぐ使える！》PayPay商品券【さとふる通信】",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が satofull.co.jp",
+    "あおり文句（「本人確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "56384",
+   "folder": "INBOX",
+   "date": "2023-12-12T21:39:07+08:00",
+   "name": "マイナポイント事務局",
+   "address": "henlinruffa@hotmail.com",
+   "subject": "Amazon.co.jpでのご注文506-0588963-3242368の商品 1 点が発送されました",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が hotmail.com",
+    "あおり文句（「アカウントを凍結」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "56321",
+   "folder": "INBOX",
+   "date": "2023-12-08T03:06:14-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品が特別価格でお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56210",
+   "folder": "INBOX",
+   "date": "2023-12-01T03:34:40+00:00",
+   "name": "TP-Link",
+   "address": "marketing.jp@newsletter.tp-link.com",
+   "subject": "Amazon Black Friday本日まで！",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
+    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
+   ]
+  },
+  {
+   "uid": "56168",
+   "folder": "INBOX",
+   "date": "2023-11-28T02:11:41-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "人気の Surface Pro 9 などがお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "56102",
+   "folder": "INBOX",
+   "date": "2023-11-24T14:32:22+00:00",
+   "name": "TP-Link",
+   "address": "marketing.jp@newsletter.tp-link.com",
+   "subject": "Amazon Black Friday開催！",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
+    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
+   ]
+  },
+  {
+   "uid": "56095",
+   "folder": "INBOX",
+   "date": "2023-11-24T01:09:19-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "ブラックフライデーセール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "55979",
+   "folder": "INBOX",
+   "date": "2023-11-19T09:49:13+08:00",
+   "name": "さくらインターネット",
+   "address": "support@sakura.ad.jp",
+   "subject": "11月度 クレジットカード決済のお知らせ [請求書No.30302996]",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「お支払い方法へは変更」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "55959",
+   "folder": "INBOX",
+   "date": "2023-11-18T10:59:55+08:00",
+   "name": "さくらインターネット",
+   "address": "support@sakura.ad.jp",
+   "subject": "11月度 クレジットカード決済のお知らせ [請求書No.30302996]",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「お支払い方法へは変更」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "55949",
+   "folder": "INBOX",
+   "date": "2023-11-17T02:41:32-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "ブラック フライデー セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "55815",
+   "folder": "INBOX",
+   "date": "2023-11-10T10:47:23+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "＼明日11日(土)限定開催！／最大25％もらえる3＋8で11日限定キャンペーン【さとふる通信】号外",
+   "score": 6,
+   "reasons": [
+    "件名に「イープラス」があるが送信元が satofull.co.jp",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "55821",
+   "folder": "INBOX",
+   "date": "2023-11-10T03:38:36-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "いい買い物の日セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "55803",
+   "folder": "INBOX",
+   "date": "2023-11-09T17:50:02+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "＜JCB会員限定＞JR Webチケットサービスで最大20％キャッシュバック！",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「支払い方法をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "55713",
+   "folder": "INBOX",
+   "date": "2023-11-05T01:52:35+08:00",
+   "name": "三井住友カード",
+   "address": "net789@smbc.co.jp",
+   "subject": "【三井住友カード】お支払い日のご案内",
+   "score": 4,
+   "reasons": [
+    "個人名のようなアドレスが smbc.co.jp から届いている",
+    "あおり文句（「利用を一時停止」など 5 種類）"
+   ]
+  },
+  {
+   "uid": "55585",
+   "folder": "INBOX",
+   "date": "2023-10-29T12:01:06+09:00",
+   "name": "TSUTAYA通販メール",
+   "address": "shop@mail2.tsutaya.co.jp",
+   "subject": "【重要】TSUTAYAオンラインショッピング_自宅配送 クレジットカード決済再開のお知らせ",
+   "score": 4,
+   "reasons": [
+    "配送の連絡を名乗るが送信元が mail2.tsutaya.co.jp",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "55533",
+   "folder": "INBOX",
+   "date": "2023-10-26T02:46:47-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "【お買い得情報】Microsoft Store 特別価格でセール中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "55352",
+   "folder": "INBOX",
+   "date": "2023-10-18T02:44:34-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "55342",
+   "folder": "INBOX",
+   "date": "2023-10-17T19:49:40+00:00",
+   "name": "ＥＴＣ利用照会サービス",
+   "address": "500877296728744@mail.my.ymobile.jp",
+   "subject": "【重要なお知らせ】解約予告のお知らせ（ＥＴＣ利用照会サービス）",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「ETC」を名乗っているが送信元が mail.my.ymobile.jp",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "55324",
+   "folder": "INBOX",
+   "date": "2023-10-16T17:49:25+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "＜JCB会員限定＞JR Webチケットサービスで最大20％キャッシュバック！",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「支払い方法をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "55287",
+   "folder": "INBOX",
+   "date": "2023-10-14T10:14:02+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "＼指定日配送ができる！／お届け日時が選べるお礼品特集【さとふる通信】",
+   "score": 4,
+   "reasons": [
+    "配送の連絡を名乗るが送信元が satofull.co.jp",
+    "あおり文句（「当選」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "55140",
+   "folder": "INBOX",
+   "date": "2023-10-05T02:18:02-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "販売開始: 新しい Surface Laptop Studio 2",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54972",
+   "folder": "INBOX",
+   "date": "2023-09-26T03:35:04-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "10/3 発売: Surface 史上最もパワフル",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54838",
+   "folder": "INBOX",
+   "date": "2023-09-19T22:57:39-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54798",
+   "folder": "INBOX",
+   "date": "2023-09-19T06:59:50+08:00",
+   "name": "ＥＴＣ利用照会",
+   "address": "admin@amuaue.com",
+   "subject": "【重要なお知らせ】解約予告のお知らせ（ＥＴＣ利用照会サービス）",
+   "score": 5,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が amuaue.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "54759",
+   "folder": "INBOX",
+   "date": "2023-09-17T12:23:44+08:00",
+   "name": "ＥＴＣ利用照会",
+   "address": "admin@etcs1s.com",
+   "subject": "【重要なお知らせ】解約予告のお知らせ（ＥＴＣ利用照会サービス）",
+   "score": 5,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が etcs1s.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "54713",
+   "folder": "INBOX",
+   "date": "2023-09-15T02:40:36-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54498",
+   "folder": "INBOX",
+   "date": "2023-09-05T03:12:51-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Xbox Game Pass で Starfield を発売初日から冒険しよう",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54441",
+   "folder": "INBOX",
+   "date": "2023-09-01T02:46:58-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54303",
+   "folder": "INBOX",
+   "date": "2023-08-25T17:56:51+08:00",
+   "name": "三井住友銀行",
+   "address": "byfjzwdpyv-sawano@amazon.co.jp",
+   "subject": "【三井住友カード】ご請求金額確定のご案内",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "54299",
+   "folder": "INBOX",
+   "date": "2023-08-25T02:27:03-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54268",
+   "folder": "INBOX",
+   "date": "2023-08-24T12:09:10+09:00",
+   "name": "ピザーラ公式メルマガ",
+   "address": "pizza-la@pizza-la.co.jp",
+   "subject": "【新(辛)登場の 旨辛ピザ!】ビール1年分がもらえるInstagramキャンペーンも開催中★",
+   "score": 4,
+   "reasons": [
+    "件名に「Instagram」があるが送信元が pizza-la.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "54128",
+   "folder": "INBOX",
+   "date": "2023-08-17T02:24:35-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 製品がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "54014",
+   "folder": "INBOX",
+   "date": "2023-08-10T03:13:02-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Pro 9 や Surface Laptop 5 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "53966",
+   "folder": "INBOX",
+   "date": "2023-08-09T04:08:16+08:00",
+   "name": "Amazon.co.jp",
+   "address": "uepkrpumwas@hotmail.com",
+   "subject": "Amazon.co.jpでのご注文506-0588623-3242366の商品 1 点が発送されました",
+   "score": 7,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が hotmail.com",
+    "あおり文句（「アカウントを凍結」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "53839",
+   "folder": "INBOX",
+   "date": "2023-08-02T23:30:37+00:00",
+   "name": "",
+   "address": "no-reply@sender3.auth.digital.panasonic.com",
+   "subject": "CLUB Panasonicパスワード再設定のお知らせ",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（sender3.auth.digital.panasonic.com）",
+    "何階層もある使い捨てのような送信元（sender3.auth.digital.panasonic.com）"
+   ]
+  },
+  {
+   "uid": "53804",
+   "folder": "INBOX",
+   "date": "2023-08-01T11:11:28+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【重要なお知らせ】Apple Pay利用規定（クレジットカード用）の改定について[TS CUBIC]",
+   "score": 4,
+   "reasons": [
+    "件名に「Apple」があるが送信元が tscubic.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "53778",
+   "folder": "INBOX",
+   "date": "2023-07-31T05:00:55+08:00",
+   "name": "Amazon.co.jp",
+   "address": "uvtxuspp@hotmail.com",
+   "subject": "お知らせ",
+   "score": 5,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が hotmail.com",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "53709",
+   "folder": "INBOX",
+   "date": "2023-07-27T03:28:37-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Studio が最大 49,500 円 OFF",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "53635",
+   "folder": "INBOX",
+   "date": "2023-07-24T12:41:55+08:00",
+   "name": "Amazon.co.jp",
+   "address": "cdukhu@hotmail.com",
+   "subject": "お知らせ",
+   "score": 5,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が hotmail.com",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "53594",
+   "folder": "INBOX",
+   "date": "2023-07-21T03:48:01-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Pro 9 が最大 60,500 円 OFF",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "53392",
+   "folder": "INBOX",
+   "date": "2023-07-11T02:14:12-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Pro 9 や Surface Laptop 5 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "53026",
+   "folder": "INBOX",
+   "date": "2023-06-27T18:14:43+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【6/30まで！】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52928",
+   "folder": "INBOX",
+   "date": "2023-06-23T09:48:45+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "《ご自宅以外の住所への配送もOK！》ふるさとからのお中元特集2023【さとふる通信】",
+   "score": 4,
+   "reasons": [
+    "配送の連絡を名乗るが送信元が satofull.co.jp",
+    "あおり文句（「本人確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "52935",
+   "folder": "INBOX",
+   "date": "2023-06-23T01:09:57-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Pro 9 や Surface Laptop 5 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52892",
+   "folder": "INBOX",
+   "date": "2023-06-21T18:14:31+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【本日開始】5万円分のJCBギフトカードプレゼントキャンペーン",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52893",
+   "folder": "INBOX",
+   "date": "2023-06-21T03:57:44-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Xbox Series S – 1TB (ブラック) が登場",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52788",
+   "folder": "INBOX",
+   "date": "2023-06-16T02:14:31-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Studio がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52724",
+   "folder": "INBOX",
+   "date": "2023-06-13T03:34:14-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52640",
+   "folder": "INBOX",
+   "date": "2023-06-09T02:14:32-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Go 2 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52638",
+   "folder": "INBOX",
+   "date": "2023-06-09T01:11:52-06:00",
+   "name": "Panasonic Store Plus",
+   "address": "send@panasonic.jp",
+   "subject": "【重要なお知らせ】Panasonic Storeショッピング規約改定のお知らせ（改定日 2023年7月10日）",
+   "score": 5,
+   "reasons": [
+    "「イープラス」を名乗っているが送信元が panasonic.jp",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52595",
+   "folder": "INBOX",
+   "date": "2023-06-08T04:59:52+09:00",
+   "name": "ETCサービス",
+   "address": "etc-dcfdswwarnqm@verizon.net",
+   "subject": "重要：ETCサービスシステムのアップグレードとログイン情報について",
+   "score": 6,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が verizon.net",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "52575",
+   "folder": "INBOX",
+   "date": "2023-06-06T21:32:38+09:00",
+   "name": "Apple",
+   "address": "apple@a4f4119f89b1b76fce5e7ca2e89b9612.konicaminolta.jp",
+   "subject": "Apple お客様のアカウント認証に関する重要なお知らせ",
+   "score": 7,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が a4f4119f89b1b76fce5e7ca2e89b9612.konicaminolta.jp",
+    "あおり文句（「アカウントは一時的に凍結」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "52489",
+   "folder": "INBOX",
+   "date": "2023-06-02T02:15:37-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Go 2 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52430",
+   "folder": "INBOX",
+   "date": "2023-05-30T02:15:21-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "再入荷お知らせメールを登録しよう",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52372",
+   "folder": "INBOX",
+   "date": "2023-05-26T02:14:58-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 学生割引（学生・保護者・教職者対象）",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52350",
+   "folder": "INBOX",
+   "date": "2023-05-25T02:13:24-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "【予約注文受付中】Xbox Series X Diablo 4 同梱版",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52232",
+   "folder": "INBOX",
+   "date": "2023-05-19T02:13:31-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Studio がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52198",
+   "folder": "INBOX",
+   "date": "2023-05-17T02:14:02-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Microsoft 365 および Office 製品の価格改定について",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "52090",
+   "folder": "INBOX",
+   "date": "2023-05-12T03:07:58-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "【数量限定】Surface Laptop 4 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51923",
+   "folder": "INBOX",
+   "date": "2023-05-04T10:01:40+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "《即時付与ですぐ使える！》PayPay商品券【さとふる通信】",
+   "score": 4,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が satofull.co.jp",
+    "あおり文句（「ポイントはPayPayポイントに交換」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51831",
+   "folder": "INBOX",
+   "date": "2023-04-28T02:43:49-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "【数量限定】Surface Laptop 4 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51761",
+   "folder": "INBOX",
+   "date": "2023-04-25T10:46:20+00:00",
+   "name": "今すぐ情報を更新する",
+   "address": "mizcle6987@selfserviceib.com",
+   "subject": "Prime会費の支払いに失敗しました",
+   "score": 5,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が selfserviceib.com",
+    "個人名のようなアドレスが selfserviceib.com から届いている",
+    "あおり文句（「お支払方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51739",
+   "folder": "INBOX",
+   "date": "2023-04-24T17:11:53-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Pro 9 が16,500 円 (税込）OFF",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51659",
+   "folder": "INBOX",
+   "date": "2023-04-21T09:49:23+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "《GWのお出かけでも利用可能！》PayPay商品券【さとふる通信】",
+   "score": 4,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が satofull.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51652",
+   "folder": "INBOX",
+   "date": "2023-04-20T03:13:40-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "4 月 22 日はアースデイです",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51580",
+   "folder": "INBOX",
+   "date": "2023-04-16T23:48:30+00:00",
+   "name": "Amazon.co.jp",
+   "address": "mvvinfagsuowkii@amazon.co.jp",
+   "subject": "【Amazon】システム更新に伴うアカウント確認 - メールアドレスを認証してください",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「アカウントは自動的に停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "51536",
+   "folder": "INBOX",
+   "date": "2023-04-14T02:13:28-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop 5 がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51425",
+   "folder": "INBOX",
+   "date": "2023-04-08T11:42:10+09:00",
+   "name": "アマゾン",
+   "address": "oqganxt@service.uvrqiud.cn",
+   "subject": "注意Amazonアカウントの異常は解除されていません",
+   "score": 8,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が service.uvrqiud.cn",
+    "あおり文句（「アカウントの制限や停止」など 2 種類）",
+    "怪しいドメイン（service.uvrqiud.cn）"
+   ]
+  },
+  {
+   "uid": "51404",
+   "folder": "INBOX",
+   "date": "2023-04-07T02:11:37-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop Studio がお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51357",
+   "folder": "INBOX",
+   "date": "2023-04-05T13:26:39+09:00",
+   "name": "タイムズクラブ",
+   "address": "magazine@timesclub.jp",
+   "subject": "【4/16まで】超ペイペイジャンボ開催中＆PayPayで精算可能／タイムズクラブアプリ",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が timesclub.jp",
+    "あおり文句（「ポイントの確認/交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "51258",
+   "folder": "INBOX",
+   "date": "2023-03-29T02:12:40-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "セール終了間近",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51182",
+   "folder": "INBOX",
+   "date": "2023-03-24T02:12:54-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 新生活応援セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51111",
+   "folder": "INBOX",
+   "date": "2023-03-20T01:12:17-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 学生割引（学生・保護者・教職者対象）",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "51024",
+   "folder": "INBOX",
+   "date": "2023-03-15T08:39:40+09:00",
+   "name": "タイムズクラブ",
+   "address": "magazine@timesclub.jp",
+   "subject": "タイムズクラブアプリ／PayPayで精算可能＆超ペイペイジャンボ開催中！",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が timesclub.jp",
+    "あおり文句（「ポイントの確認/交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "51032",
+   "folder": "INBOX",
+   "date": "2023-03-15T02:59:09-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Pro 9 が16,500 円 OFF",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50964",
+   "folder": "INBOX",
+   "date": "2023-03-10T02:15:02-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface 新生活応援セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50777",
+   "folder": "INBOX",
+   "date": "2023-02-28T10:52:44+09:00",
+   "name": "Apple",
+   "address": "4l0ixbu7@a9f1wyg6p.tokyo",
+   "subject": "Apple IDについてよ情報確認 _No92788054450174",
+   "score": 4,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が a9f1wyg6p.tokyo"
+   ]
+  },
+  {
+   "uid": "50718",
+   "folder": "INBOX",
+   "date": "2023-02-24T02:26:57-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "すべての Surface が学割で購入可能",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50653",
+   "folder": "INBOX",
+   "date": "2023-02-22T08:22:37+09:00",
+   "name": "Apple",
+   "address": "qijatkxn@z4gnohf2v.tokyo",
+   "subject": "Apple IDについてよ情報確認 _No83157903238103131",
+   "score": 4,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が z4gnohf2v.tokyo"
+   ]
+  },
+  {
+   "uid": "50585",
+   "folder": "INBOX",
+   "date": "2023-02-19T05:17:16+09:00",
+   "name": "Apple",
+   "address": "o3kslcq7@cetj4z3xp.tokyo",
+   "subject": "Apple IDについてよ情報確認 _No6399903160193111",
+   "score": 6,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が cetj4z3xp.tokyo",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "50554",
+   "folder": "INBOX",
+   "date": "2023-02-17T02:14:38-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50504",
+   "folder": "INBOX",
+   "date": "2023-02-14T15:14:31+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "＜JCB presents＞ユニバーサル・スタジオ・ジャパンハロウィーン貸切キャンペーン2023",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "50443",
+   "folder": "INBOX",
+   "date": "2023-02-10T17:53:26+08:00",
+   "name": "ETCサービス",
+   "address": "sawano@mtf.biglobe.ne.jp",
+   "subject": "【ETC利用照会サービス】ご案内※アカウントのセキュリティの問題メール番号：475381400659",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「アカウントをロック」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "50432",
+   "folder": "INBOX",
+   "date": "2023-02-10T02:22:49-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface Laptop 4 特別版",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50329",
+   "folder": "INBOX",
+   "date": "2023-02-03T02:13:18-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "追加アイテムを同梱した数量限定",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50287",
+   "folder": "INBOX",
+   "date": "2023-01-31T02:30:33-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Microsoft 365 Personal 1 か月無料",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50257",
+   "folder": "INBOX",
+   "date": "2023-01-28T08:55:59+09:00",
+   "name": "Amazon.co.jp",
+   "address": "amazon@momoxinxi.com",
+   "subject": "Amazonプライムの自動更新設定を解除いたしました！確認番号：25410430756",
+   "score": 9,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が momoxinxi.com",
+    "あおり文句（「アカウントの利用制限」など 3 種類）",
+    "怪しいドメイン（www.amzano.co.ip.datyline.shop）"
+   ]
+  },
+  {
+   "uid": "50239",
+   "folder": "INBOX",
+   "date": "2023-01-27T17:11:41+09:00",
+   "name": "ピザーラ公式メルマガ",
+   "address": "pizza-la@pizza-la.co.jp",
+   "subject": "【Instagramキャンペーン開催中!】「オリジナル水性ペン5色入り」が当たるチャンス★",
+   "score": 4,
+   "reasons": [
+    "件名に「Instagram」があるが送信元が pizza-la.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "50232",
+   "folder": "INBOX",
+   "date": "2023-01-26T17:51:55-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新製品の Surface も学割価格で購入可能",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50142",
+   "folder": "INBOX",
+   "date": "2023-01-20T10:02:00+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "《取扱自治体が続々登場！》PayPay商品券【さとふる通信】",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が satofull.co.jp",
+    "あおり文句（「当選」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "50136",
+   "folder": "INBOX",
+   "date": "2023-01-19T02:19:24-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Riot Games が Game Pass に参加",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50103",
+   "folder": "INBOX",
+   "date": "2023-01-17T15:07:39+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "＜JCB presents＞ユニバーサル・スタジオ・ジャパンハロウィーン貸切キャンペーン2023",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が ft.family.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "50105",
+   "folder": "INBOX",
+   "date": "2023-01-17T02:48:18-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "50040",
+   "folder": "INBOX",
+   "date": "2023-01-12T13:13:14+09:00",
+   "name": "タイムズクラブ",
+   "address": "magazine@timesclub.jp",
+   "subject": "タイムズクラブアプリで「PayPay」が利用可能に！",
+   "score": 5,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が timesclub.jp",
+    "あおり文句（「ポイントの確認/交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "49685",
+   "folder": "INBOX",
+   "date": "2022-12-19T18:05:45+09:00",
+   "name": "ファミマＴカードメール",
+   "address": "mail@ft.family.co.jp",
+   "subject": "【重要】Apple Payに関するご案内",
+   "score": 5,
+   "reasons": [
+    "件名に「Apple」があるが送信元が ft.family.co.jp",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "49633",
+   "folder": "INBOX",
+   "date": "2022-12-15T15:09:04+09:00",
+   "name": "ピザーラ公式メルマガ",
+   "address": "pizza-la@pizza-la.co.jp",
+   "subject": "【Instagramキャンペーン開催!】＼バンダイ「ガシャポン」×ピザーラ コラボ企画／",
+   "score": 4,
+   "reasons": [
+    "件名に「Instagram」があるが送信元が pizza-la.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "49617",
+   "folder": "INBOX",
+   "date": "2022-12-14T02:12:46-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "数量限定",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "49579",
+   "folder": "INBOX",
+   "date": "2022-12-12T02:16:03-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "クリスマス セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "49491",
+   "folder": "INBOX",
+   "date": "2022-12-07T02:15:02-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "最大 3,500 円キャッシュバック",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "49391",
+   "folder": "INBOX",
+   "date": "2022-12-01T17:08:27+09:00",
+   "name": "ピザーラ公式メルマガ",
+   "address": "pizza-la@pizza-la.co.jp",
+   "subject": "【クリスマス・年末年始の予約受付開始!】Instagramキャンペーンも開催中♪",
+   "score": 4,
+   "reasons": [
+    "件名に「Instagram」があるが送信元が pizza-la.co.jp",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "49353",
+   "folder": "INBOX",
+   "date": "2022-11-29T00:13:41-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新製品の Surface Pro 9 販売開始",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "49315",
+   "folder": "INBOX",
+   "date": "2022-11-27T10:09:06+09:00",
+   "name": "さとふる通信",
+   "address": "com@satofull.co.jp",
+   "subject": "＼年内の指定日配送ができる！／年内に届くお礼品特集【さとふる通信】",
+   "score": 5,
+   "reasons": [
+    "配送の連絡を名乗るが送信元が satofull.co.jp",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "49247",
+   "folder": "INBOX",
+   "date": "2022-11-22T02:15:51-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "ブラック フライデー セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "49144",
+   "folder": "INBOX",
+   "date": "2022-11-16T09:29:30+09:00",
+   "name": "タイムズクラブ",
+   "address": "magazine@timesclub.jp",
+   "subject": "繋がろうシェアしよう★Instagramはじめました",
+   "score": 5,
+   "reasons": [
+    "件名に「Instagram」があるが送信元が timesclub.jp",
+    "あおり文句（「ポイントの確認/交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "49107",
+   "folder": "INBOX",
+   "date": "2022-11-13T17:44:13+09:00",
+   "name": "U-NEXT",
+   "address": "support@unext-info.jp",
+   "subject": "【サポート】退会完了のお知らせ",
+   "score": 5,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が unext-info.jp",
+    "返信先が別ドメイン（unext.jp）"
+   ]
+  },
+  {
+   "uid": "49106",
+   "folder": "INBOX",
+   "date": "2022-11-13T17:43:40+09:00",
+   "name": "U-NEXT",
+   "address": "support@unext-info.jp",
+   "subject": "【サポート】手続き内容のお知らせ",
+   "score": 6,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が unext-info.jp",
+    "返信先が別ドメイン（unext.jp）",
+    "あおり文句（「契約内容の変更・確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "49105",
+   "folder": "INBOX",
+   "date": "2022-11-13T17:42:54+09:00",
+   "name": "U-NEXT",
+   "address": "support@unext-info.jp",
+   "subject": "【サポート】手続き内容のお知らせ",
+   "score": 6,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が unext-info.jp",
+    "返信先が別ドメイン（unext.jp）",
+    "あおり文句（「契約内容の変更・確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "49104",
+   "folder": "INBOX",
+   "date": "2022-11-13T17:42:13+09:00",
+   "name": "U-NEXT",
+   "address": "support@unext-info.jp",
+   "subject": "webブラウザからログインがありました",
+   "score": 5,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が unext-info.jp",
+    "返信先が別ドメイン（unext.jp）"
+   ]
+  },
+  {
+   "uid": "49011",
+   "folder": "INBOX",
+   "date": "2022-11-07T03:14:46-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "公式ストア限定セール実施中",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "48967",
+   "folder": "INBOX",
+   "date": "2022-11-04T02:20:44-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新製品の Surface Studio 2+ 販売開始",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "48952",
+   "folder": "INBOX",
+   "date": "2022-11-03T16:38:39+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【JCB会員のあなたへ】5,000円プレゼントのチャンス！[TS CUBIC]",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が tscubic.com",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "48608",
+   "folder": "INBOX",
+   "date": "2022-10-09T16:20:46+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "【JCB会員のあなたへ】5,000円プレゼントのチャンス！[TS CUBIC]",
+   "score": 4,
+   "reasons": [
+    "件名に「JCB」があるが送信元が tscubic.com",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "48507",
+   "folder": "INBOX",
+   "date": "2022-09-30T02:47:28+09:00",
+   "name": "えきねっと",
+   "address": "member@real-news-channel.com",
+   "subject": "【重要なお知らせ】「新幹線eチケットサービス」えきねっとアカウントの自動退会処理について",
+   "score": 7,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が real-news-channel.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）",
+    "怪しいドメイン（www.ekl-net.compersonlmemwbloginlabort.shop）"
+   ]
+  },
+  {
+   "uid": "47835",
+   "folder": "INBOX",
+   "date": "2022-08-11T07:56:38+08:00",
+   "name": "【VISAカード】",
+   "address": "support@visa.com",
+   "subject": "【VISAカード】重要なお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（www.vlsa-co.services-confirmation.xyz）"
+   ]
+  },
+  {
+   "uid": "47624",
+   "folder": "INBOX",
+   "date": "2022-07-27T12:38:24+09:00",
+   "name": "モバイルシステムデータサービス（C）",
+   "address": "info@fqjhcuustjwfyrfqqvx.xyz",
+   "subject": "<末日迄> 定額制契約サービスのご利用状況確認　",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（fqjhcuustjwfyrfqqvx.xyz）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（fqjhcuustjwfyrfqqvx.xyz）"
+   ]
+  },
+  {
+   "uid": "47621",
+   "folder": "INBOX",
+   "date": "2022-07-27T11:17:12+09:00",
+   "name": "アプリケーションオンラインデータセンター",
+   "address": "info@ggfvropxcphpcyuryl.click",
+   "subject": "<末日迄> 定額制契約サービスのご利用状況確認　",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（ggfvropxcphpcyuryl.click）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（ggfvropxcphpcyuryl.click）"
+   ]
+  },
+  {
+   "uid": "47479",
+   "folder": "INBOX",
+   "date": "2022-07-18T00:35:32+08:00",
+   "name": "三井住友カード",
+   "address": "contact@vpass.ne.jp",
+   "subject": "【三井住友カード】から緊急なお知らせ [メールコード s1210512]",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「緊急」など 1 種類）",
+    "怪しいドメイン（scmcb-cradrs.juanj.cn）"
+   ]
+  },
+  {
+   "uid": "47463",
+   "folder": "INBOX",
+   "date": "2022-07-15T21:26:45+08:00",
+   "name": "三井住友カード",
+   "address": "contact@vpass.ne.jp",
+   "subject": "三井住友カード【重要】",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（gcdxb.rfppnr.cn）"
+   ]
+  },
+  {
+   "uid": "46926",
+   "folder": "INBOX",
+   "date": "2022-06-07T10:04:18+09:00",
+   "name": "えきねっと",
+   "address": "ekl-net@fangshantg.com",
+   "subject": "アカウントの自動退会処理について【えきねっと】",
+   "score": 4,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が fangshantg.com"
+   ]
+  },
+  {
+   "uid": "46576",
+   "folder": "INBOX",
+   "date": "2022-05-20T06:28:19+09:00",
+   "name": "えきねっと",
+   "address": "ekl-net@bunfis.com",
+   "subject": "【重要】えきねっとアカウントの自動退会処理について",
+   "score": 7,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が bunfis.com",
+    "あおり文句（「【重要】」など 1 種類）",
+    "怪しいドメイン（www.ekl.net.teamwise.shop）"
+   ]
+  },
+  {
+   "uid": "45995",
+   "folder": "INBOX",
+   "date": "2022-04-18T16:37:59+08:00",
+   "name": "",
+   "address": "sawano@mtf.biglobe.ne.jp",
+   "subject": "【三井住友SMBCダイレクト】から重要なお知らせ",
+   "score": 5,
+   "reasons": [
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（kjhjgh.78a3b3.cn）"
+   ]
+  },
+  {
+   "uid": "45939",
+   "folder": "INBOX",
+   "date": "2022-04-16T19:12:14+08:00",
+   "name": "",
+   "address": "sawano@mtf.biglobe.ne.jp",
+   "subject": "三井住友カード【重要】",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（nbghtg.dq0p2ixd.cn）"
+   ]
+  },
+  {
+   "uid": "45708",
+   "folder": "INBOX",
+   "date": "2022-04-08T16:55:17+08:00",
+   "name": "確認お知らせ",
+   "address": "mail@s11-vn8h29877.cn",
+   "subject": "Amazonプライム会費のお支払い方法に問題があります、支払方法を更新する！番号：899100829201    ",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が s11-vn8h29877.cn",
+    "あおり文句（「支払方法を更新」など 1 種類）",
+    "怪しいドメイン（bb619.cn, s11-vn8h29877.cn）"
+   ]
+  },
+  {
+   "uid": "45611",
+   "folder": "INBOX",
+   "date": "2022-04-05T07:49:38+09:00",
+   "name": "モバイルSuica",
+   "address": "contact@mobilesuica.com",
+   "subject": "【重要】「モバイルSuica」（JR東日本）ご利用の会員IDとサービスについて",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「JR東日本」があるが送信元が mobilesuica.com",
+    "あおり文句（「お支払い情報の更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "45449",
+   "folder": "INBOX",
+   "date": "2022-03-28T14:19:18+08:00",
+   "name": "AEON CARD",
+   "address": "admin@yytwnmv.cn",
+   "subject": "【重要なお知らせ】AEON ご利用確認のお願い",
+   "score": 10,
+   "reasons": [
+    "「イオン」を名乗っているが送信元が yytwnmv.cn",
+    "でたらめな文字列のドメイン（yytwnmv.cn）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（aoen.co.ip.xcdprxs.cn, yytwnmv.cn）"
+   ]
+  },
+  {
+   "uid": "45424",
+   "folder": "INBOX",
+   "date": "2022-03-27T05:49:37+09:00",
+   "name": "JCB Webmaster",
+   "address": "qa.jcb.co.jp",
+   "subject": "【JCB会員サービス】利用のお知らせ",
+   "score": 5,
+   "reasons": [
+    "「JCB」を名乗っているが送信元が 不明",
+    "あおり文句（「ご利用を一部制限」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "45419",
+   "folder": "INBOX",
+   "date": "2022-03-26T17:59:56+09:00",
+   "name": "株式会社ジャックス",
+   "address": "mail@jaccs.co.jp",
+   "subject": "【重要なお知らせ】クレジットカードご利用確認のお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が jaccs.co.jp",
+    "怪しいドメイン（www3.jacroscs.icu）"
+   ]
+  },
+  {
+   "uid": "44862",
+   "folder": "INBOX",
+   "date": "2022-02-27T19:29:18+09:00",
+   "name": "Аmazon.co.jp",
+   "address": "information@eki-net.com",
+   "subject": "Аmazon アカウントの情報更新をお届けします。",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Amazon」の名前を全角や数字で崩して表記",
+    "あおり文句（「アカウントの利用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "44841",
+   "folder": "INBOX",
+   "date": "2022-02-26T11:32:23+09:00",
+   "name": "AEON",
+   "address": "userid@aeon.co.jp",
+   "subject": "【重要なお知らせ】AEON ご利用確認のお願い",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（www2.aoencntaomsuar.icu）"
+   ]
+  },
+  {
+   "uid": "44825",
+   "folder": "INBOX",
+   "date": "2022-02-25T12:56:20+09:00",
+   "name": "AEON",
+   "address": "userid@aeon.co.jp",
+   "subject": "【重要なお知らせ】AEON ご利用確認のお願い",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（s.aoencaomcour.icu）"
+   ]
+  },
+  {
+   "uid": "44023",
+   "folder": "INBOX",
+   "date": "2022-01-10T06:46:46+09:00",
+   "name": "ＴＳ ＣＵＢＩＣ ＷＥＢ",
+   "address": "contact@mercari.jp",
+   "subject": "【重要】株式会社ビューカードご利用確認 ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「24時間以内」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43930",
+   "folder": "INBOX",
+   "date": "2022-01-04T20:36:19+09:00",
+   "name": "アプラスカード",
+   "address": "mail@aplus.co.jp",
+   "subject": "「アプラス」ご利用環境確認用ワンタイムURLのお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「不正アクセス」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43927",
+   "folder": "INBOX",
+   "date": "2022-01-04T17:43:55+08:00",
+   "name": "えきねっと",
+   "address": "member@eki-net.com",
+   "subject": "【えきねっと】確認された情報",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「アカウントは制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43577",
+   "folder": "INBOX",
+   "date": "2021-12-16T19:49:47+08:00",
+   "name": "",
+   "address": "",
+   "subject": "【JCB会員サービス】利用のお知らせ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「JCB」があるが送信元が 不明",
+    "あおり文句（「ご利用を一部制限」など 1 種類）",
+    "怪しいドメイン（myjcb.colorcn.top）"
+   ]
+  },
+  {
+   "uid": "43560",
+   "folder": "INBOX",
+   "date": "2021-12-15T19:04:45+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "dslr@kcj.org",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が kcj.org",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfhg.cyou）"
+   ]
+  },
+  {
+   "uid": "43558",
+   "folder": "INBOX",
+   "date": "2021-12-15T17:33:43+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【JCBカード】重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43547",
+   "folder": "INBOX",
+   "date": "2021-12-15T11:44:29+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【最終警告】JCBカード からの緊急の連絡",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43543",
+   "folder": "INBOX",
+   "date": "2021-12-15T08:59:58+08:00",
+   "name": "MyJCB",
+   "address": "info@jcb.co.jp",
+   "subject": "【重要】JCBカード からの緊急の連絡",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "43538",
+   "folder": "INBOX",
+   "date": "2021-12-15T07:01:56+08:00",
+   "name": "MyJCB",
+   "address": "info@jcb.co.jp",
+   "subject": "【JCBカード】重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43535",
+   "folder": "INBOX",
+   "date": "2021-12-15T04:14:50+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "xl@iym.com",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「ETC」を名乗っているが送信元が iym.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfdf.top）"
+   ]
+  },
+  {
+   "uid": "43531",
+   "folder": "INBOX",
+   "date": "2021-12-14T16:46:52+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "tvhmpi@yp.com",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「ETC」を名乗っているが送信元が yp.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrq.xyz）"
+   ]
+  },
+  {
+   "uid": "43512",
+   "folder": "INBOX",
+   "date": "2021-12-13T19:07:28+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "qyln@vsq.com",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が vsq.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43508",
+   "folder": "INBOX",
+   "date": "2021-12-13T16:47:26+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "rme@hijd.com",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が hijd.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43502",
+   "folder": "INBOX",
+   "date": "2021-12-13T14:30:31+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "afwxod@rgu.net",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が rgu.net",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisaitt.shop）"
+   ]
+  },
+  {
+   "uid": "43501",
+   "folder": "INBOX",
+   "date": "2021-12-13T11:15:05+08:00",
+   "name": "N級品代金引換",
+   "address": "sgvzfqfpy@ricem.cn",
+   "subject": "NO.93615 代金引換 スーパーコピーブランド N級品専門店",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "怪しいドメイン（ricem.cn）"
+   ]
+  },
+  {
+   "uid": "43495",
+   "folder": "INBOX",
+   "date": "2021-12-12T23:10:23+08:00",
+   "name": "＜PayPay銀行＞",
+   "address": "admin@9vmz4ev.cn",
+   "subject": "個人情報の更新専用URLのご案内",
+   "score": 7,
+   "reasons": [
+    "「PayPay」を名乗っているが送信元が 9vmz4ev.cn",
+    "あおり文句（「個人情報の更新」など 1 種類）",
+    "怪しいドメイン（9vmz4ev.cn, rjbxuqj.cn）"
+   ]
+  },
+  {
+   "uid": "43482",
+   "folder": "INBOX",
+   "date": "2021-12-12T17:55:06+08:00",
+   "name": "アマソン",
+   "address": "admin-ana@gaaw.cn",
+   "subject": "サービスはまもなく停止されます",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「アカウントの使用を停止」など 2 種類）",
+    "怪しいドメイン（armarozn.top, gaaw.cn）"
+   ]
+  },
+  {
+   "uid": "43471",
+   "folder": "INBOX",
+   "date": "2021-12-12T09:20:37+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "qci@moq.com",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が moq.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43469",
+   "folder": "INBOX",
+   "date": "2021-12-12T08:34:55+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "dif@xx.net",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が xx.net",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43465",
+   "folder": "INBOX",
+   "date": "2021-12-12T05:20:04+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "eeipv@bs.com",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が bs.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisaitt.shop）"
+   ]
+  },
+  {
+   "uid": "43463",
+   "folder": "INBOX",
+   "date": "2021-12-12T00:50:20+08:00",
+   "name": "三井住友カード",
+   "address": "info@vpass.ne.jp",
+   "subject": "【重要なお知らせ】三井住友カード ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43462",
+   "folder": "INBOX",
+   "date": "2021-12-11T23:04:39+08:00",
+   "name": "三井住友カード",
+   "address": "info@vpass.ne.jp",
+   "subject": "【重要なお知らせ】三井住友カード ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43461",
+   "folder": "INBOX",
+   "date": "2021-12-11T22:40:29+09:00",
+   "name": "American Express",
+   "address": "qbjtxv@welcome-aexp.jp",
+   "subject": "【American Express】次回口座振替のお知らせ",
+   "score": 6,
+   "reasons": [
+    "「アメリカン・エキスプレス」を名乗っているが送信元が welcome-aexp.jp",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "43460",
+   "folder": "INBOX",
+   "date": "2021-12-11T19:46:42+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "znmogrb@zd.org",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「ETC」を名乗っているが送信元が zd.org",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43455",
+   "folder": "INBOX",
+   "date": "2021-12-11T17:13:36+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "df@nn.org",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が nn.org",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43453",
+   "folder": "INBOX",
+   "date": "2021-12-11T14:22:40+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "mapixw@zycx.net",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 9,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が zycx.net",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisfrr.xyz）"
+   ]
+  },
+  {
+   "uid": "43452",
+   "folder": "INBOX",
+   "date": "2021-12-11T12:25:06+08:00",
+   "name": "三井住友カード",
+   "address": "info@vpass.ne.jp",
+   "subject": "【重要なお知らせ】三井住友カード ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43446",
+   "folder": "INBOX",
+   "date": "2021-12-11T09:05:28+08:00",
+   "name": "ＥＴＣサービスをご利用",
+   "address": "raxqhrdp@wxs.org",
+   "subject": "ＥＴＣサービスをご利用いただきありがとうございます",
+   "score": 11,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が wxs.org",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-meisait.shop）"
+   ]
+  },
+  {
+   "uid": "43442",
+   "folder": "INBOX",
+   "date": "2021-12-11T07:16:09+08:00",
+   "name": "三井住友カード",
+   "address": "info@vpass.ne.jp",
+   "subject": "【三井住友カード】重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43285",
+   "folder": "INBOX",
+   "date": "2021-12-02T15:19:22+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【重要】JCBカード からの緊急の連絡",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.maycjsecb.top）"
+   ]
+  },
+  {
+   "uid": "43277",
+   "folder": "INBOX",
+   "date": "2021-12-02T09:38:26+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【JCBカード】重要なお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（www.mayjnaecb.top）"
+   ]
+  },
+  {
+   "uid": "43223",
+   "folder": "INBOX",
+   "date": "2021-11-29T11:00:16+09:00",
+   "name": "インターネットサービス契約管理事務局",
+   "address": "info@ggcjdgsimddccjrrnwc.xyz",
+   "subject": "【事務局よりご利用状況に関する最終通知】",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のドメイン（ggcjdgsimddccjrrnwc.xyz）",
+    "怪しいドメイン（ggcjdgsimddccjrrnwc.xyz）"
+   ]
+  },
+  {
+   "uid": "43225",
+   "folder": "INBOX",
+   "date": "2021-11-29T10:51:39+08:00",
+   "name": "SMBC",
+   "address": "info@vpass.ne.jp",
+   "subject": "【重要なお知らせ】三井住友カード ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43218",
+   "folder": "INBOX",
+   "date": "2021-11-29T07:25:18+08:00",
+   "name": "JCBカード株式会社",
+   "address": "info@jcb.co.jp",
+   "subject": "【JCBカード】重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "43155",
+   "folder": "INBOX",
+   "date": "2021-11-25T01:19:40+08:00",
+   "name": "トヨタファイナンス株式会社",
+   "address": "info@ts3card.com",
+   "subject": "TS3 TS CUBICCARDカード【重要:必ずお読みください】",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「24時間以内」など 1 種類）",
+    "怪しいドメイン（my-ts3card-com.kjrroee.top）"
+   ]
+  },
+  {
+   "uid": "43009",
+   "folder": "INBOX",
+   "date": "2021-11-17T01:48:07+08:00",
+   "name": "UCカード",
+   "address": "admin@01ovyp.cn",
+   "subject": "【重要】UC CARDカードご利用確認",
+   "score": 8,
+   "reasons": [
+    "「UCカード」を名乗っているが送信元が 01ovyp.cn",
+    "あおり文句（「本人確認」など 2 種類）",
+    "怪しいドメイン（01ovyp.cn, acankaocn.cn）"
+   ]
+  },
+  {
+   "uid": "42949",
+   "folder": "INBOX",
+   "date": "2021-11-13T06:01:00+09:00",
+   "name": "InternetServiceユーザー契約センター",
+   "address": "info@pezgqymbxbjhzulgsqs.work",
+   "subject": "【重要】事務局からのお知らせ ",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（pezgqymbxbjhzulgsqs.work）",
+    "あおり文句（「【重要】」など 1 種類）",
+    "怪しいドメイン（pezgqymbxbjhzulgsqs.work）"
+   ]
+  },
+  {
+   "uid": "42932",
+   "folder": "INBOX",
+   "date": "2021-11-12T06:15:35+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【JCBカード】重要なお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（www.myjeb.jsend.top）"
+   ]
+  },
+  {
+   "uid": "42744",
+   "folder": "INBOX",
+   "date": "2021-10-28T13:59:00+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【重要】JCBカード からの緊急の連絡",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "42741",
+   "folder": "INBOX",
+   "date": "2021-10-28T10:49:05+08:00",
+   "name": "JCBカード株式会社",
+   "address": "info@jcb.co.jp",
+   "subject": "【重要】JCBカード からの緊急の連絡",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "42739",
+   "folder": "INBOX",
+   "date": "2021-10-28T09:05:06+08:00",
+   "name": "株式会社ジェーシービー",
+   "address": "info@jcb.co.jp",
+   "subject": "【重要】JCBカード からの緊急の連絡",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "42728",
+   "folder": "INBOX",
+   "date": "2021-10-27T06:06:29+00:00",
+   "name": "トヨタファイナンス株式会社",
+   "address": "info@ts3card.com",
+   "subject": "TS3 TS CUBICCARDカード【重要:必ずお読みください】",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「24時間以内」など 1 種類）",
+    "怪しいドメイン（my-ts3card-com.seoulnews221.online）"
+   ]
+  },
+  {
+   "uid": "42702",
+   "folder": "INBOX",
+   "date": "2021-10-25T21:02:30+09:00",
+   "name": "Internet WEB Service Center",
+   "address": "info@kzodsjolodntqvlcws.work",
+   "subject": "※重要対応※ < 当該の契約内容をご確認ください。>",
+   "score": 7,
+   "reasons": [
+    "でたらめな文字列のドメイン（kzodsjolodntqvlcws.work）",
+    "あおり文句（「要対応」など 4 種類）",
+    "怪しいドメイン（kzodsjolodntqvlcws.work）"
+   ]
+  },
+  {
+   "uid": "42687",
+   "folder": "INBOX",
+   "date": "2021-10-24T16:50:01+08:00",
+   "name": "株式会社 エムアイカード",
+   "address": "info@micard.co.jp",
+   "subject": "【最終警告】エムアイカード からの緊急の連絡",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が micard.co.jp"
+   ]
+  },
+  {
+   "uid": "42677",
+   "folder": "INBOX",
+   "date": "2021-10-24T08:11:20+08:00",
+   "name": "三越伊勢丹",
+   "address": "info@micard.co.jp",
+   "subject": "【重要】エムアイカードの利用確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が micard.co.jp"
+   ]
+  },
+  {
+   "uid": "42676",
+   "folder": "INBOX",
+   "date": "2021-10-24T06:53:05+08:00",
+   "name": "株式会社 エムアイカード",
+   "address": "info@micard.co.jp",
+   "subject": "【重要】エムアイカードの利用確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が micard.co.jp"
+   ]
+  },
+  {
+   "uid": "42607",
+   "folder": "INBOX",
+   "date": "2021-10-20T02:54:18+08:00",
+   "name": "トヨタファイナンス株式会社",
+   "address": "info@ts3card.com",
+   "subject": "TS3 TS CUBICCARDカード【重要:必ずお読みください】",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「24時間以内」など 1 種類）",
+    "怪しいドメイン（www2-micard-co-jp.dqzhuangyuan.top）"
+   ]
+  },
+  {
+   "uid": "42578",
+   "folder": "INBOX",
+   "date": "2021-10-18T08:25:04+08:00",
+   "name": "MyJCB",
+   "address": "info@jcb.co.jp",
+   "subject": "【重要】JCBカード からの緊急の連絡",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "42457",
+   "folder": "INBOX",
+   "date": "2021-10-10T11:47:27+08:00",
+   "name": "ユーシーカード",
+   "address": "info@uccard.co.jp",
+   "subject": "【最終警告】UCカード からの緊急の連絡",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "42451",
+   "folder": "INBOX",
+   "date": "2021-10-10T07:28:57+08:00",
+   "name": "ユーシーカード",
+   "address": "info@uccard.co.jp",
+   "subject": "【UCカード】重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "42449",
+   "folder": "INBOX",
+   "date": "2021-10-10T06:53:36+08:00",
+   "name": "ユーシーカード",
+   "address": "info@uccard.co.jp",
+   "subject": "【UCカード】重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "42382",
+   "folder": "INBOX",
+   "date": "2021-10-05T07:46:16+08:00",
+   "name": "ソフトバンク株式会社",
+   "address": "info@i.softbank.jp",
+   "subject": "【重要】ソフトバンク株式会社からの緊急のご連絡",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「緊急」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "42358",
+   "folder": "INBOX",
+   "date": "2021-10-03T04:49:57+09:00",
+   "name": "エムアイカード",
+   "address": "sppqmarzm@micard.co.jp",
+   "subject": "Webエムアイカード　ID（メールアドレス）再登録完了のお知らせ",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録情報の確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "42356",
+   "folder": "INBOX",
+   "date": "2021-10-03T01:19:33+09:00",
+   "name": "Vpass グループ (VJA)",
+   "address": "vpass-co-jp@qehmmof.cn",
+   "subject": "異常な支払い額の通知     ",
+   "score": 7,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が qehmmof.cn",
+    "個人名のようなアドレスが qehmmof.cn から届いている",
+    "怪しいドメイン（qehmmof.cn, vvpaes-me-index.ebzhzm.cn）"
+   ]
+  },
+  {
+   "uid": "42340",
+   "folder": "INBOX",
+   "date": "2021-10-02T03:06:24+09:00",
+   "name": "",
+   "address": "",
+   "subject": "【要返信】さくらインターネット会員ご登録情報について",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「利用の制限」など 2 種類）",
+    "怪しいドメイン（www.sakura-ad-sakurainfo.cn）"
+   ]
+  },
+  {
+   "uid": "42308",
+   "folder": "INBOX",
+   "date": "2021-09-30T07:17:33+09:00",
+   "name": "ＥＴＣ利用照会サービス",
+   "address": "admin@ml.etc-meisai.jp",
+   "subject": "ＥＴＣ利用を停止するサービス（ＥＴＣ利用照会サービス）",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「利用を停止」など 2 種類）",
+    "怪しいドメイン（etc-meisai.whbridgetlindsay.cn）"
+   ]
+  },
+  {
+   "uid": "42260",
+   "folder": "INBOX",
+   "date": "2021-09-28T04:51:43+08:00",
+   "name": "etc-meisai",
+   "address": "jc@oqc.com",
+   "subject": "ETC利用照会サービス",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「ETC」があるが送信元が oqc.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.jp-etc.shop）"
+   ]
+  },
+  {
+   "uid": "42259",
+   "folder": "INBOX",
+   "date": "2021-09-28T04:38:09+08:00",
+   "name": "etc-meisai",
+   "address": "lz@rl.com",
+   "subject": "ETC利用照会サービス",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「ETC」があるが送信元が rl.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-jap.top）"
+   ]
+  },
+  {
+   "uid": "42257",
+   "folder": "INBOX",
+   "date": "2021-09-27T22:00:22+09:00",
+   "name": "オンラインサービス総合インフォメーション（C）",
+   "address": "info@ahdlluqztaslzejncx.work",
+   "subject": " ※<ご契約内容をご確認ください。>",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「要対応」など 2 種類）",
+    "怪しいドメイン（ahdlluqztaslzejncx.work）"
+   ]
+  },
+  {
+   "uid": "42258",
+   "folder": "INBOX",
+   "date": "2021-09-27T21:32:29+08:00",
+   "name": "etc-meisai",
+   "address": "yh@vm.com",
+   "subject": "ETC利用照会サービス",
+   "score": 8,
+   "reasons": [
+    "件名に「ETC」があるが送信元が vm.com",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.jp-etc.shop）"
+   ]
+  },
+  {
+   "uid": "42255",
+   "folder": "INBOX",
+   "date": "2021-09-27T16:49:43+08:00",
+   "name": "etc-meisai",
+   "address": "std@eth.net",
+   "subject": "ETC利用照会サービス",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「ETC」があるが送信元が eth.net",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.jp-etc.top）"
+   ]
+  },
+  {
+   "uid": "42247",
+   "folder": "INBOX",
+   "date": "2021-09-27T08:38:10+09:00",
+   "name": "American Express",
+   "address": "hfbrtzbp@alerts.americanexpress.com",
+   "subject": "【AMERICAN EXPRESS】ご請求金額確定のご案内",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "42246",
+   "folder": "INBOX",
+   "date": "2021-09-27T03:50:02+08:00",
+   "name": "etc-meisai",
+   "address": "ayrvl@qrmi.net",
+   "subject": "ETC利用照会サービス",
+   "score": 8,
+   "reasons": [
+    "件名に「ETC」があるが送信元が qrmi.net",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.jp-etc.shop）"
+   ]
+  },
+  {
+   "uid": "42245",
+   "folder": "INBOX",
+   "date": "2021-09-27T03:33:10+08:00",
+   "name": "etc-meisai",
+   "address": "xjgwk@oa.com",
+   "subject": "ETC利用照会サービス",
+   "score": 10,
+   "reasons": [
+    "件名に「ETC」があるが送信元が oa.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.etc-jap.top）"
+   ]
+  },
+  {
+   "uid": "42244",
+   "folder": "INBOX",
+   "date": "2021-09-26T20:37:05+08:00",
+   "name": "etc-meisai",
+   "address": "pzfspijzh@cxs.org",
+   "subject": "ETC利用照会サービス",
+   "score": 10,
+   "reasons": [
+    "件名に「ETC」があるが送信元が cxs.org",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントをロック」など 3 種類）",
+    "怪しいドメイン（www.jp-etc.shop）"
+   ]
+  },
+  {
+   "uid": "42213",
+   "folder": "INBOX",
+   "date": "2021-09-25T05:47:14+08:00",
+   "name": "etc-meisai",
+   "address": "ojst@wt.net",
+   "subject": "ETC利用照会サービス",
+   "score": 8,
+   "reasons": [
+    "件名に「ETC」があるが送信元が wt.net",
+    "あおり文句（「アカウントのご利用を制限」など 4 種類）",
+    "怪しいドメイン（www.etc-meisa24.monster）"
+   ]
+  },
+  {
+   "uid": "42023",
+   "folder": "INBOX",
+   "date": "2021-09-15T02:11:12-06:00",
+   "name": "Panasonic Store Plus",
+   "address": "send@panasonic.jp",
+   "subject": "【重要なお知らせ】Panasonic Store（旧店舗）でのご注文履歴のご確認およびカスタマイズレッツノートの修理/クリニックのお申し込みについて",
+   "score": 5,
+   "reasons": [
+    "「イープラス」を名乗っているが送信元が panasonic.jp",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "41630",
+   "folder": "INBOX",
+   "date": "2021-08-23T16:26:11+08:00",
+   "name": "UCカード",
+   "address": "mail@uccard.co.jp",
+   "subject": "【重要】UC CARDカードご利用確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（hntbcevkmzejnsaeezxkkxnwdruuvyqjxzsqaycq.nhmasa.shop, statistical.xnnrug.work）"
+   ]
+  },
+  {
+   "uid": "41591",
+   "folder": "INBOX",
+   "date": "2021-08-20T18:38:17+08:00",
+   "name": "UCカード",
+   "address": "mail@uccard.co.jp",
+   "subject": "【重要】UC CARDカードご利用確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（cewmbamgsdkqpmyybrneqkxsvbjsxrqpbhbqrqsa.7z7072.cn, statistical.xnnrug.work）"
+   ]
+  },
+  {
+   "uid": "41563",
+   "folder": "INBOX",
+   "date": "2021-08-19T13:39:03+07:00",
+   "name": "UCカード",
+   "address": "mail@uccard.co.jp",
+   "subject": "【重要】UC CARDカードご利用確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（kebkrwecqbmzseprzpazwbrrdammfrhcyssrtghk.pc31ah.cn, statistical.xnnrug.work）"
+   ]
+  },
+  {
+   "uid": "41539",
+   "folder": "INBOX",
+   "date": "2021-08-18T01:31:09+08:00",
+   "name": "UCカード",
+   "address": "mail@uccard.co.jp",
+   "subject": "【重要】UC CARDカードご利用確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（statistical.xnnrug.work, www2_uccard_co_jp.xbtikoj.cn）"
+   ]
+  },
+  {
+   "uid": "41485",
+   "folder": "INBOX",
+   "date": "2021-08-14T12:44:54+09:00",
+   "name": "株式会社ビューカード",
+   "address": "view-updote@gi3oa6p.cn",
+   "subject": "【重要】株式会社ビューカードご利用確認",
+   "score": 8,
+   "reasons": [
+    "「ビューカード」を名乗っているが送信元が gi3oa6p.cn",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（gi3oa6p.cn, www4.jresat-co-jp-crad-sreiclist-viewtens-login.ptzawxjw.cn）"
+   ]
+  },
+  {
+   "uid": "40902",
+   "folder": "INBOX",
+   "date": "2021-07-01T20:55:42+08:00",
+   "name": "三菱ＵＦＪNet Branch",
+   "address": "info@cr.mufg.jp",
+   "subject": "【重要なお知らせ】【三菱ＵＦＪ Net Branch】ご利用確認のお願い",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "怪しいドメイン（www.cr.mufg.acoe.cc）"
+   ]
+  },
+  {
+   "uid": "40890",
+   "folder": "INBOX",
+   "date": "2021-06-30T22:10:33-06:00",
+   "name": "Panasonic Store Plus",
+   "address": "send@panasonic.jp",
+   "subject": "【重要なお知らせ】Panasonic Storeの統合と、Panasonic Store Plusリニューアルオープンのご案内",
+   "score": 5,
+   "reasons": [
+    "「イープラス」を名乗っているが送信元が panasonic.jp",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "40875",
+   "folder": "INBOX",
+   "date": "2021-06-30T16:17:50+09:00",
+   "name": "American Express",
+   "address": "qjw@flv.net",
+   "subject": "【重要】サービスID通知/パスワード再登録受付ページのお知らせ",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が flv.net",
+    "あおり文句（「不正利用」など 3 種類）",
+    "怪しいドメイン（www.amerieanxpress.cn）"
+   ]
+  },
+  {
+   "uid": "40637",
+   "folder": "INBOX",
+   "date": "2021-06-10T12:31:37+08:00",
+   "name": "株式会社 三越伊勢丹",
+   "address": "info@micard.co.jp",
+   "subject": "【重要なお知らせ】エムアイカードの利用確認",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が micard.co.jp",
+    "怪しいドメイン（www1.micard.co-jp.vip）"
+   ]
+  },
+  {
+   "uid": "40326",
+   "folder": "INBOX",
+   "date": "2021-05-16T09:06:16+09:00",
+   "name": "エポスカード",
+   "address": "tax@eposcard.co.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（my.eposcard.co.ponimalsoline.buzz, www.eposcar.d-jp.vip）"
+   ]
+  },
+  {
+   "uid": "40272",
+   "folder": "INBOX",
+   "date": "2021-05-10T17:02:58+08:00",
+   "name": "ETCサービス",
+   "address": "service@etc-meisai.fun",
+   "subject": "ETCサービスをご利用のお客様",
+   "score": 7,
+   "reasons": [
+    "「ETC」を名乗っているが送信元が etc-meisai.fun",
+    "あおり文句（「アカウントを停止」など 1 種類）",
+    "怪しいドメイン（www.etc-meisai.jp.imdex.icu）"
+   ]
+  },
+  {
+   "uid": "40263",
+   "folder": "INBOX",
+   "date": "2021-05-09T21:25:53+08:00",
+   "name": "MyEtherWallet",
+   "address": "info@myetherwallet.com",
+   "subject": "【MyEtherWallet】ーー安全確認",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「異常ログイン」など 1 種類）",
+    "怪しいドメイン（www.myetherwalleto.vip）"
+   ]
+  },
+  {
+   "uid": "40259",
+   "folder": "INBOX",
+   "date": "2021-05-09T14:38:14+08:00",
+   "name": "Chiliz トークン",
+   "address": "otj@ps.com",
+   "subject": "【CHZ】暗号資産(仮想通貨)を無料でもらえるイベント",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（www.myetherwalleto.vip）"
+   ]
+  },
+  {
+   "uid": "40209",
+   "folder": "INBOX",
+   "date": "2021-05-05T06:53:49+08:00",
+   "name": "鹿児島銀行",
+   "address": "info@kagin.co.jp",
+   "subject": "【重要なお知らせ】<鹿児島銀行>行利用確認",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が kagin.co.jp",
+    "怪しいドメイン（www.kagin.cc）"
+   ]
+  },
+  {
+   "uid": "40198",
+   "folder": "INBOX",
+   "date": "2021-05-03T12:43:27+08:00",
+   "name": "Chiliz $CHZ",
+   "address": "info@bitflyer.com",
+   "subject": "【CHZ】暗号資産(仮想通貨)を無料でもらえるイベント",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（www.myetherwallem.vip）"
+   ]
+  },
+  {
+   "uid": "40193",
+   "folder": "INBOX",
+   "date": "2021-05-02T23:23:08+08:00",
+   "name": "Chiliz トークン",
+   "address": "info@bitflyer.com",
+   "subject": "【CHZ】無料でトークンがもらえるイベント",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（www.myetherwallem.vip）"
+   ]
+  },
+  {
+   "uid": "40173",
+   "folder": "INBOX",
+   "date": "2021-05-01T10:19:14+08:00",
+   "name": "エポスカード",
+   "address": "info@01epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が 01epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.d-jp.top）"
+   ]
+  },
+  {
+   "uid": "40164",
+   "folder": "INBOX",
+   "date": "2021-04-30T13:02:28+08:00",
+   "name": "エポスカード株式会社",
+   "address": "info@01epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が 01epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.eposcar.d-jp.vip）"
+   ]
+  },
+  {
+   "uid": "40163",
+   "folder": "INBOX",
+   "date": "2021-04-30T11:11:01+08:00",
+   "name": "FUNToken (FUN)",
+   "address": "info@funtoken.io",
+   "subject": "先着でもらえる！FUN【トークン】を8000枚受け取ることができます。",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（www.myetherwallte.top）"
+   ]
+  },
+  {
+   "uid": "40106",
+   "folder": "INBOX",
+   "date": "2021-04-26T00:51:37+04:00",
+   "name": "myinfo",
+   "address": "postmaster@rakuten.co.jp",
+   "subject": "Amazonプライムの自動更新設定を解除いたしました！",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「アカウントの利用制限」など 4 種類）",
+    "怪しいドメイン（amazon_co_jp.aibook.shop）"
+   ]
+  },
+  {
+   "uid": "39913",
+   "folder": "INBOX",
+   "date": "2021-04-16T14:46:28+08:00",
+   "name": "アプラスカスタマーサポート",
+   "address": "info@aplus.co.jp",
+   "subject": "【重要なお知らせ】新生銀行カードご利用確認",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）",
+    "本文で「Microsoft」を名乗っているが送信元が aplus.co.jp",
+    "怪しいドメイン（www.aplus-jp.cn）"
+   ]
+  },
+  {
+   "uid": "39916",
+   "folder": "INBOX",
+   "date": "2021-04-16T01:16:50-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新しい Surface Laptop 4 が登場",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "39398",
+   "folder": "INBOX",
+   "date": "2021-03-17T01:14:21-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援キャンペーン",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "39253",
+   "folder": "INBOX",
+   "date": "2021-03-09T03:52:25+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.eposcacb.cc）"
+   ]
+  },
+  {
+   "uid": "39243",
+   "folder": "INBOX",
+   "date": "2021-03-08T05:44:02+09:00",
+   "name": "",
+   "address": "info@g03.aaamail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（g03.aaamail.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（g03.aaamail.work）"
+   ]
+  },
+  {
+   "uid": "39219",
+   "folder": "INBOX",
+   "date": "2021-03-06T11:04:17+09:00",
+   "name": "",
+   "address": "info@g02.aaamail.work",
+   "subject": "返金保障つきのペニス増大サプリ。",
+   "score": 6,
+   "reasons": [
+    "使い捨てのような送信元（g02.aaamail.work）",
+    "あおり文句（「返金」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（g02.aaamail.work）"
+   ]
+  },
+  {
+   "uid": "39212",
+   "folder": "INBOX",
+   "date": "2021-03-06T06:53:22+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.eposcarb.top）"
+   ]
+  },
+  {
+   "uid": "39211",
+   "folder": "INBOX",
+   "date": "2021-03-05T20:01:52+09:00",
+   "name": "Service information",
+   "address": "info@gefmkfjjzvvzottxsof.work",
+   "subject": "[定期課金利用における臨時解除対応について]",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（gefmkfjjzvvzottxsof.work）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（gefmkfjjzvvzottxsof.work）"
+   ]
+  },
+  {
+   "uid": "39208",
+   "folder": "INBOX",
+   "date": "2021-03-05T02:22:19-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援キャンペーン",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "39189",
+   "folder": "INBOX",
+   "date": "2021-03-05T01:51:42+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.epos-jp.top）"
+   ]
+  },
+  {
+   "uid": "39176",
+   "folder": "INBOX",
+   "date": "2021-03-04T01:09:54+09:00",
+   "name": "",
+   "address": "info@m01.aaamail.work",
+   "subject": "返金保障つきのペニス増大サプリ。",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「返金」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m01.aaamail.work）"
+   ]
+  },
+  {
+   "uid": "39168",
+   "folder": "INBOX",
+   "date": "2021-03-03T13:53:06+09:00",
+   "name": "",
+   "address": "info@g01.aaamail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（g01.aaamail.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（g01.aaamail.work）"
+   ]
+  },
+  {
+   "uid": "39152",
+   "folder": "INBOX",
+   "date": "2021-03-02T03:58:03+09:00",
+   "name": "",
+   "address": "info@g04.xxxmail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（g04.xxxmail.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（g04.xxxmail.work）"
+   ]
+  },
+  {
+   "uid": "39143",
+   "folder": "INBOX",
+   "date": "2021-03-01T12:14:55+09:00",
+   "name": "",
+   "address": "info@d07.xxxmail.work",
+   "subject": "返金保障つきのペニス増大サプリ。",
+   "score": 6,
+   "reasons": [
+    "使い捨てのような送信元（d07.xxxmail.work）",
+    "あおり文句（「返金」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（d07.xxxmail.work）"
+   ]
+  },
+  {
+   "uid": "39141",
+   "folder": "INBOX",
+   "date": "2021-03-01T11:09:38+09:00",
+   "name": "",
+   "address": "info@d03.xxxmail.work",
+   "subject": "太さ・長さ・硬さ　ノーベル賞級",
+   "score": 6,
+   "reasons": [
+    "使い捨てのような送信元（d03.xxxmail.work）",
+    "あおり文句（「返金」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（d03.xxxmail.work）"
+   ]
+  },
+  {
+   "uid": "39131",
+   "folder": "INBOX",
+   "date": "2021-02-28T15:00:26+09:00",
+   "name": "Payment information",
+   "address": "info@bgfozlyjfankvbnrwuq.work",
+   "subject": "□　WEB契約の更新/継続について　□",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（bgfozlyjfankvbnrwuq.work）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（bgfozlyjfankvbnrwuq.work）"
+   ]
+  },
+  {
+   "uid": "39119",
+   "folder": "INBOX",
+   "date": "2021-02-27T11:37:41+09:00",
+   "name": "",
+   "address": "info@g02.xxxmail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（g02.xxxmail.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（g02.xxxmail.work）"
+   ]
+  },
+  {
+   "uid": "39099",
+   "folder": "INBOX",
+   "date": "2021-02-26T06:59:20+08:00",
+   "name": "【MyEtherWallet】",
+   "address": "noreplyjp@myetherwalle.com",
+   "subject": "『ご利用のMyEtherWalletアカウント:メールアドレスの確認身分証で本人確認を実行』",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「本人確認」など 1 種類）",
+    "怪しいドメイン（www.myethetwallet.cc）"
+   ]
+  },
+  {
+   "uid": "39006",
+   "folder": "INBOX",
+   "date": "2021-02-19T02:18:10-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新生活応援キャンペーン",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "38882",
+   "folder": "INBOX",
+   "date": "2021-02-10T02:18:54-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Microsoft Store 限定セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "38783",
+   "folder": "INBOX",
+   "date": "2021-02-02T17:07:52+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.epos-card.top）"
+   ]
+  },
+  {
+   "uid": "38734",
+   "folder": "INBOX",
+   "date": "2021-01-30T07:47:46+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "38725",
+   "folder": "INBOX",
+   "date": "2021-01-29T11:39:57+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.eposcad.vip）"
+   ]
+  },
+  {
+   "uid": "38686",
+   "folder": "INBOX",
+   "date": "2021-01-27T06:42:30+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "38680",
+   "folder": "INBOX",
+   "date": "2021-01-26T09:50:54+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.eposcard.vip）"
+   ]
+  },
+  {
+   "uid": "38667",
+   "folder": "INBOX",
+   "date": "2021-01-24T17:13:14+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "38627",
+   "folder": "INBOX",
+   "date": "2021-01-21T02:22:45-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Microsoft Store 限定の学生割引",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "38616",
+   "folder": "INBOX",
+   "date": "2021-01-20T20:45:08+09:00",
+   "name": "副収入ビジネスのおすすめ Jan21号",
+   "address": "wr6gtug-ber05@yahoo.co.jp",
+   "subject": "★ついに登場！まったく新しい副業スタイル！☆21",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「副業」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "38430",
+   "folder": "INBOX",
+   "date": "2021-01-04T02:16:40-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新春セール",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "38360",
+   "folder": "INBOX",
+   "date": "2020-12-30T09:26:47+08:00",
+   "name": "エポスカード",
+   "address": "info@epos.jp",
+   "subject": "【重要なお知らせ】エポスNet ID 必要の再アクティブ化リクエスト",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が epos.jp",
+    "あおり文句（「ご利用を一部制限」など 3 種類）",
+    "怪しいドメイン（www.eposccrd.cc）"
+   ]
+  },
+  {
+   "uid": "38289",
+   "folder": "INBOX",
+   "date": "2020-12-25T06:21:36+08:00",
+   "name": "アプラスカスタマーサポート",
+   "address": "info@aplus.co.jp",
+   "subject": "【重要なお知らせ】【【APLUS】】ご利用確認のお願い",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "38173",
+   "folder": "INBOX",
+   "date": "2020-12-18T02:18:39-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "クリスマス キャンペーン実施中！",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "38110",
+   "folder": "INBOX",
+   "date": "2020-12-15T06:05:15+08:00",
+   "name": "アプラスカスタマーサポート",
+   "address": "info@aplus.co.jp",
+   "subject": "＜重要＞【APLUS】ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "38101",
+   "folder": "INBOX",
+   "date": "2020-12-14T14:20:14+08:00",
+   "name": "アプラスカスタマーサポート",
+   "address": "info@aplus.co.jp",
+   "subject": "＜重要＞【APLUS】ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "38090",
+   "folder": "INBOX",
+   "date": "2020-12-14T07:22:31+08:00",
+   "name": "アプラスカスタマーサポート",
+   "address": "info@aplus.co.jp",
+   "subject": "＜重要＞【APLUS】ご利用確認のお願い",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「ご利用を一部制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "38048",
+   "folder": "INBOX",
+   "date": "2020-12-11T02:17:48-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "クリスマス キャンペーン実施中！",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "37904",
+   "folder": "INBOX",
+   "date": "2020-11-30T02:17:25-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "【まもなく終了】ブラック フライデー キャンペーン",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "37806",
+   "folder": "INBOX",
+   "date": "2020-11-24T15:59:07+08:00",
+   "name": "代金引換スーパーコピー専門店",
+   "address": "sesodpssq@dixo.me",
+   "subject": "sawano様代金引換 海外安心と信頼のブランドコピー偽物通販店",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "37792",
+   "folder": "INBOX",
+   "date": "2020-11-24T04:58:49+09:00",
+   "name": "",
+   "address": "info@03.ssmail.work",
+   "subject": "会員制マッチングサービス　ピュアレスト",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「出会い」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（03.ssmail.work）"
+   ]
+  },
+  {
+   "uid": "37787",
+   "folder": "INBOX",
+   "date": "2020-11-23T17:46:20+09:00",
+   "name": "",
+   "address": "info@12.a1mail.work",
+   "subject": "会員制マッチングサービス　ピュアレスト",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「出会い」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（12.a1mail.work）"
+   ]
+  },
+  {
+   "uid": "37783",
+   "folder": "INBOX",
+   "date": "2020-11-23T14:00:50+09:00",
+   "name": "総合information",
+   "address": "info@xciwzrrwonvlkdlilf.work",
+   "subject": "※　WEB契約の更新 継続について　※",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（xciwzrrwonvlkdlilf.work）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（xciwzrrwonvlkdlilf.work）"
+   ]
+  },
+  {
+   "uid": "37768",
+   "folder": "INBOX",
+   "date": "2020-11-22T11:30:58+09:00",
+   "name": "",
+   "address": "info@12.a1mail.work",
+   "subject": "会員制マッチングサービス　ピュアレスト",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「出会い」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（12.a1mail.work）"
+   ]
+  },
+  {
+   "uid": "37741",
+   "folder": "INBOX",
+   "date": "2020-11-20T15:10:09+09:00",
+   "name": "素敵な出会いnov20",
+   "address": "ym3bzvt-mas05@yahoo.co.jp",
+   "subject": "出*会*い*はココから始まるよ♪5",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「出会い」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "37736",
+   "folder": "INBOX",
+   "date": "2020-11-20T12:24:46+09:00",
+   "name": "",
+   "address": "info@12.a1mail.work",
+   "subject": "会員制マッチングサービス　ピュアレスト",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「出会い」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（12.a1mail.work）"
+   ]
+  },
+  {
+   "uid": "37725",
+   "folder": "INBOX",
+   "date": "2020-11-20T07:34:45+09:00",
+   "name": "",
+   "address": "info@04.axmail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.axmail.work）"
+   ]
+  },
+  {
+   "uid": "37744",
+   "folder": "INBOX",
+   "date": "2020-11-20T02:22:10-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "Surface やアクセサリがお買い得",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "37722",
+   "folder": "INBOX",
+   "date": "2020-11-19T23:50:49+09:00",
+   "name": "",
+   "address": "info@03.ssmail.work",
+   "subject": "会員制マッチングサービス　ピュアレスト",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「出会い」など 1 種類）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（03.ssmail.work）"
+   ]
+  },
+  {
+   "uid": "37474",
+   "folder": "INBOX",
+   "date": "2020-10-30T00:55:30+00:00",
+   "name": "さんかく屋根の下 事務局",
+   "address": "noreply@komeda-sankaku.com",
+   "subject": "仮登録のお知らせ／さんかく屋根の下",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「24時間以内」など 1 種類）",
+    "本文で「Apple」を名乗っているが送信元が komeda-sankaku.com"
+   ]
+  },
+  {
+   "uid": "37291",
+   "folder": "INBOX",
+   "date": "2020-10-13T03:27:19-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "本日より販売開始 ! Surface Laptop Go・Surface Pro X 新モデル 登場",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "37200",
+   "folder": "INBOX",
+   "date": "2020-10-05T16:51:03-06:00",
+   "name": "Microsoft Store",
+   "address": "microsoftstore@microsoftstoreemail.com",
+   "subject": "新製品 Surface Laptop Go and Surface X のご紹介",
+   "score": 4,
+   "reasons": [
+    "「Microsoft」を名乗っているが送信元が microsoftstoreemail.com"
+   ]
+  },
+  {
+   "uid": "36777",
+   "folder": "INBOX",
+   "date": "2020-08-30T23:35:11+09:00",
+   "name": "受領待ちの案件が御座います。",
+   "address": "yo5c5vfctz@w273v6-8rtuo.com",
+   "subject": "新しい出会いをしてみませんか？お手軽マッチングをお試しください♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36771",
+   "folder": "INBOX",
+   "date": "2020-08-30T19:35:07+09:00",
+   "name": "“8月30日”",
+   "address": "mu80mylhru@607sfk3hl-d2.com",
+   "subject": "運命の出会いがあるかもしれません。簡単にマッチング出来ますのでお試し下さい♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36769",
+   "folder": "INBOX",
+   "date": "2020-08-30T17:35:08+09:00",
+   "name": "VIP様へご連絡♪",
+   "address": "fmn34xpylp@378jzbgc-41.com",
+   "subject": "画像を押すだけのマッチング機能のご案内をさせて頂きます。良き出会いをお届けいたします。",
+   "score": 6,
+   "reasons": [
+    "でたらめな文字列のドメイン（378jzbgc-41.com）",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36765",
+   "folder": "INBOX",
+   "date": "2020-08-30T13:35:12+09:00",
+   "name": "メッセージが届いています♪",
+   "address": "5vvy057hy1@jeq26-b9ti08.com",
+   "subject": "画像を押すだけのマッチング機能のご案内をさせて頂きます。良き出会いをお届けいたします。",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが jeq26-b9ti08.com から届いている",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36758",
+   "folder": "INBOX",
+   "date": "2020-08-30T07:35:10+09:00",
+   "name": "メッセージをご確認下さい。",
+   "address": "v83lckhy0h@0fgnx84l-73.com",
+   "subject": "一度きりのマッチング機能で御座います。誰とマッチングするかは完全ランダムとなっております♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36703",
+   "folder": "INBOX",
+   "date": "2020-08-25T16:02:08+09:00",
+   "name": "",
+   "address": "info@04.systemg1.xyz",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systemg1.xyz）"
+   ]
+  },
+  {
+   "uid": "36656",
+   "folder": "INBOX",
+   "date": "2020-08-21T08:05:24+09:00",
+   "name": "Payment information",
+   "address": "info@sjxbnfykahgxkql.xyz",
+   "subject": "(■ WEB契約の更新・継続について)",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（sjxbnfykahgxkql.xyz）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（sjxbnfykahgxkql.xyz）"
+   ]
+  },
+  {
+   "uid": "36631",
+   "folder": "INBOX",
+   "date": "2020-08-18T23:05:41+09:00",
+   "name": "〜With〜より【受信通知】",
+   "address": "56xoft0ach@5-gs0qpw786f.com",
+   "subject": "画像を押すだけのマッチング機能のご案内をさせて頂きます。良き出会いをお届けいたします。",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36629",
+   "folder": "INBOX",
+   "date": "2020-08-18T21:05:37+09:00",
+   "name": "〜〜With〜からの通知〜",
+   "address": "36xmfr7ujk@pibc5-9g71.com",
+   "subject": "新しい出会いをしてみませんか？お手軽マッチングをお試しください♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36626",
+   "folder": "INBOX",
+   "date": "2020-08-18T19:05:25+09:00",
+   "name": "♪マッチング♪様より連絡が御座います☆",
+   "address": "xz47rp62ea@8u9qd2-m1o.com",
+   "subject": "一度きりのマッチング機能で御座います。誰とマッチングするかは完全ランダムとなっております♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用・配信の停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36616",
+   "folder": "INBOX",
+   "date": "2020-08-18T09:06:06+09:00",
+   "name": "▲重要なお知らせ▲",
+   "address": "0ybx61c5fv@t-209dg3mn8.com",
+   "subject": "新しい出会いをしてみませんか？お手軽マッチングをお試しください♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "36614",
+   "folder": "INBOX",
+   "date": "2020-08-18T08:05:27+09:00",
+   "name": "ハッピーメール",
+   "address": "rd5p592mus@yguq7t92-16.com",
+   "subject": "高額所得者・支援者様よりチャリティー金が集まりました♪",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが yguq7t92-16.com から届いている",
+    "あおり文句（「高額」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "36526",
+   "folder": "INBOX",
+   "date": "2020-08-07T15:44:21+09:00",
+   "name": "優良裏DVD最新情報Aug07号",
+   "address": "np1zcdg-bas05@yahoo.co.jp",
+   "subject": "★期間限定☆8月2日発売！【無修正DVD】新着25枚サービスパックのご案内",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「エロ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "36494",
+   "folder": "INBOX",
+   "date": "2020-08-03T21:25:33+09:00",
+   "name": "Mediainformation Center",
+   "address": "info@criittcbprcushhgp.work",
+   "subject": " ■ 入会番組の継続 / 解約の 確認通知 ",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（criittcbprcushhgp.work）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（criittcbprcushhgp.work）"
+   ]
+  },
+  {
+   "uid": "36480",
+   "folder": "INBOX",
+   "date": "2020-08-03T02:16:46+08:00",
+   "name": "Rakuten",
+   "address": "no-reply@rakuten.co.jp",
+   "subject": "お支払い情報が使えません",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「不正アクセス」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "36464",
+   "folder": "INBOX",
+   "date": "2020-07-31T18:37:45+08:00",
+   "name": "代引きスーパーコピー専門店",
+   "address": "oonnhlnrq@ava.com",
+   "subject": "sawano様スーパーコピー ブランド 代金引換 時計専門店",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "36454",
+   "folder": "INBOX",
+   "date": "2020-07-31T09:10:07+08:00",
+   "name": "ブランドスーパーコピー専門店",
+   "address": "zfshcwa@isa.me",
+   "subject": "sawano様国内発送 日本最大のルイヴィトン人気長財布コピー品激安通販店",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "36404",
+   "folder": "INBOX",
+   "date": "2020-07-25T19:06:52+09:00",
+   "name": "information Center.",
+   "address": "info@tyoccyrwozsezvauq.xyz",
+   "subject": "■入会番組の継続/解約の確認通知",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（tyoccyrwozsezvauq.xyz）",
+    "あおり文句（「会員として継続」など 1 種類）",
+    "怪しいドメイン（tyoccyrwozsezvauq.xyz）"
+   ]
+  },
+  {
+   "uid": "36395",
+   "folder": "INBOX",
+   "date": "2020-07-24T21:30:45+08:00",
+   "name": "スーパーコピー時計国内発送",
+   "address": "dzdxxa@ov.org",
+   "subject": "sawano様国内発送 スーパーコピー時計 特価活動新作!高品質 腕時計",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "36264",
+   "folder": "INBOX",
+   "date": "2020-07-08T10:09:57+09:00",
+   "name": "三井住友銀行",
+   "address": "smbc_info@ra.smbc.co.jp",
+   "subject": "＜重要＞【三井住友銀行】2020年7月より、インターネットバンキングでの一部お取引でセキュリティ強化を行います。",
+   "score": 4,
+   "reasons": [
+    "返信先が別ドメイン（ar.smbc.co.jp）",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "36207",
+   "folder": "INBOX",
+   "date": "2020-06-30T14:01:23+00:00",
+   "name": "PayPal",
+   "address": "paypal@mail.paypal.com",
+   "subject": "[PayPal] 澤野様, お急ぎください！500円割引クーポンのご利用期限が近づいています。",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「期限が近づ」など 1 種類）",
+    "本文で「BIGLOBE」を名乗っているが送信元が mail.paypal.com"
+   ]
+  },
+  {
+   "uid": "36194",
+   "folder": "INBOX",
+   "date": "2020-06-28T10:10:09+09:00",
+   "name": "",
+   "address": "olentry_sy@vpass.ne.jp",
+   "subject": "【Ｖｉｓａ　ＬＩＮＥ　Ｐａｙ　カード】ご入会審査結果のお知らせ",
+   "score": 4,
+   "reasons": [
+    "「VISA」の名前を全角や数字で崩して表記",
+    "返信先が別ドメイン（smbc-card.com）"
+   ]
+  },
+  {
+   "uid": "36148",
+   "folder": "INBOX",
+   "date": "2020-06-24T14:48:08+09:00",
+   "name": "",
+   "address": "info@q01.0622smtp.site",
+   "subject": "土日に即金が可能！",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（q01.0622smtp.site）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（q01.0622smtp.site）"
+   ]
+  },
+  {
+   "uid": "36051",
+   "folder": "INBOX",
+   "date": "2020-06-12T06:54:42+08:00",
+   "name": "スーパーコピー時計専門店",
+   "address": "iuxkpgma@kgj.net.cn",
+   "subject": "sawano 国内発送 パネライベルトスーパーコピー時計等のブランド時計コピーを販売しています。",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "怪しいドメイン（kgj.net.cn）"
+   ]
+  },
+  {
+   "uid": "36046",
+   "folder": "INBOX",
+   "date": "2020-06-11T10:59:27+09:00",
+   "name": "",
+   "address": "info@q01.axv01.work",
+   "subject": "激安アウトレット！！プレミア品も多数",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（q01.axv01.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（q01.axv01.work）"
+   ]
+  },
+  {
+   "uid": "36014",
+   "folder": "INBOX",
+   "date": "2020-06-08T17:00:00+09:00",
+   "name": "ソフトバンクロボティクスキャンペーン事務局",
+   "address": "softbankrobotics_promotion@mb.softbank.co.jp",
+   "subject": "施設を応援しよう。隠れダスト対策施設の利用券10万人に当たるキャンペーン",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "36001",
+   "folder": "INBOX",
+   "date": "2020-06-06T08:09:06+09:00",
+   "name": "",
+   "address": "info@q01.axv01.work",
+   "subject": "激安アウトレット！！プレミア品も多数",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（q01.axv01.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（q01.axv01.work）"
+   ]
+  },
+  {
+   "uid": "35937",
+   "folder": "INBOX",
+   "date": "2020-05-28T09:32:00+00:00",
+   "name": "ニフティ温泉",
+   "address": "onsen_mps@list.nifty.co.jp",
+   "subject": "【ニフティ温泉】注目！営業しているスーパー銭湯や日帰り温泉が簡単に分かる！コロナ対策も！",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「緊急」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "35858",
+   "folder": "INBOX",
+   "date": "2020-05-16T07:04:31+00:00",
+   "name": "ドミノ・ピザ ジャパン",
+   "address": "mail@dominos.jp",
+   "subject": "◆ドミノ・ピザのネット注文◆商品が出来上がります",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「ご注文について」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "35856",
+   "folder": "INBOX",
+   "date": "2020-05-16T06:30:35+00:00",
+   "name": "ドミノ・ピザ ジャパン",
+   "address": "mail@dominos.jp",
+   "subject": "◆ドミノ・ピザのネット注文◆ ご注文ありがとうございました",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「ご注文について」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "35811",
+   "folder": "INBOX",
+   "date": "2020-05-11T10:58:43+08:00",
+   "name": "PayPal",
+   "address": "paypay@a2.pabpay.cn",
+   "subject": "【PayPay】アカウントの異なる端末からのアクセスのお知らせ。sawano@mtf.biglobe.ne.jp",
+   "score": 10,
+   "reasons": [
+    "件名に「PayPay」があるが送信元が a2.pabpay.cn",
+    "使い捨てのような送信元（a2.pabpay.cn）",
+    "あおり文句（「アカウントは一時利用停止」など 3 種類）",
+    "怪しいドメイン（a2.pabpay.cn）"
+   ]
+  },
+  {
+   "uid": "35785",
+   "folder": "INBOX",
+   "date": "2020-05-07T05:25:14+04:00",
+   "name": "Sonia",
+   "address": "celestyna@trikolor.tv",
+   "subject": "Purchase now!  ",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "怪しいドメイン（abcdpsx.ru, abcekn.ru, abcfirvz.ru）"
+   ]
+  },
+  {
+   "uid": "35775",
+   "folder": "INBOX",
+   "date": "2020-05-03T21:52:41-10:00",
+   "name": "Alena",
+   "address": "GregoryParkerkkure@telenor.rs",
+   "subject": "Oh, it seems I'm ready to be yours today. ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（mtdata.ru）"
+   ]
+  },
+  {
+   "uid": "35766",
+   "folder": "INBOX",
+   "date": "2020-05-02T19:00:25-03:00",
+   "name": "Norah",
+   "address": "JefferyRaydsitq@lovepets.it",
+   "subject": "could you meet me today?",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（mtdata.ru, ww.zapilili.ru, zagony.ru）"
+   ]
+  },
+  {
+   "uid": "35757",
+   "folder": "INBOX",
+   "date": "2020-05-01T17:00:00+09:00",
+   "name": "ソフトバンクロボティクスキャンペーン事務局",
+   "address": "softbankrobotics_promotion@mb.softbank.co.jp",
+   "subject": "隠れダスト対策施設の利用券10万人に当たるキャンペーン！",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "35654",
+   "folder": "INBOX",
+   "date": "2020-04-16T02:24:31+09:00",
+   "name": "【新生活応援キャンペーン開催中!!】",
+   "address": "hiro007xxy@gmail.com",
+   "subject": "≪現金5万円がもれなく当たる、キャンペーン開催中！≫",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "返信先が別ドメイン（address）"
+   ]
+  },
+  {
+   "uid": "35627",
+   "folder": "INBOX",
+   "date": "2020-04-14T03:39:56+09:00",
+   "name": "",
+   "address": "info@q03.401smtp.work",
+   "subject": "コロナウイルス撲滅セール",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（q03.401smtp.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（q03.401smtp.work）"
+   ]
+  },
+  {
+   "uid": "35592",
+   "folder": "INBOX",
+   "date": "2020-04-09T05:44:42+08:00",
+   "name": "スーパーコピー 国内発送",
+   "address": "uwvepfbgh@xzv.us",
+   "subject": "sawano様国内発送 ブランドスーパーコピーおすすめN級品通販専門店",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "35566",
+   "folder": "INBOX",
+   "date": "2020-04-05T11:34:26+09:00",
+   "name": "",
+   "address": "info@q04.312smtp.work",
+   "subject": "コロナウイルス撲滅セール",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（q04.312smtp.work）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（q04.312smtp.work）"
+   ]
+  },
+  {
+   "uid": "35544",
+   "folder": "INBOX",
+   "date": "2020-04-03T02:27:21+08:00",
+   "name": "PayPay",
+   "address": "admin@a2.9n57b9.rest",
+   "subject": "【PayPay】アカウントの異なる端末からのアクセスのお知らせ：sawano@mtf.biglobe.ne.jp",
+   "score": 11,
+   "reasons": [
+    "「PayPay」を名乗っているが送信元が a2.9n57b9.rest",
+    "使い捨てのような送信元（a2.9n57b9.rest）",
+    "あおり文句（「アカウントは一時利用停止」など 3 種類）",
+    "怪しいドメイン（a2.9n57b9.rest）"
+   ]
+  },
+  {
+   "uid": "35490",
+   "folder": "INBOX",
+   "date": "2020-03-25T01:43:04+09:00",
+   "name": "【イオンチャンス】",
+   "address": "kayoo202055@gmail.com",
+   "subject": "≪現金5万円が当たるかも？春の大抽選会開催!≫",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "返信先が別ドメイン（address）"
+   ]
+  },
+  {
+   "uid": "35480",
+   "folder": "INBOX",
+   "date": "2020-03-23T14:27:03+09:00",
+   "name": "【イオンチャンス】",
+   "address": "kayoo202055@gmail.com",
+   "subject": "≪現金5万円が当たるかも？春の大抽選会開催!≫",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "返信先が別ドメイン（address）"
+   ]
+  },
+  {
+   "uid": "35434",
+   "folder": "INBOX",
+   "date": "2020-03-19T10:59:51+08:00",
+   "name": "｡ｾ､讀ｦ､ﾁ､鈬yﾐﾐ｡ｿ",
+   "address": "informalln@jp-bank.japfffst.jp",
+   "subject": "���o���ͽ𥵩`�ӥ���ȡ�Q���g���L�ˤĤ��� ��",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のドメイン（jp-bank.japfffst.jp）"
+   ]
+  },
+  {
+   "uid": "35334",
+   "folder": "INBOX",
+   "date": "2020-03-04T03:40:15+08:00",
+   "name": "PayPay",
+   "address": "a7.paypayjgp11.comadmin@a7.paypayjgp11.com",
+   "subject": "【PayPay】アカウントの異なる端末からのアクセスのお知らせ。sawano@mtf.biglobe.ne.jp",
+   "score": 9,
+   "reasons": [
+    "「PayPay」を名乗っているが送信元が a7.paypayjgp11.com",
+    "使い捨てのような送信元（a7.paypayjgp11.com）",
+    "あおり文句（「アカウントは一時利用停止」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "35226",
+   "folder": "INBOX",
+   "date": "2020-02-19T05:30:43+08:00",
+   "name": "LINE",
+   "address": "zrsrrpt@xly.co",
+   "subject": "LINEにご登録のアカウント（名前、パスワード、その他個人情報）の確認 5:30:51",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「異常ログイン」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "35188",
+   "folder": "INBOX",
+   "date": "2020-02-14T14:22:51+09:00",
+   "name": "まずはお試しロト予想Feb15号",
+   "address": "nf9ebgt-gtu04@yahoo.co.jp",
+   "subject": "徹底分析のロト予想【検証モニター追加募集】",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「高額」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "34939",
+   "folder": "INBOX",
+   "date": "2020-01-14T14:19:21+09:00",
+   "name": "スポーツくじ（toto・BIG）",
+   "address": "toto-info@toto-dream.com",
+   "subject": "【重要なお知らせ】Club toto会員ボーナスポイントプレゼントについて（2020.01.14）",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "34827",
+   "folder": "INBOX",
+   "date": "2019-12-28T19:34:01+09:00",
+   "name": "",
+   "address": "info@x03.spotmail.work",
+   "subject": "[[[[ TV FREE CAS3枚セット激安提供中！！95%OFF ]]]",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（x03.spotmail.work）",
+    "怪しいドメイン（3card.gogetgo.work, x03.spotmail.work）"
+   ]
+  },
+  {
+   "uid": "34823",
+   "folder": "INBOX",
+   "date": "2019-12-28T03:59:14+09:00",
+   "name": "",
+   "address": "info@x03.spotmail.work",
+   "subject": "[[[[ TV FREE CAS3枚セット激安提供中！！95%OFF ]]]",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（x03.spotmail.work）",
+    "怪しいドメイン（3card.gogetgo.work, x03.spotmail.work）"
+   ]
+  },
+  {
+   "uid": "34805",
+   "folder": "INBOX",
+   "date": "2019-12-27T05:52:23+09:00",
+   "name": "",
+   "address": "info@x03.spotmail.work",
+   "subject": "[[[[ TV FREE CAS3枚セット激安提供中！！95%OFF ]]]",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（x03.spotmail.work）",
+    "怪しいドメイン（card.getgetmail.work, x03.spotmail.work）"
+   ]
+  },
+  {
+   "uid": "34787",
+   "folder": "INBOX",
+   "date": "2019-12-25T17:17:09+09:00",
+   "name": "スポーツくじ（toto・BIG）",
+   "address": "toto-info@toto-dream.com",
+   "subject": "【重要なお知らせ】Club totoポイント有効期限のお知らせ（2019.12.25）",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "34705",
+   "folder": "INBOX",
+   "date": "2019-12-17T14:48:19+09:00",
+   "name": "auからの重要なお知らせ",
+   "address": "info@au-cs.ezweb.ne.jp",
+   "subject": "【重要】BIGLOBE会員の方へのau IDのお知らせとパスワード設定のお願い",
+   "score": 4,
+   "reasons": [
+    "件名に「BIGLOBE」があるが送信元が au-cs.ezweb.ne.jp",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "34643",
+   "folder": "INBOX",
+   "date": "2019-12-09T20:09:11+09:00",
+   "name": "【2020年に一番稼げる方法とは？】",
+   "address": "gongtengxinming@gmail.com",
+   "subject": "≪1年以内に1億円稼げる科学的な方法≫",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「1億円」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "34591",
+   "folder": "INBOX",
+   "date": "2019-12-03T17:16:30+09:00",
+   "name": "スポーツくじ（toto・BIG）",
+   "address": "toto-info@toto-dream.com",
+   "subject": "【重要なお知らせ】Club totoポイント有効期限のお知らせ（2019.12.03）",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "34569",
+   "folder": "INBOX",
+   "date": "2019-11-30T13:30:00+09:00",
+   "name": "【メルカル】からのお知らせ",
+   "address": "i4utjxixo2235gsr9@awet.lwedady-eager-ocelot.xyz",
+   "subject": "【メルカル】ご購入ありがとうございます。",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが awet.lwedady-eager-ocelot.xyz から届いている",
+    "怪しいドメイン（46dd9d.g3xdog-angry-butterfly.xyz, awet.lwedady-eager-ocelot.xyz）"
+   ]
+  },
+  {
+   "uid": "34548",
+   "folder": "INBOX",
+   "date": "2019-11-29T06:10:56+08:00",
+   "name": "UC CARD",
+   "address": "uc@mail22.wdc04.mandrillapp.com",
+   "subject": "UC CARD アットユーネット！",
+   "score": 7,
+   "reasons": [
+    "「UCカード」を名乗っているが送信元が mail22.wdc04.mandrillapp.com",
+    "あおり文句（「セキュリティ強化」など 1 種類）",
+    "怪しいドメイン（a4-ucca.xyz）"
+   ]
+  },
+  {
+   "uid": "34541",
+   "folder": "INBOX",
+   "date": "2019-11-28T07:22:27+08:00",
+   "name": "Amazon.co.jp",
+   "address": "store-news@mail195.atl101.mcdlv.net",
+   "subject": "Amazon.co.jp - 顧 客満足度調査 ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が mail195.atl101.mcdlv.net",
+    "怪しいドメイン（a1-mergehrye.xyz）"
+   ]
+  },
+  {
+   "uid": "34458",
+   "folder": "INBOX",
+   "date": "2019-11-17T13:00:00+09:00",
+   "name": "【メルカル】からのお知らせ",
+   "address": "wk9zjd0kzbnpe2ze@jge.myst4berious-rich-creek.xyz",
+   "subject": "【メルカル】ご購入ありがとうございます。",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "怪しいドメイン（a88.dbe-plex.xyz, jge.myst4berious-rich-creek.xyz）"
+   ]
+  },
+  {
+   "uid": "34435",
+   "folder": "INBOX",
+   "date": "2019-11-11T09:26:38+09:00",
+   "name": "≪Amazonギフト≫",
+   "address": "hiro007xxy@gmail.com",
+   "subject": "【YOUTUBE初公開記念!!Amazonギフトが当たるチャンス！！】",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が gmail.com",
+    "返信先が別ドメイン（address）"
+   ]
+  },
+  {
+   "uid": "34326",
+   "folder": "INBOX",
+   "date": "2019-10-24T03:03:16+08:00",
+   "name": "三井住友銀行",
+   "address": "smbc@a6.252ap3.cn",
+   "subject": "【重要】お客様の【三井住友銀行の口座】が第三者に利用される恐れがあります。sawano@mtf.biglobe.ne.jp",
+   "score": 11,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が a6.252ap3.cn",
+    "使い捨てのような送信元（a6.252ap3.cn）",
+    "あおり文句（「利用停止」など 3 種類）",
+    "怪しいドメイン（a6.252ap3.cn）"
+   ]
+  },
+  {
+   "uid": "34321",
+   "folder": "INBOX",
+   "date": "2019-10-23T12:14:32+08:00",
+   "name": "mail@direct-11.bk.mufg.jp",
+   "address": "mail@direct-18.bk.wuqing.jp",
+   "subject": "������գƣ��y�З������ץ꡿�Υ��`�ӥ��_ʼ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「三菱UFJ」を名乗っているが送信元が direct-18.bk.wuqing.jp",
+    "表示名のアドレスと実際の送信元が違う"
+   ]
+  },
+  {
+   "uid": "34313",
+   "folder": "INBOX",
+   "date": "2019-10-21T23:34:54+09:00",
+   "name": "",
+   "address": "",
+   "subject": "ついに登場ニューヨークキャンディ",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "怪しいドメイン（nyc.supermail.work）"
+   ]
+  },
+  {
+   "uid": "34288",
+   "folder": "INBOX",
+   "date": "2019-10-18T20:06:00+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34281",
+   "folder": "INBOX",
+   "date": "2019-10-17T19:25:10+09:00",
+   "name": "≪AMAZONリサーチ≫",
+   "address": "research_amazon001@yahoo.co.jp",
+   "subject": "【秋の大抽選会開催！！無料で誰でも参加できる！】",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「1000万円山分けを受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "34274",
+   "folder": "INBOX",
+   "date": "2019-10-16T14:36:00+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34282",
+   "folder": "INBOX",
+   "date": "2019-10-16T13:55:14+09:00",
+   "name": "≪AMAZONリサーチ≫",
+   "address": "research_amazon001@yahoo.co.jp",
+   "subject": "【秋の大抽選会開催！！無料で誰でも参加できる！】",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「1000万円山分けを受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "34270",
+   "folder": "INBOX",
+   "date": "2019-10-16T04:55:29+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34268",
+   "folder": "INBOX",
+   "date": "2019-10-15T03:04:06+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34265",
+   "folder": "INBOX",
+   "date": "2019-10-13T20:28:45+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34257",
+   "folder": "INBOX",
+   "date": "2019-10-13T10:41:58+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34252",
+   "folder": "INBOX",
+   "date": "2019-10-12T16:42:23+09:00",
+   "name": "",
+   "address": "B-CAS@rcpt-impgw.biglobe.ne.jp",
+   "subject": "無料 95％OFF TV FREE CAS",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0100.work）"
+   ]
+  },
+  {
+   "uid": "34261",
+   "folder": "INBOX",
+   "date": "2019-10-12T02:43:36+09:00",
+   "name": "≪AMAZONリサーチ≫",
+   "address": "research_amazon001@yahoo.co.jp",
+   "subject": "【秋の大抽選会開催！！無料で誰でも参加できる！】",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「1000万円山分けを受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "34232",
+   "folder": "INBOX",
+   "date": "2019-10-10T09:04:24+08:00",
+   "name": "MY TS3",
+   "address": "cubic@mndr1.justia.com",
+   "subject": "「MY TS3」- お知らせ !",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "使い捨てのような送信元（mndr1.justia.com）",
+    "怪しいドメイン（4toyota-ecubic.xyz）"
+   ]
+  },
+  {
+   "uid": "34231",
+   "folder": "INBOX",
+   "date": "2019-10-10T08:50:32+08:00",
+   "name": "MY TS3",
+   "address": "cubic@mndr1.justia.com",
+   "subject": "「MY TS3」- お知らせ !",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "使い捨てのような送信元（mndr1.justia.com）",
+    "怪しいドメイン（5toyota.xyz）"
+   ]
+  },
+  {
+   "uid": "34224",
+   "folder": "INBOX",
+   "date": "2019-10-09T05:48:54+08:00",
+   "name": "TS3 CUBIC CARD ",
+   "address": "ts3@systemalerts2.mailchimp.com",
+   "subject": "「MY TS3」- お知らせ",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "怪しいドメイン（4toyotasjp.xyz）"
+   ]
+  },
+  {
+   "uid": "34223",
+   "folder": "INBOX",
+   "date": "2019-10-09T05:24:54+08:00",
+   "name": "TS3 CUBIC CARD ",
+   "address": "ts3@systemalerts2.mailchimp.com",
+   "subject": "「MY TS3」- お知らせ",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "怪しいドメイン（4toyota.xyz）"
+   ]
+  },
+  {
+   "uid": "34215",
+   "folder": "INBOX",
+   "date": "2019-10-08T04:09:37+09:00",
+   "name": "",
+   "address": "無料タダ@rcpt-impgw.biglobe.ne.jp",
+   "subject": "噂のB-CASカード激安投売り",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（car0100.site）"
+   ]
+  },
+  {
+   "uid": "34204",
+   "folder": "INBOX",
+   "date": "2019-10-05T08:27:56+09:00",
+   "name": "≪老後に必要な2000万円が解決しました。≫",
+   "address": "aikofuze7@gmail.com",
+   "subject": "【ちゃんとした会社のちゃんとした情報で稼ごう】",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "返信先が別ドメイン（address）"
+   ]
+  },
+  {
+   "uid": "34138",
+   "folder": "INBOX",
+   "date": "2019-09-27T12:53:02+08:00",
+   "name": "三井住友銀行",
+   "address": "PayPal@a1.paypallcojp22.cn",
+   "subject": "【重要】「三井住友銀行の口座」カード・通帳一時利用停止、再開のお手続きの設定してください。sawano@mtf.biglobe.ne.jp",
+   "score": 11,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が a1.paypallcojp22.cn",
+    "使い捨てのような送信元（a1.paypallcojp22.cn）",
+    "あおり文句（「利用停止」など 3 種類）",
+    "怪しいドメイン（a1.paypallcojp22.cn）"
+   ]
+  },
+  {
+   "uid": "34123",
+   "folder": "INBOX",
+   "date": "2019-09-26T00:53:47+09:00",
+   "name": "",
+   "address": "sawano@mtf.biglobe.ne.jp",
+   "subject": "あなたにお金を振り込むことが、私の幸せです。",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "怪しいドメイン（01.moneymail.xyz）"
+   ]
+  },
+  {
+   "uid": "34096",
+   "folder": "INBOX",
+   "date": "2019-09-25T00:10:00+09:00",
+   "name": "融資のお知らせ",
+   "address": "3mithxuq8tmxm9@rjkf.ofdmficial-anaconda.xyz",
+   "subject": "ご融資のご案内",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "怪しいドメイン（17b97.tpmorpedo-teal.xyz, rjkf.ofdmficial-anaconda.xyz）"
+   ]
+  },
+  {
+   "uid": "34071",
+   "folder": "INBOX",
+   "date": "2019-09-23T13:47:40+08:00",
+   "name": "三井住友銀行",
+   "address": "smbc@a6.smdcbc22.jp",
+   "subject": "【重要】「三井住友銀行の口座」カード・通帳一時利用停止、再開のお手続きの設定してください。sawano@mtf.biglobe.ne.jp",
+   "score": 11,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が a6.smdcbc22.jp",
+    "でたらめな文字列のドメイン（a6.smdcbc22.jp）",
+    "使い捨てのような送信元（a6.smdcbc22.jp）",
+    "あおり文句（「利用停止」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "34053",
+   "folder": "INBOX",
+   "date": "2019-09-21T10:10:00+09:00",
+   "name": "ご融資の件につきまして",
+   "address": "456lkh14dk@nzli.nzapcan.xyz",
+   "subject": "本日限定融資",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが nzli.nzapcan.xyz から届いている",
+    "怪しいドメイン（fd653.gjdripdrill.xyz, nzli.nzapcan.xyz）"
+   ]
+  },
+  {
+   "uid": "33998",
+   "folder": "INBOX",
+   "date": "2019-09-16T16:50:00+09:00",
+   "name": "【メルカル】",
+   "address": "1lbicbj3iyi60wcw9@lpzby.vinmva-lam.xyz",
+   "subject": "【メルカル】ご購入ありがとうございます。",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "怪しいドメイン（b763.pmorbid-clown.xyz, lpzby.vinmva-lam.xyz）"
+   ]
+  },
+  {
+   "uid": "34001",
+   "folder": "INBOX",
+   "date": "2019-09-15T09:55:58+09:00",
+   "name": "≪TBSコンテンツ≫",
+   "address": "aikofuze7@gmail.com",
+   "subject": "【期間限定】あの『皇潤』の販売方法を無料公開中！！",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「120億円」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "33775",
+   "folder": "INBOX",
+   "date": "2019-08-29T19:39:39+09:00",
+   "name": "《世界初公開》あなたのLINEが収入源になるって知ってますか？",
+   "address": "epointamazon@yahoo.co.jp",
+   "subject": "《超大物芸能人○○が顔出し》とんでもない企画を発見してしまいました・・・",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「稼げ」など 1 種類）",
+    "本文で「Amazon」を名乗っているが送信元が yahoo.co.jp"
+   ]
+  },
+  {
+   "uid": "33469",
+   "folder": "INBOX",
+   "date": "2019-07-18T23:20:11+09:00",
+   "name": "≪Amazon Points≫",
+   "address": "kongestu@yahoo.co.jp",
+   "subject": "【当選】二択のアンケートに答えて３０万円相当のプレゼントGET",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "33456",
+   "folder": "INBOX",
+   "date": "2019-07-18T00:06:47+09:00",
+   "name": "≪Amazon Points≫",
+   "address": "kongestu@yahoo.co.jp",
+   "subject": "【当選】二択のアンケートに答えて３０万円相当のプレゼントGET",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "33439",
+   "folder": "INBOX",
+   "date": "2019-07-16T03:44:17+09:00",
+   "name": "当選のご案内】おめでとうございます！",
+   "address": "epointamazon@yahoo.co.jp",
+   "subject": "【先着100名様限定】無料体験モニターへあなたをご招待します！",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「5万円を受け取」など 1 種類）",
+    "本文で「Amazon」を名乗っているが送信元が yahoo.co.jp"
+   ]
+  },
+  {
+   "uid": "33320",
+   "folder": "INBOX",
+   "date": "2019-07-04T13:18:43+08:00",
+   "name": "緊急問題",
+   "address": "amazon00006@dream.bbexcite.jp",
+   "subject": "Amazoneプライムのお支払いにご指定のクレジットカード有効期限が切れています！",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が dream.bbexcite.jp",
+    "個人名のようなアドレスが dream.bbexcite.jp から届いている",
+    "あおり文句（「支払方法の情報を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "33273",
+   "folder": "INBOX",
+   "date": "2019-07-02T12:31:50+00:00",
+   "name": "A-price - Amazon マーケットプレイス",
+   "address": "nb2f42p5r99g1l4@marketplace.amazon.co.jp",
+   "subject": "[重要]A-PRICEアマゾン店　アフターサービスのご案内",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "33270",
+   "folder": "INBOX",
+   "date": "2019-07-02T11:58:00+00:00",
+   "name": "Mtf Biglobe Ne (via Crashlytics)",
+   "address": "apps@crashlytics.com",
+   "subject": "渡部歩公式 v1.0 (5) for iOS is ready to test",
+   "score": 7,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
+    "でたらめな文字列のドメイン（crashlytics.com）",
+    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
+   ]
+  },
+  {
+   "uid": "33244",
+   "folder": "INBOX",
+   "date": "2019-06-30T07:55:27+00:00",
+   "name": "Mtf Biglobe Ne (via Crashlytics)",
+   "address": "apps@crashlytics.com",
+   "subject": "渡部歩公式 v1.0 (4) for iOS is ready to test",
+   "score": 7,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
+    "でたらめな文字列のドメイン（crashlytics.com）",
+    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
+   ]
+  },
+  {
+   "uid": "33214",
+   "folder": "INBOX",
+   "date": "2019-06-28T11:39:00+00:00",
+   "name": "Mtf Biglobe Ne (via Crashlytics)",
+   "address": "apps@crashlytics.com",
+   "subject": "渡部歩公式 v1.0 (3) for iOS is ready to test",
+   "score": 7,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
+    "でたらめな文字列のドメイン（crashlytics.com）",
+    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
+   ]
+  },
+  {
+   "uid": "33213",
+   "folder": "INBOX",
+   "date": "2019-06-28T11:30:43+00:00",
+   "name": "Mtf Biglobe Ne (via Crashlytics)",
+   "address": "apps@crashlytics.com",
+   "subject": "渡部歩公式 v1.0 (2) for iOS is ready to test",
+   "score": 7,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
+    "でたらめな文字列のドメイン（crashlytics.com）",
+    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
+   ]
+  },
+  {
+   "uid": "33191",
+   "folder": "INBOX",
+   "date": "2019-06-27T19:02:41+09:00",
+   "name": "ソフトバンクオンラインショップinfo（送信専用）",
+   "address": "onlineshop-support@mb.softbank.co.jp",
+   "subject": "【ソフトバンクオンラインショップ】メルマガ配信停止お手続きURLのご連絡",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「24時間以内」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "33183",
+   "folder": "INBOX",
+   "date": "2019-06-27T06:03:42+00:00",
+   "name": "Mtf Biglobe Ne (via Crashlytics)",
+   "address": "apps@crashlytics.com",
+   "subject": "渡部歩公式 v1.0 (1) has been updated for you",
+   "score": 7,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
+    "でたらめな文字列のドメイン（crashlytics.com）",
+    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
+   ]
+  },
+  {
+   "uid": "33180",
+   "folder": "INBOX",
+   "date": "2019-06-27T06:02:30+00:00",
+   "name": "Mtf Biglobe Ne (via Crashlytics)",
+   "address": "apps@crashlytics.com",
+   "subject": "You’ve been invited to test 渡部歩公式",
+   "score": 7,
+   "reasons": [
+    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
+    "でたらめな文字列のドメイン（crashlytics.com）",
+    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
+   ]
+  },
+  {
+   "uid": "32632",
+   "folder": "INBOX",
+   "date": "2019-04-01T21:38:52+09:00",
+   "name": "≪日本は史上空前の好景気で盛り上がります！≫",
+   "address": "new_millio@yahoo.co.jp",
+   "subject": "【今年ほど、稼ぐのに「カンタン」な年はありません。】",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "返信先が別ドメイン（address）"
+   ]
+  },
+  {
+   "uid": "32296",
+   "folder": "INBOX",
+   "date": "2019-01-25T15:05:12+09:00",
+   "name": "《セゾン》Netアンサー",
+   "address": "namr@mail.saisoncard.co.jp",
+   "subject": "今ならご入会で選べるグルメギフトをプレゼント！Ｓｕｐｅｒ Ｖａｌｕｅ Ｐｌｕｓのご案内",
+   "score": 5,
+   "reasons": [
+    "「イープラス」の名前を全角や数字で崩して表記",
+    "あおり文句（「高額」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "32153",
+   "folder": "INBOX",
+   "date": "2018-12-27T12:13:37+09:00",
+   "name": "スポーツくじ（toto・BIG）",
+   "address": "toto-info@toto-dream.com",
+   "subject": "【重要なお知らせ】年末年始のシステムメンテナンスについて（2018.12.27）",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31809",
+   "folder": "INBOX",
+   "date": "2018-11-04T16:07:45+09:00",
+   "name": "≪rakutenサービスinc≫",
+   "address": "coinhaihu4@yahoo.co.jp",
+   "subject": "【ある条件を満たして、20万円を受け取っちゃおう！】",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「楽天」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「20万円を受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31811",
+   "folder": "INBOX",
+   "date": "2018-11-04T07:01:56+09:00",
+   "name": "≪rakutenサービス≫",
+   "address": "coinhaihu4@yahoo.co.jp",
+   "subject": "【ある条件を満たして、20万円を受け取っちゃおう！】",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「楽天」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「20万円を受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31804",
+   "folder": "INBOX",
+   "date": "2018-11-03T10:32:25+09:00",
+   "name": "≪rakutenサービスinc≫",
+   "address": "coinhaihu4@yahoo.co.jp",
+   "subject": "【ある条件を満たして、20万円を受け取っちゃおう！】",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「楽天」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「20万円を受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31807",
+   "folder": "INBOX",
+   "date": "2018-11-02T20:00:27+09:00",
+   "name": "≪rakutenサービスinc≫",
+   "address": "coinhaihu4@yahoo.co.jp",
+   "subject": "【ある条件を満たして、20万円を受け取っちゃおう！】",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「楽天」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「20万円を受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31802",
+   "folder": "INBOX",
+   "date": "2018-11-01T22:59:31+09:00",
+   "name": "≪rakutenサービスinc≫",
+   "address": "coinhaihu4@yahoo.co.jp",
+   "subject": "【ある条件を満たして、20万円を受け取っちゃおう！】",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「楽天」を名乗っているが送信元が yahoo.co.jp",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「20万円を受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31789",
+   "folder": "INBOX",
+   "date": "2018-10-31T12:12:46+09:00",
+   "name": "スポーツくじ（toto・BIG）",
+   "address": "toto-info@toto-dream.com",
+   "subject": "【重要なお知らせ】totoオフィシャルサイトの定期メンテナンスについて（2018.10.31）",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31703",
+   "folder": "INBOX",
+   "date": "2018-10-12T16:54:04+09:00",
+   "name": "シマンテックストアインフォメーション",
+   "address": "information@mail.nortonstore.jp",
+   "subject": "【ノートンから重要なお知らせ】データ漏洩情報：Facebookアカウント5,000万件流出について",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Facebook」があるが送信元が mail.nortonstore.jp",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "31602",
+   "folder": "INBOX",
+   "date": "2018-09-20T18:00:00+09:00",
+   "name": "DiDiキャンペーン事務局",
+   "address": "didi_promotion@mb.softbank.co.jp",
+   "subject": "アプリ事前登録＆シェアでもらえる！ 最大3,000円分のタクシー無料クーポン！",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "返信先が別ドメイン（g.softbank.co.jp）"
+   ]
+  },
+  {
+   "uid": "31455",
+   "folder": "INBOX",
+   "date": "2018-08-21T17:12:29+09:00",
+   "name": "スポーツくじ（toto・BIG）",
+   "address": "toto-info@toto-dream.com",
+   "subject": "【重要なお知らせ】totoオフィシャルサイトにおけるセキュリティ強化について（2018.08.21）",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "30255",
+   "folder": "INBOX",
+   "date": "2018-01-17T11:33:05+09:00",
+   "name": "Suicaポイントクラブ",
+   "address": "info@suicapoint.com",
+   "subject": "Suicaポイント:【JRE POINTへの移行のご案内】",
+   "score": 4,
+   "reasons": [
+    "件名に「JR東日本」があるが送信元が suicapoint.com",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "30038",
+   "folder": "INBOX",
+   "date": "2017-12-07T11:57:02+09:00",
+   "name": "Suicaポイントクラブ",
+   "address": "info@suicapoint.com",
+   "subject": "SuicaポイントのJRE POINTへの共通化のお知らせ",
+   "score": 5,
+   "reasons": [
+    "件名に「JR東日本」があるが送信元が suicapoint.com",
+    "あおり文句（「ポイントは全て失効」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "29869",
+   "folder": "INBOX",
+   "date": "2017-11-15T16:51:09+09:00",
+   "name": "【限定公開】”ゼロから億”を達成した成功者のインタビュー特番",
+   "address": "sobar741@yahoo.co.jp",
+   "subject": "「儲かるビジネス4原則」というものを知っていますか？",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "返信先が別ドメイン（address）",
+    "あおり文句（「無料プレゼント」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "29859",
+   "folder": "INBOX",
+   "date": "2017-11-14T14:05:19+09:00",
+   "name": "JALマイレージバンク",
+   "address": "jmbcyberflash@jmb.jal.com",
+   "subject": "【重要なお知らせ】旅客サービスシステムの刷新に伴うサービスの一時停止について",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "29295",
+   "folder": "INBOX",
+   "date": "2017-08-28T13:29:56+09:00",
+   "name": "Ｇポイント【おトク情報】",
+   "address": "gnews@g-plan.net",
+   "subject": "BIGLOBE利用料金が値引きに!?【7,500円相当】が対象者全員にもらえる！",
+   "score": 4,
+   "reasons": [
+    "件名に「BIGLOBE」があるが送信元が g-plan.net",
+    "あおり文句（「ご利用可能枠」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "29042",
+   "folder": "INBOX",
+   "date": "2017-08-01T13:56:46+09:00",
+   "name": "",
+   "address": "info@g-plan.net",
+   "subject": "【保存版】BIGLOBE IDで「Ｇポイント」をご利用いただけます ",
+   "score": 4,
+   "reasons": [
+    "件名に「BIGLOBE」があるが送信元が g-plan.net",
+    "あおり文句（「ポイント交換」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "25860",
+   "folder": "INBOX",
+   "date": "2017-04-07T12:56:06+09:00",
+   "name": "Suicaポイントクラブ",
+   "address": "info@suicapoint.com",
+   "subject": "Suicaポイント：JRE POINTへの共通化に関するお知らせ",
+   "score": 5,
+   "reasons": [
+    "件名に「JR東日本」があるが送信元が suicapoint.com",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  }
+ ]
 }

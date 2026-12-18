@@ -75,7 +75,9 @@ BRANDS = {
     "日本郵便": (["日本郵便", "japan post"], ["japanpost.jp", "post.japanpost.jp"]),
     "PayPay": (["paypay"], ["paypay.ne.jp", "paypay-card.co.jp", "paypay-bank.co.jp", "mail.paypay.ne.jp"]),
     "au": (["au pay", "aupay", "auかんたん", "kddi"], ["au.com", "kddi.com", "auone.jp", "aupay.auone.jp"]),
-    "ドコモ": (["docomo", "ドコモ"], ["docomo.ne.jp", "nttdocomo.co.jp", "smt.docomo.ne.jp"]),
+    "ドコモ": (["docomo", "ドコモ"], ["docomo.ne.jp", "nttdocomo.co.jp", "smt.docomo.ne.jp",
+                                    "netbk.co.jp", "d-card.jp", "dcard.docomo.ne.jp"]),
+    "イープラス": (["イープラス"], ["eplus.co.jp", "eplus.jp"]),
     "ソフトバンク": (["softbank", "ソフトバンク"], ["softbank.jp", "softbank.ne.jp", "softbank.co.jp"]),
     "メルカリ": (["mercari", "メルカリ"], ["mercari.com", "mercari.jp", "merpay.com"]),
     "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp"]),
@@ -232,6 +234,9 @@ def quote(raw_name: str) -> str:
 def decode_str(value) -> str:
     if not value:
         return ""
+    if isinstance(value, str):
+        # 行の途中で折り返されて壊れたエンコード部分をつなぎ直す
+        value = re.sub(r"(=\?[^?\s]+\?[bBqQ]\?[^?\s]*)\r?\n[ \t]+([^?\s]*\?=)", r"\1\2", value)
     try:
         parts = decode_header(value)
     except Exception:
@@ -257,9 +262,12 @@ def decode_str(value) -> str:
 LOOKALIKE = str.maketrans({"0": "o", "1": "l", "3": "e", "4": "a", "5": "s", "$": "s", "@": "a"})
 
 
+INVISIBLE_RE = re.compile("[\u200b-\u200f\u2060-\u2064\ufeff\u00ad]")
+
+
 def normalize(text: str) -> str:
     """全角→半角、小文字化、空白除去、0→o などの「似せ文字」を戻す（Ａｍａｚ０ｎ → amazon）。"""
-    t = unicodedata.normalize("NFKC", text).lower()
+    t = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", text)).lower()
     t = re.sub(r"\s+", "", t)
     return t + "\n" + t.translate(LOOKALIKE)
 
@@ -374,6 +382,11 @@ def spam_score(msg):
             reasons.append(f"「{brand}」の名前を全角や数字で崩して表記")
             break
 
+    # 3b'. 見えない文字を混ぜてフィルターをすり抜けようとしている
+    if INVISIBLE_RE.search(name + subject):
+        score += 3
+        reasons.append("差出人名や件名に見えない文字を混ぜている")
+
     # 3c. アドレスの @ より前に別のドメイン名を埋め込んでいる（no-reply.layerx.jp@caifuzd.com など）
     local = addr.rsplit("@", 1)[0].lower() if "@" in addr else ""
     m = re.search(r"[a-z0-9-]+\.(?:co\.jp|ne\.jp|or\.jp|go\.jp|ac\.jp|jp|com|net|org)\b", local)
@@ -464,7 +477,8 @@ def search(conn, args):
 
 
 def summarize(msg):
-    return (decode_str(msg.get("Date")), decode_str(msg.get("From")), decode_str(msg.get("Subject")))
+    return (decode_str(msg.get("Date")), INVISIBLE_RE.sub("", decode_str(msg.get("From"))),
+            INVISIBLE_RE.sub("", decode_str(msg.get("Subject"))))
 
 
 def scan_folder(conn, raw_folder, mode, args):

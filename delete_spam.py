@@ -695,7 +695,7 @@ def scan_folder(conn, raw_folder, mode, args):
                 print(f"  UID {uid.decode()} は見つかりませんでした（削除済みかもしれません）。")
     elif mode == "detect":
         print(f"  {len(uids)} 件を調べています...")
-        data = fetch(conn, uids, "BODY.PEEK[]<0.60000>", batch=50)
+        data = fetch(conn, uids, "BODY.PEEK[]<0.24000>", batch=100)
         for uid in uids:
             if uid not in data:
                 continue

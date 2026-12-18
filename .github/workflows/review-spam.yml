@@ -40,7 +40,7 @@ jobs:
     concurrency:
       group: spam-data-${{ matrix.provider }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 180
     env:
       PROVIDER: ${{ matrix.provider }}
       ACTION: ${{ inputs.action || 'list' }}

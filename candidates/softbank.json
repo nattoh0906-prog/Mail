@@ -1,5 +1,5086 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-18T17:33:32+00:00",
- "items": []
+ "checked_at": "2026-12-18T17:50:57+00:00",
+ "items": [
+  {
+   "uid": "23464",
+   "folder": "INBOX",
+   "date": "2026-11-18T15:23:36+09:00",
+   "name": "",
+   "address": "hananzu_0418@shibusawa.or.jp",
+   "subject": "<account-update@service.paypay.ne.jp>",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「PayPay」があるが送信元が shibusawa.or.jp",
+    "個人名のようなアドレスが shibusawa.or.jp から届いている",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23463",
+   "folder": "INBOX",
+   "date": "2026-11-18T13:04:18+09:00",
+   "name": "",
+   "address": "s_m@twr.co.jp",
+   "subject": "【重要】お支払い完了のお知らせおよび領収書",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Apple」を名乗っているが送信元が twr.co.jp",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23461",
+   "folder": "INBOX",
+   "date": "2026-11-17T20:10:06+09:00",
+   "name": "お届け予定のお知らせ",
+   "address": "93ud3u2bs@member.prodarts.jp",
+   "subject": "受け取り方法のご確認について",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が member.prodarts.jp",
+    "あおり文句（「お荷物をお届けでき」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23460",
+   "folder": "INBOX",
+   "date": "2026-11-17T19:31:09+09:00",
+   "name": "出荷ステータス通知",
+   "address": "szc@album.shop-pro.jp",
+   "subject": "商品配送に関するご案内",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "配送の連絡を名乗るが送信元が album.shop-pro.jp",
+    "あおり文句（「配達に伺いましたがご不在」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23459",
+   "folder": "INBOX",
+   "date": "2026-11-17T14:44:55+09:00",
+   "name": "配送管理部",
+   "address": "rqew4a7d6o0k@mold.co.jp",
+   "subject": "お届け内容の確認をお願いいたします",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "配送の連絡を名乗るが送信元が mold.co.jp",
+    "あおり文句（「保管期限」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23458",
+   "folder": "INBOX",
+   "date": "2026-11-17T14:26:29+09:00",
+   "name": "セキュリティ監視センター",
+   "address": "catharsis-garden-y8030e@virtual-aerospace.co.jp",
+   "subject": "【警告】カード決済の一時制限と再認証",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが virtual-aerospace.co.jp から届いている",
+    "本文で「Amazon」を名乗っているが送信元が virtual-aerospace.co.jp",
+    "あおり文句（「不審な外部アクセス」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "23457",
+   "folder": "INBOX",
+   "date": "2026-11-17T14:21:04+09:00",
+   "name": "",
+   "address": "tai.ryo.14@y-d.co.jp",
+   "subject": "<no-reply@takashimaya-card co jp>",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「タカシマヤ」があるが送信元が y-d.co.jp",
+    "個人名のようなアドレスが y-d.co.jp から届いている",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "あおり文句（「ご利用可能枠」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23456",
+   "folder": "INBOX",
+   "date": "2026-11-17T14:20:54+09:00",
+   "name": "",
+   "address": "tai.ryo.14@y-d.co.jp",
+   "subject": "<no-reply@takashimaya-card co jp>",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「タカシマヤ」があるが送信元が y-d.co.jp",
+    "個人名のようなアドレスが y-d.co.jp から届いている",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "あおり文句（「ご利用可能枠」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23455",
+   "folder": "INBOX",
+   "date": "2026-11-17T12:48:47+09:00",
+   "name": "",
+   "address": "syaorin-viola-0730@dougubanchou.naturum.ne.jp",
+   "subject": "【重要】お荷物お預かりのご連絡と再配達のお願い",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが dougubanchou.naturum.ne.jp から届いている",
+    "配送の連絡を名乗るが送信元が dougubanchou.naturum.ne.jp",
+    "本文で「Apple」を名乗っているが送信元が dougubanchou.naturum.ne.jp",
+    "あおり文句（「再配達」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23454",
+   "folder": "INBOX",
+   "date": "2026-11-17T11:37:57+09:00",
+   "name": "",
+   "address": "shogo.s@la-france.gr.jp",
+   "subject": "<荷物配達のお知らせ>",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が la-france.gr.jp",
+    "本文で「Amazon」を名乗っているが送信元が la-france.gr.jp",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "あおり文句（「再配達」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23453",
+   "folder": "INBOX",
+   "date": "2026-11-17T08:06:21+09:00",
+   "name": "配送対応チーム",
+   "address": "41oeu@ortho.gr.jp",
+   "subject": "【通知】配送情報の更新",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が ortho.gr.jp",
+    "あおり文句（「配達を試みましたがご不在」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23452",
+   "folder": "INBOX",
+   "date": "2026-11-17T06:36:25+09:00",
+   "name": "lCIoud カスタマーサポート",
+   "address": "hmatsuda@royalde.com.tr",
+   "subject": "【Apple】お支払い方法のご確認手続き",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が royalde.com.tr",
+    "「Apple」の名前を全角や数字で崩して表記",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
+   "uid": "23451",
+   "folder": "INBOX",
+   "date": "2026-11-16T19:51:59+09:00",
+   "name": "",
+   "address": "kb-mizuho0406@todo-ltd.co.jp",
+   "subject": "Amazon.co.jp <auto-confirm@amazon.co.jp>",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が todo-ltd.co.jp",
+    "個人名のようなアドレスが todo-ltd.co.jp から届いている",
+    "あおり文句（「アカウントの利用制限」など 5 種類）"
+   ]
+  },
+  {
+   "uid": "23450",
+   "folder": "INBOX",
+   "date": "2026-11-16T16:01:45+09:00",
+   "name": "",
+   "address": "imada.kunihiko@yk-c.jp",
+   "subject": "ヤマト運輸（お荷物配送）",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「ヤマト運輸」があるが送信元が yk-c.jp",
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23449",
+   "folder": "INBOX",
+   "date": "2026-11-16T13:47:27+09:00",
+   "name": "配送カスタマーサービス",
+   "address": "7ydz@retpc-consul.jp",
+   "subject": "出荷および配送予定のお知らせ",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "配送の連絡を名乗るが送信元が retpc-consul.jp",
+    "あおり文句（「配達時にご不在」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23448",
+   "folder": "INBOX",
+   "date": "2026-11-16T10:27:39+09:00",
+   "name": "配送管理部",
+   "address": "fau4cs3fhv1ym@beforward.jp",
+   "subject": "【お届け前のお知らせ】配送内容のご案内",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "配送の連絡を名乗るが送信元が beforward.jp",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23447",
+   "folder": "INBOX",
+   "date": "2026-11-16T01:25:09+00:00",
+   "name": "メール自動配信",
+   "address": "rose@cye.com",
+   "subject": "【イオンカード】ポイント有効期限が迫っています",
+   "score": 7,
+   "reasons": [
+    "件名に「イオン」があるが送信元が cye.com",
+    "返信先が別ドメイン（aeon.co.jp）",
+    "あおり文句（「ポイント有効期限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23446",
+   "folder": "INBOX",
+   "date": "2026-11-15T23:54:21+09:00",
+   "name": "lCIoud カスタマーサポート",
+   "address": "m-takamura@scanimate.net",
+   "subject": "【Apple Account】iCloudストレージのお支払いについて",
+   "score": 10,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が scanimate.net",
+    "「Apple」の名前を全角や数字で崩して表記",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
+   "uid": "23445",
+   "folder": "INBOX",
+   "date": "2026-11-15T19:19:00+09:00",
+   "name": "",
+   "address": "positive_hearts.no1@timeweb.co.jp",
+   "subject": "<イオンからのおたより> ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが timeweb.co.jp から届いている",
+    "本文で「Amazon」を名乗っているが送信元が timeweb.co.jp",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "あおり文句（「ご利用可能枠」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23444",
+   "folder": "INBOX",
+   "date": "2026-11-15T16:43:08+09:00",
+   "name": "お届け窓口担当",
+   "address": "av0j1e7em4q41cg@mp.itoyokado.co.jp",
+   "subject": "お届けは明日を予定しております",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "配送の連絡を名乗るが送信元が mp.itoyokado.co.jp",
+    "あおり文句（「配達時にご不在」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23443",
+   "folder": "INBOX",
+   "date": "2026-11-15T16:09:44+09:00",
+   "name": "サービス運用センター",
+   "address": "mayumi.apr.9@kids-soccer.jp",
+   "subject": "【最終通知】お支払い方法の確認および制限解除のお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが kids-soccer.jp から届いている",
+    "本文で「Amazon」を名乗っているが送信元が kids-soccer.jp",
+    "あおり文句（「アカウントの利用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23442",
+   "folder": "INBOX",
+   "date": "2026-11-15T14:47:54+09:00",
+   "name": "配送担当よりご案内",
+   "address": "wcdoec128yd@sky.tu-ka.ne.jp",
+   "subject": "【通知】配送状況の更新",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが sky.tu-ka.ne.jp から届いている",
+    "配送の連絡を名乗るが送信元が sky.tu-ka.ne.jp",
+    "あおり文句（「再配達」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23441",
+   "folder": "INBOX",
+   "date": "2026-11-15T14:25:58+09:00",
+   "name": "",
+   "address": "t-1112o921121oo6o2-n@michinoeki-goka.jp",
+   "subject": "<荷物配達のお知らせ>",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが michinoeki-goka.jp から届いている",
+    "配送の連絡を名乗るが送信元が michinoeki-goka.jp",
+    "本文で「Amazon」を名乗っているが送信元が michinoeki-goka.jp",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）",
+    "あおり文句（「再配達」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23440",
+   "folder": "INBOX",
+   "date": "2026-11-15T05:52:31+09:00",
+   "name": "お届け確認窓口",
+   "address": "yzgs@toyo.ed.jp",
+   "subject": "明日配送予定のご案内",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が toyo.ed.jp",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23439",
+   "folder": "INBOX",
+   "date": "2026-11-15T05:48:11+09:00",
+   "name": "お届け窓口担当",
+   "address": "o3r1c@igamai.jp",
+   "subject": "【お届け情報更新】配送状況をご確認ください",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "配送の連絡を名乗るが送信元が igamai.jp",
+    "あおり文句（「保管期限」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23438",
+   "folder": "INBOX",
+   "date": "2026-11-15T04:06:33+09:00",
+   "name": "lCIoud カスタマーサポート",
+   "address": "maikichi@baasar.com",
+   "subject": "お支払い方法の確認が必要です",
+   "score": 10,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が baasar.com",
+    "「Apple」の名前を全角や数字で崩して表記",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
+   "uid": "23436",
+   "folder": "INBOX",
+   "date": "2026-11-14T19:18:49+09:00",
+   "name": "",
+   "address": "peach-pig-boo@taishu.co.jp",
+   "subject": "<イオンからのおたより>",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが taishu.co.jp から届いている",
+    "本文で「Amazon」を名乗っているが送信元が taishu.co.jp",
+    "件名全体を < > で囲んでいる（迷惑メールによくある形）"
+   ]
+  },
+  {
+   "uid": "23435",
+   "folder": "INBOX",
+   "date": "2026-11-14T16:27:24+09:00",
+   "name": "",
+   "address": "strong-and-brave1@rio-hotels.co.jp",
+   "subject": "ヤマト運輸（お荷物配送）",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「ヤマト運輸」があるが送信元が rio-hotels.co.jp",
+    "差出人名や件名に見えない文字を混ぜている",
+    "個人名のようなアドレスが rio-hotels.co.jp から届いている",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23437",
+   "folder": "INBOX",
+   "date": "2026-11-14T12:57:34+00:00",
+   "name": "お知らせ",
+   "address": "LaurenceGisborough@dkwvi.asia",
+   "subject": "最新のポイン卜反映状況について NO:109867398",
+   "score": 5,
+   "reasons": [
+    "差出人名や件名に見えない文字を混ぜている",
+    "怪しいドメイン（dkwvi.asia, ncbpoint.dkwvi.asia）"
+   ]
+  },
+  {
+   "uid": "23434",
+   "folder": "INBOX",
+   "date": "2026-11-14T12:35:01+09:00",
+   "name": "決済サービス管理センター",
+   "address": "k.i-1005@hanabiyasan.co.jp",
+   "subject": "【セキュリティ警告】決済カードの再登録と一時制限について",
+   "score": 4,
+   "reasons": [
+    "個人名のようなアドレスが hanabiyasan.co.jp から届いている",
+    "あおり文句（「利用を完全に停止」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23431",
+   "folder": "INBOX",
+   "date": "2026-11-13T22:37:26+09:00",
+   "name": "物流サービス通知",
+   "address": "84k5do6@fc-seminar-online.jp",
+   "subject": "お届けは明日を予定しております",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が fc-seminar-online.jp",
+    "あおり文句（「配達を試みましたがご不在」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23430",
+   "folder": "INBOX",
+   "date": "2026-11-13T19:10:39+09:00",
+   "name": "税務行政・還付手続き案内窓口",
+   "address": "lis-a2-9s@techblog.gracetory.co.jp",
+   "subject": "【デジタル行政サポート】所得税等の還付手続きに関するお知らせ",
+   "score": 7,
+   "reasons": [
+    "「国税庁」を名乗っているが送信元が techblog.gracetory.co.jp",
+    "個人名のようなアドレスが techblog.gracetory.co.jp から届いている",
+    "あおり文句（「還付」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23432",
+   "folder": "INBOX",
+   "date": "2026-11-13T16:19:11+00:00",
+   "name": "西日本シティ銀行",
+   "address": "WinstonHarvey@smbc-cw.com",
+   "subject": "【重要】NCBポイン卜サービスにおけるポイン卜有効期限および失効に関するご案内",
+   "score": 5,
+   "reasons": [
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「ポイントサービスにおけるポイント有効期限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23425",
+   "folder": "INBOX",
+   "date": "2026-11-13T09:38:20+09:00",
+   "name": "お客様配送サポート",
+   "address": "vqz38t@dmapp.jp",
+   "subject": "【配送情報のご連絡】お届け前のご確認をお願いします",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "配送の連絡を名乗るが送信元が dmapp.jp",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23423",
+   "folder": "INBOX",
+   "date": "2026-11-12T17:47:20+09:00",
+   "name": "出荷サポートデスク",
+   "address": "ncdourhz0hhw2cq@steak-don.jp",
+   "subject": "【ご確認】お届け予定について",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が steak-don.jp",
+    "あおり文句（「配達時にご不在」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23418",
+   "folder": "INBOX",
+   "date": "2026-11-11T15:30:23+09:00",
+   "name": "楽天カード株式会社",
+   "address": "Rakuten_INFO_20261111013@homeren0vati0n.com",
+   "subject": "【重要なお知らせ】アカウントの安全確保に関するお願い",
+   "score": 9,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が homeren0vati0n.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）",
+    "短縮 URL のリンク"
+   ]
+  },
+  {
+   "uid": "23410",
+   "folder": "INBOX",
+   "date": "2026-11-09T08:20:19+08:00",
+   "name": "NETFLIX",
+   "address": "clients@newsday.ppfj.net",
+   "subject": "NETFLIX メンバーシップ料金を決済できませんでした",
+   "score": 4,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が newsday.ppfj.net"
+   ]
+  },
+  {
+   "uid": "23409",
+   "folder": "INBOX",
+   "date": "2026-11-08T19:49:22+09:00",
+   "name": "カードセキュリティ監視デスク",
+   "address": "suu0-0suu.kun-v33@marinenetwork.co.jp",
+   "subject": "【AEON】カードセキュリティ監視システムより：安全確認手続きのお願い（要対応）",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「イオン」があるが送信元が marinenetwork.co.jp",
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが marinenetwork.co.jp から届いている",
+    "あおり文句（「不正利用」など 6 種類）"
+   ]
+  },
+  {
+   "uid": "23403",
+   "folder": "INBOX",
+   "date": "2026-11-07T05:10:25+08:00",
+   "name": "Apple",
+   "address": "promo@freemium.ppfj.net",
+   "subject": "iCloud写真がアップロードできません",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「Apple」を名乗っているが送信元が freemium.ppfj.net"
+   ]
+  },
+  {
+   "uid": "23394",
+   "folder": "INBOX",
+   "date": "2026-11-05T18:52:44+09:00",
+   "name": "AᴍericanExpreꜱꜱ",
+   "address": "no-reply@amerxp55.starfmsomalia.com",
+   "subject": "【アメリカン・エキスプレス】約1分で完了！二段階認証設定で8,888ポイント進呈",
+   "score": 11,
+   "reasons": [
+    "「アメリカン・エキスプレス」を名乗っているが送信元が amerxp55.starfmsomalia.com",
+    "「アメリカン・エキスプレス」の名前を全角や数字で崩して表記",
+    "使い捨てのような送信元（amerxp55.starfmsomalia.com）",
+    "あおり文句（「24時間以内」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23395",
+   "folder": "INBOX",
+   "date": "2026-11-05T18:06:20+08:00",
+   "name": "Netflix",
+   "address": "admin@offerspot.khcem.com",
+   "subject": "お支払い方法を更新してください",
+   "score": 5,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が offerspot.khcem.com",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23385",
+   "folder": "INBOX",
+   "date": "2026-11-02T19:00:42+09:00",
+   "name": "れんか",
+   "address": "qxm3b7cjn0ttr6ph0528@docomo.ne.jp",
+   "subject": "",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "23371",
+   "folder": "INBOX",
+   "date": "2026-10-30T08:30:20+08:00",
+   "name": "Netflix",
+   "address": "no-reply@salepath.khcem.com",
+   "subject": "お支払い方法を更新してください",
+   "score": 5,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が salepath.khcem.com",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23370",
+   "folder": "INBOX",
+   "date": "2026-10-29T16:29:51+08:00",
+   "name": "Apple",
+   "address": "no-reply@wishlist.khcem.com",
+   "subject": "iCloud写真がアップロードできません",
+   "score": 4,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が wishlist.khcem.com"
+   ]
+  },
+  {
+   "uid": "23369",
+   "folder": "INBOX",
+   "date": "2026-10-29T15:35:28+09:00",
+   "name": "【アマ ゾン】 サイト 公式",
+   "address": "shopping@japanet.co.jp",
+   "subject": "Amazonプライム会員の資格を終了する",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が japanet.co.jp",
+    "あおり文句（「お支払い方法の更新」など 2 種類）",
+    "怪しいドメイン（jiaozhou.info）"
+   ]
+  },
+  {
+   "uid": "23367",
+   "folder": "INBOX",
+   "date": "2026-10-29T01:56:42+09:00",
+   "name": "U-NEXT",
+   "address": "noreply@newscast.ckjop.com",
+   "subject": "31日間無料トライアルをはじめよう",
+   "score": 4,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が newscast.ckjop.com"
+   ]
+  },
+  {
+   "uid": "23362",
+   "folder": "INBOX",
+   "date": "2026-10-28T02:53:30+11:00",
+   "name": "自動配信メール",
+   "address": "apwfr_eeqg@catpoweronsite.com",
+   "subject": "ご確認ください：保有マイル期限のチェック（ANAのマイレージバンク）",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「ANA」があるが送信元が catpoweronsite.com",
+    "怪しいドメイン（metapersonalagent1.info）"
+   ]
+  },
+  {
+   "uid": "23359",
+   "folder": "INBOX",
+   "date": "2026-10-27T12:06:23+09:00",
+   "name": "",
+   "address": "hiderror_moonwing@itsev.sakura.ne.jp",
+   "subject": "ヤマト運輸（お荷物配送）",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「ヤマト運輸」があるが送信元が itsev.sakura.ne.jp",
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「お荷物状況:配送センター保管」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23355",
+   "folder": "INBOX",
+   "date": "2026-10-26T11:30:29+09:00",
+   "name": "Apple Account",
+   "address": "invoice@deals.yamesf.info",
+   "subject": "iCloud+",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が deals.yamesf.info",
+    "怪しいドメイン（deals.yamesf.info）"
+   ]
+  },
+  {
+   "uid": "23353",
+   "folder": "INBOX",
+   "date": "2026-10-25T12:31:57+09:00",
+   "name": "Apple Account",
+   "address": "noreply@teamfeed.ewdnt.info",
+   "subject": "iCloud+",
+   "score": 6,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が teamfeed.ewdnt.info",
+    "怪しいドメイン（teamfeed.ewdnt.info）"
+   ]
+  },
+  {
+   "uid": "23352",
+   "folder": "INBOX",
+   "date": "2026-10-25T08:47:55+09:00",
+   "name": "U-NEXT",
+   "address": "noreply@rewardmailer.bpprs.info",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 6,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が rewardmailer.bpprs.info",
+    "怪しいドメイン（rewardmailer.bpprs.info）"
+   ]
+  },
+  {
+   "uid": "23351",
+   "folder": "INBOX",
+   "date": "2026-10-25T04:32:59+09:00",
+   "name": "Netflix",
+   "address": "noreply@booklet.okcsg.info",
+   "subject": "Netflix のお支払いが完了していません",
+   "score": 7,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が booklet.okcsg.info",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（booklet.okcsg.info）"
+   ]
+  },
+  {
+   "uid": "23346",
+   "folder": "INBOX",
+   "date": "2026-10-24T10:52:15+09:00",
+   "name": "Netflix",
+   "address": "noreply@salehub.ewdnt.info",
+   "subject": "Netflix のお支払いが完了していません",
+   "score": 7,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が salehub.ewdnt.info",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（salehub.ewdnt.info）"
+   ]
+  },
+  {
+   "uid": "23344",
+   "folder": "INBOX",
+   "date": "2026-10-23T23:30:27+09:00",
+   "name": "Apple Account",
+   "address": "noreply@recap.dopuiet.com",
+   "subject": "iCloud+",
+   "score": 4,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が recap.dopuiet.com"
+   ]
+  },
+  {
+   "uid": "23339",
+   "folder": "INBOX",
+   "date": "2026-10-22T21:51:10+09:00",
+   "name": "Apple Account",
+   "address": "noreply@alertdrop.nppmd.com",
+   "subject": "iCloud+",
+   "score": 4,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が alertdrop.nppmd.com"
+   ]
+  },
+  {
+   "uid": "23338",
+   "folder": "INBOX",
+   "date": "2026-10-22T21:09:39+09:00",
+   "name": "U-NEXT",
+   "address": "noreply@vipjoin.dopuiet.com",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 4,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が vipjoin.dopuiet.com"
+   ]
+  },
+  {
+   "uid": "23337",
+   "folder": "INBOX",
+   "date": "2026-10-22T20:53:35+09:00",
+   "name": "Netflix",
+   "address": "noreply@giftearn.nrooho.com",
+   "subject": "Netflix のお支払いが完了していません",
+   "score": 5,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が giftearn.nrooho.com",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23334",
+   "folder": "INBOX",
+   "date": "2026-10-22T12:32:21+09:00",
+   "name": "",
+   "address": "the-heavens-vehicle@kumapooh.typepad.jp",
+   "subject": "【りゅうぎんVisaデビットカード】ご利用のお知らせ",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「VISA」があるが送信元が kumapooh.typepad.jp",
+    "「VISA」の名前を全角や数字で崩して表記",
+    "差出人名や件名に見えない文字を混ぜている",
+    "個人名のようなアドレスが kumapooh.typepad.jp から届いている"
+   ]
+  },
+  {
+   "uid": "23336",
+   "folder": "INBOX",
+   "date": "2026-10-21T23:48:54-08:00",
+   "name": "",
+   "address": "mirurun_1214_obuk@skill-hacks.co.jp",
+   "subject": "【バンドルカード】アカウントの定期安全確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが skill-hacks.co.jp から届いている",
+    "本文で「Apple」を名乗っているが送信元が skill-hacks.co.jp",
+    "あおり文句（「登録情報の確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23324",
+   "folder": "INBOX",
+   "date": "2026-10-21T08:22:55+09:00",
+   "name": "Apple Account",
+   "address": "info@edmelite.dtgca.info",
+   "subject": "iCloud+",
+   "score": 6,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が edmelite.dtgca.info",
+    "怪しいドメイン（edmelite.dtgca.info）"
+   ]
+  },
+  {
+   "uid": "23327",
+   "folder": "INBOX",
+   "date": "2026-10-20T23:36:26-07:00",
+   "name": "楽天 銀行 (株)",
+   "address": "Switch@d2w7ny.nzyqxx.com",
+   "subject": "【楽天銀行】不正ログインの疑いについて（ご本人確認のお願い）",
+   "score": 11,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が d2w7ny.nzyqxx.com",
+    "でたらめな文字列のドメイン（d2w7ny.nzyqxx.com）",
+    "使い捨てのような送信元（d2w7ny.nzyqxx.com）",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23322",
+   "folder": "INBOX",
+   "date": "2026-10-20T17:45:40+09:00",
+   "name": "ロケチー",
+   "address": "noreply@3nkd2u.strongestfamily.com",
+   "subject": "【ご案内】お申し込み内容の確認について｜ローチケ",
+   "score": 5,
+   "reasons": [
+    "差出人名や件名に見えない文字を混ぜている",
+    "使い捨てのような送信元（3nkd2u.strongestfamily.com）"
+   ]
+  },
+  {
+   "uid": "23318",
+   "folder": "INBOX",
+   "date": "2026-10-20T15:21:49+09:00",
+   "name": "Apple Account",
+   "address": "confirm@bonusmax.zaiav.info",
+   "subject": "iCloud+",
+   "score": 6,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が bonusmax.zaiav.info",
+    "怪しいドメイン（bonusmax.zaiav.info）"
+   ]
+  },
+  {
+   "uid": "23323",
+   "folder": "INBOX",
+   "date": "2026-10-20T04:53:37-08:00",
+   "name": "",
+   "address": "haru-saya117.9mami@fudaya.jp",
+   "subject": "【ヤマト運輸】お荷物破損に伴う全額返金・補償手続きのお願い",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「ヤマト運輸」があるが送信元が fudaya.jp",
+    "差出人名や件名に見えない文字を混ぜている",
+    "個人名のようなアドレスが fudaya.jp から届いている",
+    "あおり文句（「返金」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23312",
+   "folder": "INBOX",
+   "date": "2026-10-19T22:51:21+09:00",
+   "name": "",
+   "address": "",
+   "subject": "【JCBより重要なお知らせ】",
+   "score": 6,
+   "reasons": [
+    "件名に「JCB」があるが送信元が 不明",
+    "あおり文句（「不審な外部アクセス」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "23306",
+   "folder": "INBOX",
+   "date": "2026-10-19T17:09:21+09:00",
+   "name": "Spotify",
+   "address": "sendout137@sendout137.jzmgifi.asia",
+   "subject": "はじめてのPremium Standardは、1ヶ月間￥0です",
+   "score": 7,
+   "reasons": [
+    "「Spotify」を名乗っているが送信元が sendout137.jzmgifi.asia",
+    "個人名のようなアドレスが sendout137.jzmgifi.asia から届いている",
+    "怪しいドメイン（sendout137.jzmgifi.asia）"
+   ]
+  },
+  {
+   "uid": "23305",
+   "folder": "INBOX",
+   "date": "2026-10-19T16:20:38+09:00",
+   "name": "YouTube",
+   "address": "newsshop329@newsshop329.naawa.asia",
+   "subject": "YouTube のお支払いが承認されませんでした",
+   "score": 7,
+   "reasons": [
+    "「YouTube」を名乗っているが送信元が newsshop329.naawa.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（newsshop329.naawa.asia）"
+   ]
+  },
+  {
+   "uid": "23303",
+   "folder": "INBOX",
+   "date": "2026-10-19T13:11:47+09:00",
+   "name": "Apple Account",
+   "address": "giftday182@giftday182.feray.asia",
+   "subject": "iCloud+",
+   "score": 7,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が giftday182.feray.asia",
+    "個人名のようなアドレスが giftday182.feray.asia から届いている",
+    "怪しいドメイン（giftday182.feray.asia）"
+   ]
+  },
+  {
+   "uid": "23302",
+   "folder": "INBOX",
+   "date": "2026-10-19T12:52:31+09:00",
+   "name": "U-NEXT",
+   "address": "flashmail964@flashmail964.esuooh.asia",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 7,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が flashmail964.esuooh.asia",
+    "あおり文句（「お支払い方法では、見放題の更新」など 1 種類）",
+    "怪しいドメイン（flashmail964.esuooh.asia）"
+   ]
+  },
+  {
+   "uid": "23301",
+   "folder": "INBOX",
+   "date": "2026-10-19T12:51:52+09:00",
+   "name": "Netflix",
+   "address": "promodrop218@promodrop218.mymiac.asia",
+   "subject": "メンバーシップに関するご案内",
+   "score": 8,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が promodrop218.mymiac.asia",
+    "個人名のようなアドレスが promodrop218.mymiac.asia から届いている",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（promodrop218.mymiac.asia）"
+   ]
+  },
+  {
+   "uid": "23296",
+   "folder": "INBOX",
+   "date": "2026-10-18T15:38:29+09:00",
+   "name": "AmericanExpres",
+   "address": "Americanexpress.mail@andrewlevino.com",
+   "subject": "【アメリカン・エキスプレス】すでに二段階認証が完了されているお客様は、ログイン認証するだけで8,888ポイントを進呈いたします。",
+   "score": 5,
+   "reasons": [
+    "件名に「アメリカン・エキスプレス」があるが送信元が andrewlevino.com",
+    "あおり文句（「24時間以内」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23294",
+   "folder": "INBOX",
+   "date": "2026-10-18T04:53:16+09:00",
+   "name": "Apple Account",
+   "address": "help@help.pehckc.asia",
+   "subject": "iCloud+",
+   "score": 7,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が help.pehckc.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（help.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23293",
+   "folder": "INBOX",
+   "date": "2026-10-18T04:46:41+09:00",
+   "name": "Netflix",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "メンバーシップに関するご案内",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「期限が近づ」など 1 種類）",
+    "怪しいドメイン（rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23292",
+   "folder": "INBOX",
+   "date": "2026-10-18T04:24:59+09:00",
+   "name": "U-NEXT",
+   "address": "alertpro@alertpro.nfzikxk.asia",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 7,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が alertpro.nfzikxk.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（alertpro.nfzikxk.asia）"
+   ]
+  },
+  {
+   "uid": "23288",
+   "folder": "INBOX",
+   "date": "2026-10-17T22:16:12+09:00",
+   "name": "Apple Account",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "iCloud+",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23287",
+   "folder": "INBOX",
+   "date": "2026-10-17T21:47:44+09:00",
+   "name": "Netflix",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "メンバーシップに関するご案内",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「期限が近づ」など 1 種類）",
+    "怪しいドメイン（rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23284",
+   "folder": "INBOX",
+   "date": "2026-10-17T19:22:20+09:00",
+   "name": "Amazon Prime",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "Prime会員のお支払いを完了できませんでした",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「お支払い方法を更新」など 2 種類）",
+    "怪しいドメイン（prime.supay.vip, rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23283",
+   "folder": "INBOX",
+   "date": "2026-10-17T19:15:20+09:00",
+   "name": "U-NEXT",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「U-NEXT」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23282",
+   "folder": "INBOX",
+   "date": "2026-10-17T13:25:25+09:00",
+   "name": "NHK 受信料アカウント",
+   "address": "help@help.pehckc.asia",
+   "subject": "受信契約更新のお知らせ【受信料アカウント】",
+   "score": 7,
+   "reasons": [
+    "「NHK」を名乗っているが送信元が help.pehckc.asia",
+    "あおり文句（「期限が近づ」など 1 種類）",
+    "怪しいドメイン（help.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23281",
+   "folder": "INBOX",
+   "date": "2026-10-17T12:40:59+09:00",
+   "name": "Netflix",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "Netflix お支払いの問題",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「本人確認」など 3 種類）",
+    "怪しいドメイン（rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23279",
+   "folder": "INBOX",
+   "date": "2026-10-17T05:34:22+09:00",
+   "name": "Netflix",
+   "address": "rewardwire@rewardwire.pehckc.asia",
+   "subject": "Netflix お支払いの問題",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が rewardwire.pehckc.asia",
+    "あおり文句（「本人確認」など 3 種類）",
+    "怪しいドメイン（rewardwire.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23278",
+   "folder": "INBOX",
+   "date": "2026-10-17T05:08:13+09:00",
+   "name": "Apple Account",
+   "address": "help@help.pehckc.asia",
+   "subject": "iCloud+",
+   "score": 8,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が help.pehckc.asia",
+    "あおり文句（「お支払い方法を更新」など 2 種類）",
+    "怪しいドメイン（help.pehckc.asia）"
+   ]
+  },
+  {
+   "uid": "23276",
+   "folder": "INBOX",
+   "date": "2026-10-16T22:16:54+09:00",
+   "name": "U-NEXT",
+   "address": "hellowin@hellowin.ufppo.asia",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「U-NEXT」を名乗っているが送信元が hellowin.ufppo.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（hellowin.ufppo.asia）"
+   ]
+  },
+  {
+   "uid": "23270",
+   "folder": "INBOX",
+   "date": "2026-10-15T15:44:38+09:00",
+   "name": "Netflix",
+   "address": "account@account.ufppo.asia",
+   "subject": "Netflix お支払いの問題",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が account.ufppo.asia",
+    "あおり文句（「本人確認」など 3 種類）",
+    "怪しいドメイン（account.ufppo.asia）"
+   ]
+  },
+  {
+   "uid": "23268",
+   "folder": "INBOX",
+   "date": "2026-10-15T10:02:52+09:00",
+   "name": "CleanerX",
+   "address": "account@account.ufppo.asia",
+   "subject": "重複写真を整理して、空き容量を増やす",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "本文で「Apple」を名乗っているが送信元が account.ufppo.asia",
+    "怪しいドメイン（account.ufppo.asia）"
+   ]
+  },
+  {
+   "uid": "23267",
+   "folder": "INBOX",
+   "date": "2026-10-15T08:38:24+09:00",
+   "name": "Netflix",
+   "address": "account@account.ufppo.asia",
+   "subject": "Netflix お支払いの問題",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が account.ufppo.asia",
+    "あおり文句（「本人確認」など 3 種類）",
+    "怪しいドメイン（account.ufppo.asia）"
+   ]
+  },
+  {
+   "uid": "23266",
+   "folder": "INBOX",
+   "date": "2026-10-15T08:37:28+09:00",
+   "name": "Apple Account",
+   "address": "account@account.ufppo.asia",
+   "subject": "iCloud+",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が account.ufppo.asia",
+    "あおり文句（「お支払い方法を更新」など 2 種類）",
+    "怪しいドメイン（account.ufppo.asia）"
+   ]
+  },
+  {
+   "uid": "23265",
+   "folder": "INBOX",
+   "date": "2026-10-15T08:37:26+09:00",
+   "name": "U-NEXT",
+   "address": "account@account.ufppo.asia",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「U-NEXT」を名乗っているが送信元が account.ufppo.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（account.ufppo.asia）"
+   ]
+  },
+  {
+   "uid": "23264",
+   "folder": "INBOX",
+   "date": "2026-10-14T22:02:42+09:00",
+   "name": "Netflix",
+   "address": "dealsale@dealsale.fansi.net",
+   "subject": "Netflix お支払いの問題",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が dealsale.fansi.net",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23263",
+   "folder": "INBOX",
+   "date": "2026-10-14T22:00:19+09:00",
+   "name": "U-NEXT",
+   "address": "edmsale@edmsale.fansi.net",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 5,
+   "reasons": [
+    "「U-NEXT」を名乗っているが送信元が edmsale.fansi.net",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23262",
+   "folder": "INBOX",
+   "date": "2026-10-14T21:28:50+09:00",
+   "name": "Apple Account",
+   "address": "payment@payment.fansi.net",
+   "subject": "iCloud+",
+   "score": 6,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が payment.fansi.net",
+    "あおり文句（「お支払い方法を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23259",
+   "folder": "INBOX",
+   "date": "2026-10-14T16:36:29+09:00",
+   "name": "",
+   "address": "",
+   "subject": "【重要】イオンカード：第三者アクセス検知による利用一時停止（ロック）のお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「イオン」があるが送信元が 不明",
+    "あおり文句（「利用一時停止」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "23251",
+   "folder": "INBOX",
+   "date": "2026-10-13T15:44:52+09:00",
+   "name": "Apple Account",
+   "address": "promodesk@promodesk.bangge.vip",
+   "subject": "iCloud+",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が promodesk.bangge.vip",
+    "あおり文句（「お支払い方法を更新」など 2 種類）",
+    "怪しいドメイン（promodesk.bangge.vip）"
+   ]
+  },
+  {
+   "uid": "23250",
+   "folder": "INBOX",
+   "date": "2026-10-13T15:40:43+09:00",
+   "name": "Netflix",
+   "address": "promodesk@promodesk.bangge.vip",
+   "subject": "Netflix お支払いの問題",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Netflix」を名乗っているが送信元が promodesk.bangge.vip",
+    "あおり文句（「本人確認」など 3 種類）",
+    "怪しいドメイン（promodesk.bangge.vip）"
+   ]
+  },
+  {
+   "uid": "23249",
+   "folder": "INBOX",
+   "date": "2026-10-13T15:34:52+09:00",
+   "name": "U-NEXT",
+   "address": "promodesk@promodesk.bangge.vip",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「U-NEXT」を名乗っているが送信元が promodesk.bangge.vip",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（promodesk.bangge.vip）"
+   ]
+  },
+  {
+   "uid": "23243",
+   "folder": "INBOX",
+   "date": "2026-10-12T14:16:12+09:00",
+   "name": "楽天カード株式会社",
+   "address": "rakuten_card_info_20261012_03@cocoloco.jp",
+   "subject": "【重要なお知らせ】2026年10月12日までにご対応ください",
+   "score": 8,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が cocoloco.jp",
+    "あおり文句（「本人確認」など 3 種類）",
+    "短縮 URL のリンク"
+   ]
+  },
+  {
+   "uid": "23242",
+   "folder": "INBOX",
+   "date": "2026-10-12T14:08:58+09:00",
+   "name": "Apple Account",
+   "address": "newsgift@newsgift.vrbaa.asia",
+   "subject": "iCloud+",
+   "score": 8,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が newsgift.vrbaa.asia",
+    "あおり文句（「お支払い方法を更新」など 2 種類）",
+    "怪しいドメイン（newsgift.vrbaa.asia）"
+   ]
+  },
+  {
+   "uid": "23241",
+   "folder": "INBOX",
+   "date": "2026-10-12T14:08:56+09:00",
+   "name": "U-NEXT",
+   "address": "alertlab@alertlab.vrbaa.asia",
+   "subject": "【U-NEXT】今月分の決済を完了できませんでした",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「U-NEXT」を名乗っているが送信元が alertlab.vrbaa.asia",
+    "あおり文句（「お支払い方法を更新」など 1 種類）",
+    "怪しいドメイン（alertlab.vrbaa.asia）"
+   ]
+  },
+  {
+   "uid": "23240",
+   "folder": "INBOX",
+   "date": "2026-10-12T14:08:54+09:00",
+   "name": "Netflix",
+   "address": "salenews@salenews.vrbaa.asia",
+   "subject": "Netflix お支払いの問題",
+   "score": 9,
+   "reasons": [
+    "「Netflix」を名乗っているが送信元が salenews.vrbaa.asia",
+    "あおり文句（「本人確認」など 3 種類）",
+    "怪しいドメイン（salenews.vrbaa.asia）"
+   ]
+  },
+  {
+   "uid": "23232",
+   "folder": "INBOX",
+   "date": "2026-10-11T05:41:17+09:00",
+   "name": "no-reply",
+   "address": "kO0qVkwHUpY@aryv.com",
+   "subject": "Prime会費のお支払いを確認できません",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が aryv.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23231",
+   "folder": "INBOX",
+   "date": "2026-10-10T20:48:31+09:00",
+   "name": "no-reply",
+   "address": "8iTOnxq@ikyv.com",
+   "subject": "Prime会費のお支払い状況のご確認",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が ikyv.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23230",
+   "folder": "INBOX",
+   "date": "2026-10-10T20:02:39+09:00",
+   "name": "no-reply",
+   "address": "Z26Qu3@nvbk.com",
+   "subject": "Prime料金のお支払いをご確認ください",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が nvbk.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23220",
+   "folder": "INBOX",
+   "date": "2026-10-08T14:07:26+09:00",
+   "name": "任天堂株式会社",
+   "address": "com@vmta10.uibgeg.cn",
+   "subject": "Nintendo Switch Online ご利用継続に関する重要な手続き",
+   "score": 10,
+   "reasons": [
+    "「Nintendo」を名乗っているが送信元が vmta10.uibgeg.cn",
+    "使い捨てのような送信元（vmta10.uibgeg.cn）",
+    "あおり文句（「本人確認」など 2 種類）",
+    "怪しいドメイン（vmta10.uibgeg.cn）"
+   ]
+  },
+  {
+   "uid": "23140",
+   "folder": "INBOX",
+   "date": "2026-09-21T03:36:29+09:00",
+   "name": "【アマ ゾン】 サイト 公式",
+   "address": "amzm@sianboan.co.jp",
+   "subject": "Amazon アカウントは一時保留中です",
+   "score": 6,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が sianboan.co.jp",
+    "あおり文句（「お支払い方法の更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23131",
+   "folder": "INBOX",
+   "date": "2026-09-18T13:52:27+09:00",
+   "name": "えき ねっと 【 eki-net 】",
+   "address": "jresatt@eki.net.co.jp",
+   "subject": "（eki-net）本人確認情報の確認・更新について",
+   "score": 6,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が eki.net.co.jp",
+    "あおり文句（「利用が制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23124",
+   "folder": "INBOX",
+   "date": "2026-09-17T21:01:31+09:00",
+   "name": "スビーサ会照用利CTE",
+   "address": "admin@homishim.kayeli.cc",
+   "subject": "【ＥTC利用照会サービス】利用明細発行のお知らせ",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「ETC」があるが送信元が homishim.kayeli.cc",
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「不正利用」など 1 種類）",
+    "怪しいドメイン（homishim.kayeli.cc, kspps.vip）"
+   ]
+  },
+  {
+   "uid": "23123",
+   "folder": "INBOX",
+   "date": "2026-09-17T19:38:27+09:00",
+   "name": "Amazon",
+   "address": "admin@homishim.kayeli.cc",
+   "subject": "Amazon Alert",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Amazon」を名乗っているが送信元が homishim.kayeli.cc",
+    "怪しいドメイン（homishim.kayeli.cc, neee.buzz）"
+   ]
+  },
+  {
+   "uid": "23106",
+   "folder": "INBOX",
+   "date": "2026-09-11T02:21:38+09:00",
+   "name": "no-reply",
+   "address": "17qMJwx@zfsg.com",
+   "subject": "Amazonプライムのお支払い方法をご確認ください",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が zfsg.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23102",
+   "folder": "INBOX",
+   "date": "2026-09-09T19:16:02+09:00",
+   "name": "ポイント事務局",
+   "address": "safety-drive.susu-darake@archive.okinawa.med.or.jp",
+   "subject": "【最終警告】JCBポイント失効間近のお知らせ／本日中の交換手続きをお願いいたします",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「JCB」があるが送信元が archive.okinawa.med.or.jp",
+    "個人名のようなアドレスが archive.okinawa.med.or.jp から届いている",
+    "あおり文句（「ポイント失効」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23095",
+   "folder": "INBOX",
+   "date": "2026-09-09T02:53:49+09:00",
+   "name": "no-reply",
+   "address": "q9sCWm@izkf.com",
+   "subject": "Amazonプライム会費のお支払い方法更新のお願い",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が izkf.com",
+    "あおり文句（「お支払い方法更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23091",
+   "folder": "INBOX",
+   "date": "2026-09-08T11:21:35+09:00",
+   "name": "no-reply",
+   "address": "5YOLYo0J@mkag.com",
+   "subject": "Prime料金の決済未完了についてのお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が mkag.com",
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23090",
+   "folder": "INBOX",
+   "date": "2026-09-08T04:50:01+09:00",
+   "name": "no-reply",
+   "address": "RngGALR5@caya.com",
+   "subject": "Prime会費のお支払い状況に関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が caya.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法が更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23089",
+   "folder": "INBOX",
+   "date": "2026-09-07T21:31:53+09:00",
+   "name": "no-reply",
+   "address": "lxnugItx62a@nsvu.com",
+   "subject": "Prime会費決済状況のご確認をお願いします",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が nsvu.com",
+    "あおり文句（「お支払い方法の更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23086",
+   "folder": "INBOX",
+   "date": "2026-09-06T22:32:39+09:00",
+   "name": "no-reply",
+   "address": "ZNWATnZ@bagtt.com",
+   "subject": "<br><br>お支払い情報の更新に関する重要なお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が bagtt.com",
+    "あおり文句（「お支払い情報の更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23083",
+   "folder": "INBOX",
+   "date": "2026-09-05T22:44:11+09:00",
+   "name": "no-reply",
+   "address": "h4skIWOtQUb@igxw.com",
+   "subject": "<br><br>プライム特典のご利用に影響するお支払い方法をご確認ください",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が igxw.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23078",
+   "folder": "INBOX",
+   "date": "2026-09-04T13:12:14+09:00",
+   "name": "*会員通知メール*",
+   "address": "vmta-jp@vmta7.xlrgwas.cn",
+   "subject": "Prime会費ご請求手続きのご案内",
+   "score": 12,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が vmta7.xlrgwas.cn",
+    "でたらめな文字列のドメイン（vmta7.xlrgwas.cn）",
+    "使い捨てのような送信元（vmta7.xlrgwas.cn）",
+    "あおり文句（「お支払い情報確認」など 3 種類）",
+    "怪しいドメイン（vmta7.xlrgwas.cn）"
+   ]
+  },
+  {
+   "uid": "23076",
+   "folder": "INBOX",
+   "date": "2026-09-03T16:54:57+09:00",
+   "name": "no-reply",
+   "address": "sMA5trmTPXK@uhkf.com",
+   "subject": "<br>お支払い方法の確認が必要なため、プライム特典を一時的にご利用いただけません",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が uhkf.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23074",
+   "folder": "INBOX",
+   "date": "2026-09-03T13:46:01+09:00",
+   "name": "no-reply",
+   "address": "2xan23GWW@tsgk.com",
+   "subject": "<br>プライム特典の利用に影響するお支払い方法の確認について",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が tsgk.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23071",
+   "folder": "INBOX",
+   "date": "2026-09-02T18:07:27+09:00",
+   "name": "【アマ ゾン】 サイト 公式",
+   "address": "appazoam.soire@amazon.co.jp",
+   "subject": "Amazon アカウントは一時保留中です",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「お支払い方法の更新」など 2 種類）",
+    "怪しいドメイン（tongliao.info）"
+   ]
+  },
+  {
+   "uid": "23066",
+   "folder": "INBOX",
+   "date": "2026-09-01T14:31:25+09:00",
+   "name": "【アマ ゾン】 サイト 公式",
+   "address": "appaom.soire@amazon.co.jp",
+   "subject": "Amazon アカウントは一時保留中です",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「お支払い方法の更新」など 2 種類）",
+    "怪しいドメイン（huanggang.info）"
+   ]
+  },
+  {
+   "uid": "23056",
+   "folder": "INBOX",
+   "date": "2026-08-31T22:22:05+09:00",
+   "name": "no-reply",
+   "address": "Ru3ZsOx@tiffr.com",
+   "subject": "プライム特典を継続してご利用いただくためのお支払い方法確認のご案内",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が tiffr.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23051",
+   "folder": "INBOX",
+   "date": "2026-08-30T15:25:15+09:00",
+   "name": "キャンペーン推進部",
+   "address": "kurumi.1022.yk@blog.nelson.co.jp",
+   "subject": "【本日中に要確認】JCBカード　限定優待受取締切のお知らせ",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「JCB」があるが送信元が blog.nelson.co.jp",
+    "個人名のようなアドレスが blog.nelson.co.jp から届いている",
+    "あおり文句（「本人確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23049",
+   "folder": "INBOX",
+   "date": "2026-08-30T03:04:57+09:00",
+   "name": "no-reply",
+   "address": "RnD2hw7@tnng.com",
+   "subject": "<br>お支払い方法の承認状況をご確認ください",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が tnng.com",
+    "あおり文句（「お支払い方法の承認状況をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23046",
+   "folder": "INBOX",
+   "date": "2026-08-29T15:09:03+09:00",
+   "name": "no-reply",
+   "address": "TFgXoKhYPK1@kgrl.com",
+   "subject": "<br>プライム特典が一時的に利用できません。お支払い方法をご確認ください",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が kgrl.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23045",
+   "folder": "INBOX",
+   "date": "2026-08-29T14:54:16+09:00",
+   "name": "no-reply",
+   "address": "q84dlyr0nl0@owma.com.br",
+   "subject": "お支払い方法の確認が必要なためプライム特典を一時停止しています",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が owma.com.br",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23044",
+   "folder": "INBOX",
+   "date": "2026-08-29T14:30:15+09:00",
+   "name": "no-reply",
+   "address": "jEqCROan8@cwbl.com",
+   "subject": "登録済みのお支払い方法をご確認ください（プライム特典のご利用について）",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が cwbl.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23048",
+   "folder": "INBOX",
+   "date": "2026-08-29T13:21:22+00:00",
+   "name": "【システム自動配信】#QISLKAUNMO",
+   "address": "goupyjpbylvrcsy@m.incomehouse.jp",
+   "subject": "【三井住友】カードご利用枠の変更に関するご連絡",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「三井住友」があるが送信元が m.incomehouse.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用枠」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23042",
+   "folder": "INBOX",
+   "date": "2026-08-29T12:43:56+09:00",
+   "name": "*会員通知メール*",
+   "address": "info-admin@vmta8.zmywko.cn",
+   "subject": "Amazon Prime をご利用いただきありがとうございます。",
+   "score": 12,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が vmta8.zmywko.cn",
+    "でたらめな文字列のドメイン（vmta8.zmywko.cn）",
+    "使い捨てのような送信元（vmta8.zmywko.cn）",
+    "あおり文句（「お支払い情報確認」など 3 種類）",
+    "怪しいドメイン（vmta8.zmywko.cn）"
+   ]
+  },
+  {
+   "uid": "23035",
+   "folder": "INBOX",
+   "date": "2026-08-29T01:13:15+09:00",
+   "name": "no-reply",
+   "address": "yTUXlHtKp@ckyc.com",
+   "subject": "お支払い方法の確認が必要なため、プライム特典を一時的にご利用いただけません",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が ckyc.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23027",
+   "folder": "INBOX",
+   "date": "2026-08-27T17:17:09+09:00",
+   "name": "えきねっと（JR東日本）",
+   "address": "com@vmta8.nxdlr.com",
+   "subject": "えきねっとアカウントのセキュリティ強化・情報更新をお願いいたします。",
+   "score": 8,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が vmta8.nxdlr.com",
+    "使い捨てのような送信元（vmta8.nxdlr.com）",
+    "あおり文句（「本人確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23026",
+   "folder": "INBOX",
+   "date": "2026-08-27T16:48:52+09:00",
+   "name": "Netアンサー",
+   "address": "turn-over06new0leaf16@atype.jp",
+   "subject": "【重要】セゾンカードご利用枠の見直しに関するお知らせ",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「セゾン」があるが送信元が atype.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用枠」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23013",
+   "folder": "INBOX",
+   "date": "2026-08-24T15:24:31+09:00",
+   "name": "【Oki Doki】ポイント事務局",
+   "address": "miit-isdmtnr0508@nippon-seam.co.jp",
+   "subject": "【Oki Doki】ポイント有効期限間近のお知らせ",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが nippon-seam.co.jp から届いている",
+    "本文で「Amazon」を名乗っているが送信元が nippon-seam.co.jp",
+    "あおり文句（「ポイント失効」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23012",
+   "folder": "INBOX",
+   "date": "2026-08-24T11:25:12+09:00",
+   "name": "no-reply",
+   "address": "lIiFlfi0t@lovz.com",
+   "subject": "Prime会費のお支払いに関するご案内",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が lovz.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23011",
+   "folder": "INBOX",
+   "date": "2026-08-24T06:34:27+09:00",
+   "name": "no-reply",
+   "address": "mCgEmFY7f@hhsr.com",
+   "subject": "Prime料金に関するメール文面について",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が hhsr.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23010",
+   "folder": "INBOX",
+   "date": "2026-08-23T22:59:35+09:00",
+   "name": "no-reply",
+   "address": "B55JsKrN6OG@avbn.com",
+   "subject": "Prime会費のお支払い状況に関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が avbn.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23007",
+   "folder": "INBOX",
+   "date": "2026-08-23T11:25:36+09:00",
+   "name": "no-reply",
+   "address": "tt5vJ838TCT@dssv.com",
+   "subject": "Prime月額会費のお支払い確認のお願い",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が dssv.com",
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが dssv.com から届いている",
+    "あおり文句（「ご利用が停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23006",
+   "folder": "INBOX",
+   "date": "2026-08-22T15:40:04+09:00",
+   "name": "no-reply",
+   "address": "Om7kZ13T6b@hcbe.com",
+   "subject": "Prime特典のご利用に関するお支払いのお知らせ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が hcbe.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23004",
+   "folder": "INBOX",
+   "date": "2026-08-22T04:48:42+09:00",
+   "name": "no-reply",
+   "address": "yS1QQ6StM@xxnb.com",
+   "subject": "Prime会費のお支払いに関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が xxnb.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23003",
+   "folder": "INBOX",
+   "date": "2026-08-21T21:09:47+09:00",
+   "name": "no-reply",
+   "address": "7Ut8ZmHrKN@xcuc.com",
+   "subject": "Prime会費のお支払いに関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が xcuc.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23002",
+   "folder": "INBOX",
+   "date": "2026-08-21T18:16:49+09:00",
+   "name": "no-reply",
+   "address": "g0RAbPoAu@uhch.com",
+   "subject": "Prime月額料金のお支払い状況について",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が uhch.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22994",
+   "folder": "INBOX",
+   "date": "2026-08-20T04:17:38+09:00",
+   "name": "no-reply",
+   "address": "ATD7V@fkyv.com",
+   "subject": "ご依頼のメールテンプレート作成について",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が fkyv.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22993",
+   "folder": "INBOX",
+   "date": "2026-08-20T02:10:04+09:00",
+   "name": "no-reply",
+   "address": "RQTdKAWIj@zwdu.com",
+   "subject": "Prime会費の決済未完了に関するご案内",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が zwdu.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22992",
+   "folder": "INBOX",
+   "date": "2026-08-20T00:59:43+09:00",
+   "name": "no-reply",
+   "address": "YwZlxkocR0d@pyals.com",
+   "subject": "Prime月額会費の決済状況のお知らせ",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が pyals.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22987",
+   "folder": "INBOX",
+   "date": "2026-08-18T05:01:18+09:00",
+   "name": "no-reply",
+   "address": "FAIbw33@zmpm.com",
+   "subject": "Prime月額料金のお支払いについてのお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が zmpm.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22984",
+   "folder": "INBOX",
+   "date": "2026-08-17T05:45:29+09:00",
+   "name": "会員通知メール",
+   "address": "c14QNDc9X@nija.com",
+   "subject": "Prime会費決済に関するご確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が nija.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用が制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22983",
+   "folder": "INBOX",
+   "date": "2026-08-17T00:45:29+09:00",
+   "name": "会員通知メール",
+   "address": "qGHSRIXH@bgvx.com",
+   "subject": "Prime会費のお支払い状況についてのお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が bgvx.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22982",
+   "folder": "INBOX",
+   "date": "2026-08-16T23:01:47+09:00",
+   "name": "会員通知メール",
+   "address": "de3FR2ce@taztoo.com",
+   "subject": "Prime会費のお支払い状況についてのお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が taztoo.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22979",
+   "folder": "INBOX",
+   "date": "2026-08-16T19:51:34+09:00",
+   "name": "no-reply",
+   "address": "41j9ehb@tcny.com",
+   "subject": "プライム会員資格更新時のお支払い方法に関するご案内",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が tcny.com",
+    "あおり文句（「お支払い方法を確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22978",
+   "folder": "INBOX",
+   "date": "2026-08-16T10:00:19+09:00",
+   "name": "no-reply",
+   "address": "jZTRF775@voars.com",
+   "subject": "Prime特典のご利用継続に関するお支払い確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが voars.com から届いている",
+    "本文で「Amazon」を名乗っているが送信元が voars.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22977",
+   "folder": "INBOX",
+   "date": "2026-08-16T06:19:39+09:00",
+   "name": "no-reply",
+   "address": "Bqti6ZO@vwra.com",
+   "subject": "Prime会費のお支払いが完了していません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が vwra.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22976",
+   "folder": "INBOX",
+   "date": "2026-08-16T04:33:03+09:00",
+   "name": "no-reply",
+   "address": "IvTQRr@zefx.com",
+   "subject": "Prime料金の決済状況に関するご案内",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が zefx.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22975",
+   "folder": "INBOX",
+   "date": "2026-08-15T11:30:36+09:00",
+   "name": "重要なお知らせ",
+   "address": "pIUD7@ktzm.com",
+   "subject": "登録中のお支払い方法をご確認いただくまで、プライム特典は一時的にご利用いただけません",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が ktzm.com",
+    "あおり文句（「お支払い方法をご確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22973",
+   "folder": "INBOX",
+   "date": "2026-08-15T09:40:58+09:00",
+   "name": "重要なお知らせ",
+   "address": "GscQGPgUN0@bcyk.com",
+   "subject": "ご登録のお支払い方法を確認できるまで、プライム特典のご利用を一時的に制限しています",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が bcyk.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法を確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22972",
+   "folder": "INBOX",
+   "date": "2026-08-15T09:37:56+09:00",
+   "name": "重要なお知らせ",
+   "address": "UFPDm@odpq.com",
+   "subject": "お支払い情報の確認が完了するまで、プライム特典を一時的にご利用いただけません",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が odpq.com",
+    "あおり文句（「お支払い情報の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22971",
+   "folder": "INBOX",
+   "date": "2026-08-15T02:38:40+14:00",
+   "name": "MyJCB",
+   "address": "barca-barca-ba.rca21@tamakawa-kanko.jp",
+   "subject": "【MyJCB】Oki Dokiポイント有効期限終了のお知らせ",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が tamakawa-kanko.jp",
+    "差出人名や件名に見えない文字を混ぜている",
+    "個人名のようなアドレスが tamakawa-kanko.jp から届いている",
+    "あおり文句（「ポイント失効」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22970",
+   "folder": "INBOX",
+   "date": "2026-08-14T20:47:23+09:00",
+   "name": "重要なお知らせ",
+   "address": "4vc8h@wvev.com",
+   "subject": "お支払い方法の確認が必要なため、プライム特典を一時的にご利用いただけません",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が wvev.com",
+    "あおり文句（「お支払い方法の確認」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22967",
+   "folder": "INBOX",
+   "date": "2026-08-14T13:59:50+09:00",
+   "name": "no-reply",
+   "address": "mavH7vL0@tvku.com",
+   "subject": "Prime料金のお支払いを確認できません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が tvku.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22964",
+   "folder": "INBOX",
+   "date": "2026-08-13T13:49:50+09:00",
+   "name": "no-reply",
+   "address": "LZ9kY5YCI@ntja.com",
+   "subject": "Prime特典のご利用に関するお支払い確認のお願い",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が ntja.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22963",
+   "folder": "INBOX",
+   "date": "2026-08-12T16:34:13+09:00",
+   "name": "no-reply",
+   "address": "i1IWp@zsyo.com",
+   "subject": "Prime月額料金のお支払いについて",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が zsyo.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22956",
+   "folder": "INBOX",
+   "date": "2026-08-12T00:19:59+09:00",
+   "name": "no-reply",
+   "address": "pb5v1k21@ljcx.com",
+   "subject": "Primeのお支払い方法更新に関するお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が ljcx.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22955",
+   "folder": "INBOX",
+   "date": "2026-08-12T00:05:10+09:00",
+   "name": "no-reply",
+   "address": "QdpJPTNV@nejr.com",
+   "subject": "Prime会費のお支払い未完了についてのご案内",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が nejr.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22949",
+   "folder": "INBOX",
+   "date": "2026-08-11T08:24:25+09:00",
+   "name": "no-reply",
+   "address": "WJ1xyPuWbt@ktac.com",
+   "subject": "Prime会費決済状況のご確認について",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が ktac.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22946",
+   "folder": "INBOX",
+   "date": "2026-08-10T19:30:55+09:00",
+   "name": "no-reply",
+   "address": "qwpaDmdVxtj@kxpl.com",
+   "subject": "Prime料金の決済未完了についてのお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が kxpl.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用が停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22937",
+   "folder": "INBOX",
+   "date": "2026-08-07T20:14:32+14:00",
+   "name": "セゾンカード",
+   "address": "mens-egg7511@watarase-kai.jp",
+   "subject": "【セゾンカード】ご利用内容確認のお願い",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「セゾン」を名乗っているが送信元が watarase-kai.jp",
+    "差出人名や件名に見えない文字を混ぜている",
+    "個人名のようなアドレスが watarase-kai.jp から届いている",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22934",
+   "folder": "INBOX",
+   "date": "2026-08-06T14:57:02+09:00",
+   "name": "【会員サービス部】",
+   "address": "info@kspaint2017.jp",
+   "subject": "Amazonプライムの更新ステータスに関するご案内",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が kspaint2017.jp",
+    "あおり文句（「お支払い方法確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22931",
+   "folder": "INBOX",
+   "date": "2026-08-06T12:55:55+09:00",
+   "name": "会員通知メール",
+   "address": "rkg0ft@bfwe.com",
+   "subject": "Primeご利用料金の決済状況に関するお知らせ",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が bfwe.com",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22930",
+   "folder": "INBOX",
+   "date": "2026-08-06T10:01:53+09:00",
+   "name": "会員通知メール",
+   "address": "eTR9x7VY70@rouc.com",
+   "subject": "プライム会員資格更新に関する重要なお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が rouc.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22915",
+   "folder": "INBOX",
+   "date": "2026-08-04T22:55:54+09:00",
+   "name": "A͒pp Server",
+   "address": "info-nattoh@vsstt.com",
+   "subject": "お支払い情報確認のお願い",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Apple」を名乗っているが送信元が vsstt.com",
+    "あおり文句（「お支払い情報確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22909",
+   "folder": "INBOX",
+   "date": "2026-08-03T17:01:37+09:00",
+   "name": "【会員サービス部】",
+   "address": "info@apriver.co.jp",
+   "subject": "Amazonプライム会員特典のご継続手続きについて",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が apriver.co.jp",
+    "あおり文句（「お支払い方法確認」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22898",
+   "folder": "INBOX",
+   "date": "2026-08-02T12:04:29+09:00",
+   "name": "えきねっと（eki-net）",
+   "address": "eki.stroe@info.co.jp",
+   "subject": "（eki-net）本人確認情報の確認・更新について",
+   "score": 7,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が info.co.jp",
+    "あおり文句（「本人確認」など 1 種類）",
+    "怪しいドメイン（tongliao.info）"
+   ]
+  },
+  {
+   "uid": "22877",
+   "folder": "INBOX",
+   "date": "2026-08-01T07:53:03+09:00",
+   "name": "【サービス通知専用窓口】",
+   "address": "info@iori.jp",
+   "subject": "【定期通知】Amazonプライム会員情報の確認手続きのお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が iori.jp",
+    "あおり文句（「お支払い方法確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22875",
+   "folder": "INBOX",
+   "date": "2026-08-01T04:10:28+09:00",
+   "name": "重要なお知らせ",
+   "address": "yFwxO5A@kkeq.com",
+   "subject": "ご登録の決済情報に問題があるため、プライム会員特典を一時停止しています",
+   "score": 6,
+   "reasons": [
+    "件名に「Amazon」があるが送信元が kkeq.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容をご確認のうえ更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22871",
+   "folder": "INBOX",
+   "date": "2026-07-31T16:16:39+09:00",
+   "name": "A͒pp Serve r",
+   "address": "service-nattoh@savemarinebar.com",
+   "subject": "ご登録のお支払い情報についてのお知ら\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nせ",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "差出人名や件名に見えない文字を混ぜている",
+    "本文で「Apple」を名乗っているが送信元が savemarinebar.com",
+    "あおり文句（「お支払い方法の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22868",
+   "folder": "INBOX",
+   "date": "2026-07-31T10:05:36+09:00",
+   "name": "A͒pp Serve r",
+   "address": "info-nattoh@sauhardhinternationalschool.com",
+   "subject": "ご登録のお支払い情報についてのお知ら\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "差出人名や件名に見えない文字を混ぜている",
+    "本文で「Apple」を名乗っているが送信元が sauhardhinternationalschool.com",
+    "あおり文句（「お支払い方法の確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22867",
+   "folder": "INBOX",
+   "date": "2026-07-31T09:27:44+09:00",
+   "name": "A͒pp Serve r",
+   "address": "mail-nattoh@rediddispatch.com",
+   "subject": "ご登録のお支払い情報についてのお知ら\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "差出人名や件名に見えない文字を混ぜている",
+    "本文で「Apple」を名乗っているが送信元が rediddispatch.com",
+    "あおり文句（「お支払い方法の確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22865",
+   "folder": "INBOX",
+   "date": "2026-07-31T08:22:08+09:00",
+   "name": "A͒pp Serve r",
+   "address": "mail-nattoh@saxtonskidsteerservices.com",
+   "subject": "ご登録のお支払い情報についてのお知ら\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nせ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "差出人名や件名に見えない文字を混ぜている",
+    "本文で「Apple」を名乗っているが送信元が saxtonskidsteerservices.com",
+    "あおり文句（「お支払い方法の確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22870",
+   "folder": "INBOX",
+   "date": "2026-07-31T03:39:24+00:00",
+   "name": "ANAマイレージクラブ",
+   "address": "noreply@dagrytr.me",
+   "subject": "重要なお知らせ：ANAマイル失効期限 – 7月31日 No.980764",
+   "score": 8,
+   "reasons": [
+    "「ANA」を名乗っているが送信元が dagrytr.me",
+    "でたらめな文字列のドメイン（dagrytr.me）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22861",
+   "folder": "INBOX",
+   "date": "2026-07-30T19:34:36+09:00",
+   "name": "Amazǒn",
+   "address": "Amazon_co_jp_Send_Mail_2026730_05@ampower-jp.com",
+   "subject": "【重要】Amazonプライム会員資格の更新について",
+   "score": 10,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が ampower-jp.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法のご確認・更新」など 3 種類）",
+    "短縮 URL のリンク"
+   ]
+  },
+  {
+   "uid": "22857",
+   "folder": "INBOX",
+   "date": "2026-07-30T14:26:02+09:00",
+   "name": "重要なお知らせ",
+   "address": "q6lYDri@fhjs.com",
+   "subject": "Amazonプライム会費のお支払い処理が完了しておりません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が fhjs.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22856",
+   "folder": "INBOX",
+   "date": "2026-07-30T12:07:27+09:00",
+   "name": "重要なお知らせ",
+   "address": "7bXbirIH@glxa.com",
+   "subject": "Amazonプライム会員費のお支払い確認をお願いします",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が glxa.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22855",
+   "folder": "INBOX",
+   "date": "2026-07-30T10:44:47+09:00",
+   "name": "えきねっと【JR東日本】",
+   "address": "info-admin@vmta7.aweclie.cn",
+   "subject": "【会員情報管理】本人確認情報の確認・更新について",
+   "score": 10,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が vmta7.aweclie.cn",
+    "使い捨てのような送信元（vmta7.aweclie.cn）",
+    "あおり文句（「利用が制限」など 2 種類）",
+    "怪しいドメイン（vmta7.aweclie.cn）"
+   ]
+  },
+  {
+   "uid": "22854",
+   "folder": "INBOX",
+   "date": "2026-07-30T08:03:47+09:00",
+   "name": "重要なお知らせ",
+   "address": "JrBYNsWQ@slkq.com",
+   "subject": "Amazonプライム会費のお支払い処理が完了していません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が slkq.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22853",
+   "folder": "INBOX",
+   "date": "2026-07-30T07:50:20+09:00",
+   "name": "重要なお知らせ",
+   "address": "F90PkjnaOWN@bwvg.com",
+   "subject": "Amazonプライム会費のお支払い手続きが完了していません",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が bwvg.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の内容をご確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22858",
+   "folder": "INBOX",
+   "date": "2026-07-30T05:44:26+00:00",
+   "name": "l-tike_mail@l-tike.com",
+   "address": "info@rfhatlqk.com",
+   "subject": "【ローソンチケット】必ずご確認ください：カード名義人情報の未登録が確認されました",
+   "score": 4,
+   "reasons": [
+    "表示名のアドレスと実際の送信元が違う",
+    "あおり文句（「ご利用に制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22852",
+   "folder": "INBOX",
+   "date": "2026-07-30T03:40:34+09:00",
+   "name": "重要なお知らせ",
+   "address": "jaGhg7@pvoj.com",
+   "subject": "Amazonプライム会費のお支払い確認が必要です",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が pvoj.com",
+    "あおり文句（「お支払い方法の確認および更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22859",
+   "folder": "INBOX",
+   "date": "2026-07-30T01:22:51-05:00",
+   "name": "ヤマト運輸株式会社",
+   "address": "eujre@order.jbhifi.com.au",
+   "subject": "ご住所が不明のため、お荷物の配達ができませんでした。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「ヤマト運輸」を名乗っているが送信元が order.jbhifi.com.au",
+    "あおり文句（「再配達」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22851",
+   "folder": "INBOX",
+   "date": "2026-07-29T16:22:50+09:00",
+   "name": "重要なお知らせ",
+   "address": "beQ22avka@rrib.com",
+   "subject": "Amazonプライム会費の決済確認が必要です",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が rrib.com",
+    "あおり文句（「お支払い方法をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22850",
+   "folder": "INBOX",
+   "date": "2026-07-29T13:56:50+09:00",
+   "name": "重要なお知らせ",
+   "address": "yh7U5@ytsm.com",
+   "subject": "Amazonプライム会費のお支払い手続きに確認が必要です",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が ytsm.com",
+    "あおり文句（「お支払い方法の内容確認と更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22846",
+   "folder": "INBOX",
+   "date": "2026-07-29T09:12:59+09:00",
+   "name": "重要なお知らせ",
+   "address": "3QmbncyP@ujkr.com",
+   "subject": "Amazonプライム会費のお支払い処理が完了していません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が ujkr.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の内容をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22845",
+   "folder": "INBOX",
+   "date": "2026-07-29T05:17:29+09:00",
+   "name": "重要なお知らせ",
+   "address": "wjkhjdL52@phmf.com",
+   "subject": "Amazonプライムの会費支払い手続きに未完了の項目があります",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が phmf.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認のうえ、更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22844",
+   "folder": "INBOX",
+   "date": "2026-07-29T05:02:34+09:00",
+   "name": "重要なお知らせ",
+   "address": "6KBqM@uvcm.com",
+   "subject": "Amazonプライム会費のお手続きがまだ完了しておりません",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が uvcm.com",
+    "あおり文句（「お支払い方法をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22843",
+   "folder": "INBOX",
+   "date": "2026-07-28T22:35:22+09:00",
+   "name": "重要なお知らせ",
+   "address": "doGiiZIG@xowh.com",
+   "subject": "Amazonプライム会費の決済手続きが完了しておりません",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が xowh.com",
+    "あおり文句（「お支払い方法をご確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22840",
+   "folder": "INBOX",
+   "date": "2026-07-28T06:46:28+09:00",
+   "name": "重要なお知らせ",
+   "address": "YuSf6orrAFI@llap.us",
+   "subject": "Amazonプライム会費のお支払い手続きが完了しておりません",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が llap.us",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の内容をご確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22839",
+   "folder": "INBOX",
+   "date": "2026-07-27T22:48:38+09:00",
+   "name": "重要なお知らせ",
+   "address": "A0XR8XTFol2@rfnry.org",
+   "subject": "Amazonプライム会費の支払い確認が取れていません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が rfnry.org",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認と更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22838",
+   "folder": "INBOX",
+   "date": "2026-07-27T22:23:12+09:00",
+   "name": "重要なお知らせ",
+   "address": "2BmkUe@upws.org",
+   "subject": "Amazonプライム会費の支払い確認をお願いします",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が upws.org",
+    "あおり文句（「お支払い方法の内容をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22836",
+   "folder": "INBOX",
+   "date": "2026-07-27T15:49:41+09:00",
+   "name": "重要なお知らせメール",
+   "address": "PqkXEArMs1H@gmiaa.com",
+   "subject": "Amazonプライム会費の決済手続きが完了しておりません",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が gmiaa.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認と更新」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22809",
+   "folder": "INBOX",
+   "date": "2026-07-24T01:04:54+09:00",
+   "name": "JR 事務局",
+   "address": "infod@melon.zylennei.com",
+   "subject": "【重要】JR POINTの有効期限が迫っています｜お早めにご利用ください",
+   "score": 6,
+   "reasons": [
+    "件名に「JR東日本」があるが送信元が melon.zylennei.com",
+    "あおり文句（「ポイントの一部が、まもなく有効期限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22771",
+   "folder": "INBOX",
+   "date": "2026-07-21T10:12:50+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "UBteB1InkbR@widd.com",
+   "subject": "カードご利用内容確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が widd.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22769",
+   "folder": "INBOX",
+   "date": "2026-07-21T09:39:50+09:00",
+   "name": "重要なお知らせ",
+   "address": "xJ7L9tEXHdC@nipr.com",
+   "subject": "ご登録のお支払い方法を確認できるまで、プライム特典のご利用を一時的に制限しています",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nipr.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法を確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22768",
+   "folder": "INBOX",
+   "date": "2026-07-21T05:31:27+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "S1GjBNyC@wojoo.com",
+   "subject": "カードご利用内容のご確認をお願いいたします",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が wojoo.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22767",
+   "folder": "INBOX",
+   "date": "2026-07-21T03:08:56+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "U3mKcqMlom@plexn.com",
+   "subject": "カード利用状況についてご確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が plexn.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22770",
+   "folder": "INBOX",
+   "date": "2026-07-21T00:58:23+00:00",
+   "name": "Apple",
+   "address": "info@ninglubook.com",
+   "subject": "お支い方法の問題",
+   "score": 12,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が ninglubook.com",
+    "「Apple」の名前を全角や数字で崩して表記",
+    "差出人名や件名に見えない文字を混ぜている",
+    "怪しいドメイン（dydbkjr.cn）"
+   ]
+  },
+  {
+   "uid": "22766",
+   "folder": "INBOX",
+   "date": "2026-07-21T00:17:16+09:00",
+   "name": "重要なお知らせ",
+   "address": "JW37t@zwpi.com",
+   "subject": "お支払い方法に問題が確認されたため、プライム特典のご利用を一時的に制限しています",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が zwpi.com",
+    "あおり文句（「お支払い方法に問題が確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22765",
+   "folder": "INBOX",
+   "date": "2026-07-20T23:03:57+09:00",
+   "name": "重要なお知らせ",
+   "address": "gD4lnGTss@online.parco.jp",
+   "subject": "【重要】お支払い方法に問題が発生しておりプライム特典をご利用いただけない状態です。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容の確認と更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22764",
+   "folder": "INBOX",
+   "date": "2026-07-20T19:55:18+09:00",
+   "name": "重要なお知らせ",
+   "address": "oFPZZ2X@octa.uk",
+   "subject": "登録済みのお支払い方法に問題があるため、プライム会員特典が一時停止されています",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が octa.uk",
+    "あおり文句（「登録内容をご確認のうえ更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22763",
+   "folder": "INBOX",
+   "date": "2026-07-20T12:06:36+09:00",
+   "name": "重要なお知らせ",
+   "address": "eVRDdkP@iwaki-uni.co.jp",
+   "subject": "お支払方法に不備があるためプライム特典をご利用いただけない状態です。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22762",
+   "folder": "INBOX",
+   "date": "2026-07-20T11:34:52+09:00",
+   "name": "重要なお知らせ",
+   "address": "owVcAwX@nifty.com",
+   "subject": "【重要】お支払い方法に問題が確認されたためプライム特典をご利用いただけない状況です。",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "あおり文句（「お支払い方法に問題が確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22761",
+   "folder": "INBOX",
+   "date": "2026-07-20T10:56:33+09:00",
+   "name": "重要なお知らせ",
+   "address": "kRluY@iwaki-uni.co.jp",
+   "subject": "【重要】現在お支払い方法に問題があるためプライム特典をご利用いただけません。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp",
+    "あおり文句（「支払い方法の確認と更新」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22760",
+   "folder": "INBOX",
+   "date": "2026-07-20T10:44:56+09:00",
+   "name": "重要なお知らせ",
+   "address": "X8HCQTS2X@online.parco.jp",
+   "subject": "お支払い方法に問題が発生しているためプライム特典をご利用いただけません。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「支払い情報を最新の状態へ更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22758",
+   "folder": "INBOX",
+   "date": "2026-07-20T09:00:28+09:00",
+   "name": "重要なお知らせ",
+   "address": "8AMF5rDc1J@online.parco.jp",
+   "subject": "【重要】ご利用中のお支払い方法に問題がありプライム特典が停止されています。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「支払い情報について確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22757",
+   "folder": "INBOX",
+   "date": "2026-07-20T08:16:38+09:00",
+   "name": "重要なお知らせ",
+   "address": "xE8Hqusfqq@iwaki-uni.co.jp",
+   "subject": "現在のお支払方法に問題があるためプライム特典をご利用いただけない状況となっています。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22755",
+   "folder": "INBOX",
+   "date": "2026-07-20T05:37:40+09:00",
+   "name": "重要なお知らせ",
+   "address": "IPnMKoY@rirl.net",
+   "subject": "ご登録の決済方法に問題が確認されたため、プライム特典が一時的に利用できません",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が rirl.net",
+    "あおり文句（「登録内容をご確認のうえ更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22754",
+   "folder": "INBOX",
+   "date": "2026-07-20T05:06:43+09:00",
+   "name": "配信通知",
+   "address": "mEEB1Pw5c@nifty.com",
+   "subject": "三井住友カードのサービスに関して緊急のご案内がありますのでご確認ください。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「三井住友」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「緊急」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22753",
+   "folder": "INBOX",
+   "date": "2026-07-20T03:19:07+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "awj4AwWrCE@camr.org",
+   "subject": "カードご利用内容についてのご確認",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が camr.org",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22752",
+   "folder": "INBOX",
+   "date": "2026-07-20T02:09:31+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "2ltK7bub@crcvc.ca",
+   "subject": "カードご利用の確認にご協力をお願いいたします",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が crcvc.ca",
+    "あおり文句（「不正利用」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22751",
+   "folder": "INBOX",
+   "date": "2026-07-19T20:29:58+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "1TU8IF@ihai.de",
+   "subject": "カードご利用内容確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が ihai.de",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22750",
+   "folder": "INBOX",
+   "date": "2026-07-19T19:40:22+09:00",
+   "name": "重要なお知らせ",
+   "address": "wdhN8H1@nifty.com",
+   "subject": "ご登録のお支払い方法に問題があるためプライム特典の利用が一時的にできません。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容をご確認のうえ更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22749",
+   "folder": "INBOX",
+   "date": "2026-07-19T19:25:46+09:00",
+   "name": "配信通知",
+   "address": "SSvGpv6DU@nifty.com",
+   "subject": "**三井住友カードサービスからの緊急連絡を必ずご確認ください。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「三井住友」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「緊急」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22748",
+   "folder": "INBOX",
+   "date": "2026-07-19T19:21:31+09:00",
+   "name": "配信通知",
+   "address": "xhmhoa@nifty.com",
+   "subject": "三井住友カードサービスに関する緊急連絡が届いていますので詳細をご確認ください。",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「三井住友」があるが送信元が nifty.com",
+    "あおり文句（「緊急」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22747",
+   "folder": "INBOX",
+   "date": "2026-07-19T18:35:10+09:00",
+   "name": "重要なお知らせ",
+   "address": "ZfEuP@nifty.com",
+   "subject": "【重要】ご登録の支払い方法に問題がありプライム特典をご利用いただけません。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "あおり文句（「支払い方法に確認」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22746",
+   "folder": "INBOX",
+   "date": "2026-07-19T17:12:17+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "HFWNjs@gdtc.net",
+   "subject": "カードご利用内容のご確認をお願いいたします",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が gdtc.net",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22745",
+   "folder": "INBOX",
+   "date": "2026-07-19T15:39:59+09:00",
+   "name": "重要なお知らせ",
+   "address": "toiGBNX6vHs@arfm.ru",
+   "subject": "Prime会費のお支払い手続きが完了しておりません",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が arfm.ru",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の内容をご確認」など 3 種類）",
+    "怪しいドメイン（arfm.ru）"
+   ]
+  },
+  {
+   "uid": "22744",
+   "folder": "INBOX",
+   "date": "2026-07-19T11:50:42+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "04RE7Eu@nifty.com",
+   "subject": "カードご利用状況ご確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が nifty.com",
+    "あおり文句（「不正利用」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22743",
+   "folder": "INBOX",
+   "date": "2026-07-19T08:48:00+09:00",
+   "name": "重要なお知らせ",
+   "address": "vlVvd5i5C@nhk-charactershop-tokyo.com",
+   "subject": "Prime会費のお支払い手続きが完了していません",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nhk-charactershop-tokyo.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法をご確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22742",
+   "folder": "INBOX",
+   "date": "2026-07-19T07:30:43+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "TjpWjJsqh@nifty.com",
+   "subject": "カード利用に関するご確認のお願い",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22741",
+   "folder": "INBOX",
+   "date": "2026-07-19T05:13:54+09:00",
+   "name": "重要なお知らせ",
+   "address": "JyytOW4@nhk-charactershop-tokyo.com",
+   "subject": "Primeのご利用料金のお支払いを確認できませんでした",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nhk-charactershop-tokyo.com",
+    "あおり文句（「お支払い方法の内容をご確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22740",
+   "folder": "INBOX",
+   "date": "2026-07-18T23:59:41+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "rG9VM@nhk-charactershop-tokyo.com",
+   "subject": "カード利用内容ご確認のお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が nhk-charactershop-tokyo.com",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22739",
+   "folder": "INBOX",
+   "date": "2026-07-18T22:55:57+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "Rd1w2@nhk-charactershop-tokyo.com",
+   "subject": "カードのご利用状況についてご確認ください",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が nhk-charactershop-tokyo.com",
+    "あおり文句（「不正利用」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22738",
+   "folder": "INBOX",
+   "date": "2026-07-18T22:05:30+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "JIGTi@nifty.com",
+   "subject": "カードのご利用状況確認について",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が nifty.com",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22737",
+   "folder": "INBOX",
+   "date": "2026-07-18T18:47:13+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "pxSdsfeFJ6@cocorostore.jp.sharp",
+   "subject": "カードご利用に関する確認のご案内",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が cocorostore.jp.sharp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22736",
+   "folder": "INBOX",
+   "date": "2026-07-18T18:13:20+09:00",
+   "name": "配信通知",
+   "address": "5UrioUmJpl@nifty.com",
+   "subject": "**三井住友カードサービスの緊急連絡事項について確認をお願いします。**",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「三井住友」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用を制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22735",
+   "folder": "INBOX",
+   "date": "2026-07-18T15:39:49+09:00",
+   "name": "重要なお知らせ",
+   "address": "QD1HdSDd@iwaki-uni.co.jp",
+   "subject": "【重要】お支払い方法に問題が発生しておりプライム特典をご利用いただけない状態です。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容の確認と更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22734",
+   "folder": "INBOX",
+   "date": "2026-07-18T14:36:34+09:00",
+   "name": "配信通知",
+   "address": "9gq5D@nifty.com",
+   "subject": "三井住友カードサービスに関する緊急連絡が届いていますので詳細をご確認ください。",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「三井住友」があるが送信元が nifty.com",
+    "あおり文句（「緊急」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22733",
+   "folder": "INBOX",
+   "date": "2026-07-18T11:56:32+09:00",
+   "name": "重要なお知らせ",
+   "address": "vySWdcUeJeR@nifty.com",
+   "subject": "【重要】お支払い方法の確認が必要なためプライム特典をご利用いただけません。",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法の確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22732",
+   "folder": "INBOX",
+   "date": "2026-07-18T11:49:26+09:00",
+   "name": "配信通知",
+   "address": "nFDX4s@cocorostore.jp.sharp",
+   "subject": "**三井住友カードサービスからの重要連絡を確認してください。**",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「三井住友」があるが送信元が cocorostore.jp.sharp"
+   ]
+  },
+  {
+   "uid": "22730",
+   "folder": "INBOX",
+   "date": "2026-07-18T06:37:41+09:00",
+   "name": "重要なお知らせ",
+   "address": "6w1gjrp@cocorostore.jp.sharp",
+   "subject": "Prime会員料金の決済が確認できておりません",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が cocorostore.jp.sharp",
+    "あおり文句（「お支払い方法をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22729",
+   "folder": "INBOX",
+   "date": "2026-07-18T06:34:25+09:00",
+   "name": "重要なお知らせ",
+   "address": "LFe4Gpl@nifty.com",
+   "subject": "Prime会員料金のお支払いが確認できません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「お支払い方法の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22727",
+   "folder": "INBOX",
+   "date": "2026-07-17T16:25:19+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "cEJyBA0@ifdd.com",
+   "subject": "カードご利用内容の確認についてのお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が ifdd.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22726",
+   "folder": "INBOX",
+   "date": "2026-07-17T12:31:04+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "Fm37q@ijig.com",
+   "subject": "カードご利用確認へのご協力のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が ijig.com",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22724",
+   "folder": "INBOX",
+   "date": "2026-07-16T19:14:38+09:00",
+   "name": "重要なお知らせ",
+   "address": "uXURYLViL@online.parco.jp",
+   "subject": "登録されているお支払い方法に問題があるためプライム特典をご利用いただけません。",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22723",
+   "folder": "INBOX",
+   "date": "2026-07-16T18:52:29+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "Fscotx@kojy.com",
+   "subject": "カードのご利用状況確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が kojy.com",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22722",
+   "folder": "INBOX",
+   "date": "2026-07-16T18:26:57+09:00",
+   "name": "重要なお知らせ",
+   "address": "rIaAM@online.parco.jp",
+   "subject": "現在の支払方法に問題があるためプライム特典をご利用できません。",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp"
+   ]
+  },
+  {
+   "uid": "22721",
+   "folder": "INBOX",
+   "date": "2026-07-16T18:04:29+09:00",
+   "name": "重要なお知らせ",
+   "address": "p4Bgm1AKAi@online.parco.jp",
+   "subject": "お支払方法に問題が確認されたためプライム特典をご利用いただけない状況です。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払方法に問題が確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22720",
+   "folder": "INBOX",
+   "date": "2026-07-16T17:36:46+09:00",
+   "name": "重要なお知らせ",
+   "address": "OIu94yrnPGG@online.parco.jp",
+   "subject": "お支払方法に問題があるためプライム特典の提供ができない状態です。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22719",
+   "folder": "INBOX",
+   "date": "2026-07-16T15:43:33+09:00",
+   "name": "重要なお知らせ",
+   "address": "cNJern@nifty.com",
+   "subject": "お支払い方法に問題が確認されたためプライム特典はご利用いただけません。 ",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "あおり文句（「お支払い方法に問題が確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22718",
+   "folder": "INBOX",
+   "date": "2026-07-16T14:56:25+09:00",
+   "name": "重要なお知らせ",
+   "address": "d9sdv@online.parco.jp",
+   "subject": "【重要】お支払方法の更新が必要なためプライム特典をご利用いただけません",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "あおり文句（「お支払方法の更新」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22716",
+   "folder": "INBOX",
+   "date": "2026-07-16T14:30:40+09:00",
+   "name": "重要なお知らせ",
+   "address": "sRutR6cwN@iwaki-uni.co.jp",
+   "subject": "現在のお支払い方法に不備があるためプライム特典のご利用ができない状態です。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「登録内容を確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22715",
+   "folder": "INBOX",
+   "date": "2026-07-16T14:08:32+09:00",
+   "name": "重要なお知らせ",
+   "address": "v8IAuRIB@online.parco.jp",
+   "subject": "お支払方法に問題があるためプライム特典の提供ができない状態です。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22714",
+   "folder": "INBOX",
+   "date": "2026-07-16T13:49:16+09:00",
+   "name": "重要なお知らせ",
+   "address": "8Q90wqCO0@iwaki-uni.co.jp",
+   "subject": "お支払方法に問題があるためプライム特典のご利用が制限されています。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用が制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22713",
+   "folder": "INBOX",
+   "date": "2026-07-16T09:58:04+09:00",
+   "name": "重要なお知らせ",
+   "address": "pNRZN@online.parco.jp",
+   "subject": "ご利用中のお支払い方法に問題があるためプライム特典はご利用いただけません。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「支払い方法の再確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22712",
+   "folder": "INBOX",
+   "date": "2026-07-16T09:54:11+09:00",
+   "name": "重要なお知らせ",
+   "address": "Bs4YKUtZt@online.parco.jp",
+   "subject": "登録済みのお支払い方法に問題があるためプライム特典をご利用になれません。",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "22711",
+   "folder": "INBOX",
+   "date": "2026-07-16T06:42:08+09:00",
+   "name": "重要なお知らせ",
+   "address": "jg5DltxcPJ2@nifty.com",
+   "subject": "お支払い方法が正常に確認できないためプライム特典をご利用いただけません。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払い方法が正常に確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22710",
+   "folder": "INBOX",
+   "date": "2026-07-16T06:37:47+09:00",
+   "name": "重要なお知らせ",
+   "address": "kQpRiIvn@iwaki-uni.co.jp",
+   "subject": "現在の支払方法に問題があるためプライム特典をご利用できません。",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が iwaki-uni.co.jp"
+   ]
+  },
+  {
+   "uid": "22709",
+   "folder": "INBOX",
+   "date": "2026-07-16T05:51:47+09:00",
+   "name": "重要なお知らせ",
+   "address": "gy6u6@online.parco.jp",
+   "subject": "ただいまお支払方法に問題があるためプライム特典のご利用ができません。",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が online.parco.jp",
+    "あおり文句（「登録内容の確認と更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22717",
+   "folder": "INBOX",
+   "date": "2026-07-16T05:45:51+00:00",
+   "name": "重要なお知らせ",
+   "address": "jivelhag388@outlook.fr",
+   "subject": "【i C l o ud+】自動更新のためのお手続きのお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Apple」があるが送信元が outlook.fr",
+    "個人名のようなアドレスが outlook.fr から届いている",
+    "あおり文句（「お支払い方法を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22707",
+   "folder": "INBOX",
+   "date": "2026-07-16T05:26:27+09:00",
+   "name": "重要なお知らせ",
+   "address": "wDMJJ@nifty.com",
+   "subject": "登録されているお支払い方法に問題があるためプライム特典をご利用いただけません。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22706",
+   "folder": "INBOX",
+   "date": "2026-07-16T04:56:21+09:00",
+   "name": "重要なお知らせ",
+   "address": "T2OWZ8HhUS@tcydq.com",
+   "subject": "Prime会員費のお支払いに未完了の確認があります",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が tcydq.com",
+    "あおり文句（「お支払い情報の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22705",
+   "folder": "INBOX",
+   "date": "2026-07-15T20:57:14+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "KthPh@salw.com",
+   "subject": "カードご利用内容確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が salw.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22704",
+   "folder": "INBOX",
+   "date": "2026-07-15T19:52:11+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "h2iNQm2@krlv.com",
+   "subject": "カードご利用時の確認に関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が krlv.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22703",
+   "folder": "INBOX",
+   "date": "2026-07-15T19:44:09+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "oyTbW@gtrf.com",
+   "subject": "カードご利用内容の確認に関するお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が gtrf.com",
+    "あおり文句（「不正利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22702",
+   "folder": "INBOX",
+   "date": "2026-07-15T18:55:15+09:00",
+   "name": "重要なお知らせ",
+   "address": "Zp5uLGoH0@voyem.com",
+   "subject": "決済情報ご確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が voyem.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22700",
+   "folder": "INBOX",
+   "date": "2026-07-15T14:39:36+09:00",
+   "name": "重要なお知らせ",
+   "address": "H2qXIeC@online.parco.jp",
+   "subject": "【重要】Visaカードに関する登録情報を再度確認してください。",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が online.parco.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用を一部制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22698",
+   "folder": "INBOX",
+   "date": "2026-07-15T11:23:36+09:00",
+   "name": "重要なお知らせ",
+   "address": "OyKhqQI@ya-man.com",
+   "subject": "**Visaカードの登録内容を確認していただけますか？**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が ya-man.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22697",
+   "folder": "INBOX",
+   "date": "2026-07-15T10:49:32+09:00",
+   "name": "重要なお知らせ",
+   "address": "PL8j7BL4CUK@ya-man.com",
+   "subject": "【重要】Visaカード登録の情報を再度ご確認いただけますか。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が ya-man.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用を制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22696",
+   "folder": "INBOX",
+   "date": "2026-07-15T10:48:42+09:00",
+   "name": "重要なお知らせ",
+   "address": "4lnRjEXL@ya-man.com",
+   "subject": "【重要】Visaカードの登録情報を再確認していただきますようお願い申し上げます。",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が ya-man.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「確認が必要」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22695",
+   "folder": "INBOX",
+   "date": "2026-07-15T10:14:13+09:00",
+   "name": "重要なお知らせ",
+   "address": "pAHX7l@online.parco.jp",
+   "subject": "**Visaカードの詳細確認をお願い申し上げます**",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が online.parco.jp"
+   ]
+  },
+  {
+   "uid": "22693",
+   "folder": "INBOX",
+   "date": "2026-07-15T06:22:54+09:00",
+   "name": "重要なお知らせ",
+   "address": "Nuse4GPE5Yw@egns.com",
+   "subject": "お支払い内容に関する確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が egns.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22692",
+   "folder": "INBOX",
+   "date": "2026-07-14T23:20:26+09:00",
+   "name": "重要なお知らせ",
+   "address": "TXt1i@asop.com",
+   "subject": "決済内容ご確認のお願い",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が asop.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22690",
+   "folder": "INBOX",
+   "date": "2026-07-14T18:29:10+09:00",
+   "name": "重要なお知らせ",
+   "address": "VjLrM@nifty.com",
+   "subject": "**Visaカード情報をご確認いただきますようお願い申し上げます。**",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用を制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22689",
+   "folder": "INBOX",
+   "date": "2026-07-14T17:29:30+09:00",
+   "name": "重要なお知らせ",
+   "address": "yNsFBdyi@nifty.com",
+   "subject": "**Visaカード登録内容に関する確認をお願い申し上げます。**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「不正利用」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22688",
+   "folder": "INBOX",
+   "date": "2026-07-14T16:20:36+09:00",
+   "name": "重要なお知らせ",
+   "address": "QMqcyGfpP@nifty.com",
+   "subject": "お支払方法の更新が必要なためプライム特典をご利用いただけない状況です。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払方法の更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22687",
+   "folder": "INBOX",
+   "date": "2026-07-14T16:13:25+09:00",
+   "name": "重要なお知らせ",
+   "address": "SPRcOM@nifty.com",
+   "subject": "**Visaカードに登録されている情報の確認をお願い申し上げます。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「VISA」があるが送信元が nifty.com",
+    "あおり文句（「利用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22686",
+   "folder": "INBOX",
+   "date": "2026-07-14T14:02:04+09:00",
+   "name": "重要なお知らせ",
+   "address": "1cyDFrPin@vhnf.com",
+   "subject": "ご請求内容確認のご案内",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が vhnf.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22685",
+   "folder": "INBOX",
+   "date": "2026-07-14T12:47:27+09:00",
+   "name": "重要なお知らせ",
+   "address": "O1jKNWa@zjpd.com",
+   "subject": "お支払い状況確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が zjpd.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22684",
+   "folder": "INBOX",
+   "date": "2026-07-14T12:42:15+09:00",
+   "name": "重要なお知らせ",
+   "address": "VyaHNwj0@nifty.com",
+   "subject": "お支払方法の確認が必要なためプライム特典は現在ご利用いただけません。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払方法の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22683",
+   "folder": "INBOX",
+   "date": "2026-07-14T11:35:41+09:00",
+   "name": "重要なお知らせ",
+   "address": "aJiiM@nifty.com",
+   "subject": "ご利用中のお支払方法に問題が確認されたためプライム特典はご利用いただけません。",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "あおり文句（「お支払方法に問題が確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22682",
+   "folder": "INBOX",
+   "date": "2026-07-14T11:04:54+09:00",
+   "name": "重要なお知らせ",
+   "address": "0xgp4Z@nifty.com",
+   "subject": "お支払方法に問題があるためプライム特典は一時的にご利用いただけない状態です。",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com"
+   ]
+  },
+  {
+   "uid": "22681",
+   "folder": "INBOX",
+   "date": "2026-07-14T11:00:39+09:00",
+   "name": "重要なお知らせ",
+   "address": "IcHLmRDO@orea.com",
+   "subject": "ご利用およびお支払い内容確認のお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が orea.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22680",
+   "folder": "INBOX",
+   "date": "2026-07-14T08:14:28+09:00",
+   "name": "重要なお知らせ",
+   "address": "tNrlVN@nifty.com",
+   "subject": "お支払方法の確認が必要なためプライム特典は現在ご利用いただけません。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払方法の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22679",
+   "folder": "INBOX",
+   "date": "2026-07-14T07:47:19+09:00",
+   "name": "重要なお知らせ",
+   "address": "Qnuui9grXiI@nifty.com",
+   "subject": "お支払方法の確認が必要なためプライム特典は現在ご利用いただけません。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払方法の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22678",
+   "folder": "INBOX",
+   "date": "2026-07-14T07:06:18+09:00",
+   "name": "重要なお知らせ",
+   "address": "vHEVtfpbV@nifty.com",
+   "subject": "ご利用中のお支払方法に問題が確認されたためプライム特典はご利用いただけません。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「お支払方法に問題が確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22677",
+   "folder": "INBOX",
+   "date": "2026-07-14T06:46:57+09:00",
+   "name": "重要なお知らせ",
+   "address": "sxtvqPVjcxO@nifty.com",
+   "subject": "現在お支払方法に問題があるためプライム特典をご利用いただけない状況です。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が nifty.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「確認が必要」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22676",
+   "folder": "INBOX",
+   "date": "2026-07-14T06:29:09+09:00",
+   "name": "重要なお知らせ",
+   "address": "QPbCpb6@mlws.com",
+   "subject": "決済内容ご確認のお願い",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が mlws.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22675",
+   "folder": "INBOX",
+   "date": "2026-07-14T04:40:13+09:00",
+   "name": "重要なお知らせ",
+   "address": "BXGaV6sLVf@kcsj.com",
+   "subject": "お支払い内容に関する確認のお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が kcsj.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22673",
+   "folder": "INBOX",
+   "date": "2026-07-13T21:16:05+09:00",
+   "name": "重要なお知らせ",
+   "address": "QWGXw7R@wvub.com",
+   "subject": "お支払い情報確認のご案内",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が wvub.com",
+    "あおり文句（「お支払い情報確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22672",
+   "folder": "INBOX",
+   "date": "2026-07-13T20:40:59+09:00",
+   "name": "重要なお知らせ",
+   "address": "pqROI3gQ@snac.com",
+   "subject": "ご請求内容確認のご依頼",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が snac.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22671",
+   "folder": "INBOX",
+   "date": "2026-07-13T18:31:19+09:00",
+   "name": "重要なお知らせ",
+   "address": "Zc1oKy@nifty.com",
+   "subject": "お客様のアカウントは現在停止状態です。",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「アカウントは現在停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22670",
+   "folder": "INBOX",
+   "date": "2026-07-13T18:29:50+09:00",
+   "name": "重要なお知らせ",
+   "address": "R9bNy@nifty.com",
+   "subject": "お客様の会員ステータスが一時的に無効となっています。",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「登録情報の再確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22669",
+   "folder": "INBOX",
+   "date": "2026-07-13T18:29:04+09:00",
+   "name": "重要なお知らせ",
+   "address": "rXo0Syjh5hR@nifty.com",
+   "subject": "お客様の会員ステータスが一時的に無効となっています。",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「登録情報の再確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22668",
+   "folder": "INBOX",
+   "date": "2026-07-13T17:22:56+09:00",
+   "name": "重要なお知らせ",
+   "address": "HEJ00buTYj@nifty.com",
+   "subject": "**お客様のアカウントは一時的に利用制限中です。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22667",
+   "folder": "INBOX",
+   "date": "2026-07-13T17:22:16+09:00",
+   "name": "重要なお知らせ",
+   "address": "l5YJFTKmV0n@nifty.com",
+   "subject": "**お客様のアカウントは一時的に利用制限中です。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22666",
+   "folder": "INBOX",
+   "date": "2026-07-13T17:20:29+09:00",
+   "name": "重要なお知らせ",
+   "address": "0vaHN2Qu@nifty.com",
+   "subject": "**現在お客様のアカウントに一時的な制限が適用されています。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「アカウントに一時的な制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22665",
+   "folder": "INBOX",
+   "date": "2026-07-13T16:43:00+09:00",
+   "name": "重要なお知らせ",
+   "address": "KlS9V@nifty.com",
+   "subject": "**現在お客様のアカウントに一時的な制限が適用されています。**",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「アカウントに一時的な制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22664",
+   "folder": "INBOX",
+   "date": "2026-07-13T13:15:08+09:00",
+   "name": "重要なお知らせ",
+   "address": "VdBtrD@nifty.com",
+   "subject": "**現在お客様のアカウントに一時的な制限が適用されています。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「アカウントに一時的な制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22663",
+   "folder": "INBOX",
+   "date": "2026-07-13T10:58:32+09:00",
+   "name": "重要なお知らせ",
+   "address": "ZtFNpudg@bmrl.com",
+   "subject": "ご請求内容確認のご案内",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が bmrl.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22662",
+   "folder": "INBOX",
+   "date": "2026-07-13T10:20:50+09:00",
+   "name": "重要なお知らせ",
+   "address": "ZFdQmxo1Adk@nifty.com",
+   "subject": "**現在お客様のアカウントに一時的な制限が適用されています。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「アカウントに一時的な制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22661",
+   "folder": "INBOX",
+   "date": "2026-07-13T09:34:27+09:00",
+   "name": "重要なお知らせ",
+   "address": "quG73Gm@iofa.com",
+   "subject": "ご請求内容確認へのご協力のお願い",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が iofa.com",
+    "あおり文句（「お支払い情報をご確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22660",
+   "folder": "INBOX",
+   "date": "2026-07-13T07:46:24+09:00",
+   "name": "重要なお知らせ",
+   "address": "nI44Gnhd5@nifty.com",
+   "subject": "**お客様のアカウントは一時的にアクセス制限がかかっております。**",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「支払い情報を更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22659",
+   "folder": "INBOX",
+   "date": "2026-07-13T06:34:19+09:00",
+   "name": "重要なお知らせ",
+   "address": "s9jxL@mmut.com",
+   "subject": "お支払いに関する内容確認のお願い",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が mmut.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22658",
+   "folder": "INBOX",
+   "date": "2026-07-13T06:12:31+09:00",
+   "name": "重要なお知らせ",
+   "address": "TN4g7@tvyd.com",
+   "subject": "決済内容ご確認のお願い",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が tvyd.com",
+    "あおり文句（「お支払い情報をご確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22657",
+   "folder": "INBOX",
+   "date": "2026-07-13T04:20:52+09:00",
+   "name": "重要なお知らせ",
+   "address": "sqX0eh@nifty.com",
+   "subject": "**お客様のアカウントは一時的に利用制限中です。**",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22656",
+   "folder": "INBOX",
+   "date": "2026-07-13T04:18:52+09:00",
+   "name": "重要なお知らせ",
+   "address": "csb0PYjs@nifty.com",
+   "subject": "**現在お客様のアカウントに一時的な制限が適用されています。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "でたらめな文字列のアドレス",
+    "本文で「Amazon」を名乗っているが送信元が nifty.com",
+    "あおり文句（「アカウントに一時的な制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22343",
+   "folder": "INBOX",
+   "date": "2026-05-20T20:55:02+09:00",
+   "name": "三井住友カード",
+   "address": "info@ttaittztts.com",
+   "subject": "【三井住友カード】Vポイント有効期限が迫っています",
+   "score": 9,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が ttaittztts.com",
+    "でたらめな文字列のドメイン（ttaittztts.com）",
+    "あおり文句（「ポイント有効期限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22230",
+   "folder": "INBOX",
+   "date": "2026-04-16T11:27:20+09:00",
+   "name": "ANAマイレージクラブ",
+   "address": "vmta-info@ana.co.jp",
+   "subject": "ANAマイレージクラブ：未登録マイルのご確認",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "あおり文句（「72時間以内」など 1 種類）",
+    "怪しいドメイン（angyuan.info）"
+   ]
+  },
+  {
+   "uid": "22228",
+   "folder": "INBOX",
+   "date": "2026-04-15T22:24:12+09:00",
+   "name": "American Express",
+   "address": "Y59xqetndu@clwp.ca",
+   "subject": "ポイントの有効期限終了が目前となっています",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が clwp.ca",
+    "あおり文句（「ポイント 失効」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22227",
+   "folder": "INBOX",
+   "date": "2026-04-15T17:12:34+09:00",
+   "name": "請求確認センター",
+   "address": "admin@03.tdpgzn.com",
+   "subject": "2026-04-15 17:12:34通知する",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のドメイン（03.tdpgzn.com）",
+    "あおり文句（「お支払い方法のご確認および更新」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22222",
+   "folder": "INBOX",
+   "date": "2026-04-13T17:04:38+09:00",
+   "name": "American Express",
+   "address": "i63fHEcJr3H@odhb.in",
+   "subject": "**まもなく使用期限が来るポイント情報**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が odhb.in",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ポイント 失効」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22221",
+   "folder": "INBOX",
+   "date": "2026-04-13T14:12:44+09:00",
+   "name": "American Express",
+   "address": "9eDpN@vvro.net",
+   "subject": "もうすぐ無効になるポイントの確認",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が vvro.net",
+    "あおり文句（「ポイント 失効」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22220",
+   "folder": "INBOX",
+   "date": "2026-04-12T17:25:32+09:00",
+   "name": "えきねっと（送信専用）",
+   "address": "info@vffrdpa.info",
+   "subject": "【JR東日本】サービス向上を目的とした登録情報の更新手続きについて",
+   "score": 11,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が vffrdpa.info",
+    "でたらめな文字列のドメイン（vffrdpa.info）",
+    "あおり文句（「利用を制限」など 4 種類）",
+    "怪しいドメイン（vffrdpa.info）"
+   ]
+  },
+  {
+   "uid": "22218",
+   "folder": "INBOX",
+   "date": "2026-04-11T13:35:44+09:00",
+   "name": "American Express",
+   "address": "tq3Lxs@igmodel.shop-pro.jp",
+   "subject": "間もなく使えなくなるポイントについて",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が igmodel.shop-pro.jp",
+    "あおり文句（「ポイントへの交換」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22212",
+   "folder": "INBOX",
+   "date": "2026-04-10T14:42:06+09:00",
+   "name": "三井住友カード",
+   "address": "lucent@lucent.wellzab.com",
+   "subject": "【重要】Vポイント有効期限が迫っています｜お早めにご利用",
+   "score": 7,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が lucent.wellzab.com",
+    "あおり文句（「ポイント有効期限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22209",
+   "folder": "INBOX",
+   "date": "2026-04-09T17:02:34+09:00",
+   "name": "三井住友カード",
+   "address": "info@zh-tiankong-sports.com",
+   "subject": "【三井住友カード】Vポイント有効期限のお知らせ",
+   "score": 7,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が zh-tiankong-sports.com",
+    "あおり文句（「ポイント有効期限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22208",
+   "folder": "INBOX",
+   "date": "2026-04-09T07:55:00+09:00",
+   "name": "Prime 会員通知メール",
+   "address": "gJLjgfxbYk@sakeya-matsumura.com",
+   "subject": "**プライム会員資格更新のため支払い方法を再確認していただけますか？**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が sakeya-matsumura.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22207",
+   "folder": "INBOX",
+   "date": "2026-04-08T20:56:48+09:00",
+   "name": "Prime 会員通知メール",
+   "address": "pfb55@chuangxin.jp",
+   "subject": "**プライム会員の更新にはお支払い方法をご確認いただく必要があります。**",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が chuangxin.jp",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22203",
+   "folder": "INBOX",
+   "date": "2026-04-06T14:22:12+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "yJRY9beF@cobs.fr",
+   "subject": "現在JCBカードの使用に制限がかかっています。",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が cobs.fr",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「本人確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22199",
+   "folder": "INBOX",
+   "date": "2026-04-04T13:53:30+09:00",
+   "name": "株式会社クレディセゾ",
+   "address": "admin@mail78.trailalltech.com",
+   "subject": "【重要】セゾンカードポイントの有効期限間近です｜ご利用はお早めに",
+   "score": 6,
+   "reasons": [
+    "件名に「セゾン」があるが送信元が mail78.trailalltech.com",
+    "あおり文句（「ポイントの有効期限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22190",
+   "folder": "INBOX",
+   "date": "2026-03-31T13:39:05+09:00",
+   "name": "American Express",
+   "address": "Uh5fHH@rednails.jp",
+   "subject": "有効期限間近のポイントに関するお知らせ",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が rednails.jp",
+    "あおり文句（「重要なお知らせ」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22188",
+   "folder": "INBOX",
+   "date": "2026-03-31T10:21:16+09:00",
+   "name": "決済サービス管理（送信専用）",
+   "address": "info@eflcog.info",
+   "subject": "【通知】ご登録内容の確認をお願いしております",
+   "score": 4,
+   "reasons": [
+    "あおり文句（「ご利用を制限」など 2 種類）",
+    "怪しいドメイン（eflcog.info）"
+   ]
+  },
+  {
+   "uid": "22189",
+   "folder": "INBOX",
+   "date": "2026-03-31T01:28:32+00:00",
+   "name": "Apple.co.jp",
+   "address": "notify@apple.co.jp",
+   "subject": "Apple ID：お支払い方法に関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が apple.co.jp",
+    "あおり文句（「お支払い情報の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22184",
+   "folder": "INBOX",
+   "date": "2026-03-30T17:45:00+09:00",
+   "name": "【自動配信】Z7DANC",
+   "address": "onenoj1e1t16916juma20@g-hz.sakura.ne.jp",
+   "subject": "Apple ID の一部機能に制限がかかる可能性があります",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Apple」があるが送信元が g-hz.sakura.ne.jp",
+    "でたらめな文字列のアドレス",
+    "個人名のようなアドレスが g-hz.sakura.ne.jp から届いている",
+    "あおり文句（「利用に制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22183",
+   "folder": "INBOX",
+   "date": "2026-03-30T11:05:38+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "HsoKZ@ywag.com",
+   "subject": "JCBカードは現在利用制限が一時的に適用中です。",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が ywag.com",
+    "あおり文句（「利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22186",
+   "folder": "INBOX",
+   "date": "2026-03-30T10:14:32+00:00",
+   "name": "Apple.co.jp",
+   "address": "info@apple.co.jp",
+   "subject": "Apple ID：お支払い方法に関するお知らせ",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が apple.co.jp",
+    "あおり文句（「お支払い情報の確認」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22181",
+   "folder": "INBOX",
+   "date": "2026-03-29T13:46:32+09:00",
+   "name": "American Express",
+   "address": "PE72fcjiQ@kgef.in",
+   "subject": "まもなく利用できなくなるポイント",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が kgef.in",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22177",
+   "folder": "INBOX",
+   "date": "2026-03-28T05:02:36+09:00",
+   "name": "Amazon.co.jp",
+   "address": "info@jyqoffice.com",
+   "subject": "【ご確認ください】支払情報 更新の必要有り",
+   "score": 11,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が jyqoffice.com",
+    "「Amazon」の名前を全角や数字で崩して表記",
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「支払情報 更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22176",
+   "folder": "INBOX",
+   "date": "2026-03-27T18:13:35+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "PZdrqUbgHC@alinamin-direct.jp",
+   "subject": "JCBカードの利用は一時的に制限されていますのでご注意ください。",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が alinamin-direct.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用制限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22175",
+   "folder": "INBOX",
+   "date": "2026-03-27T10:42:57+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "sa0Q9@jnet.com",
+   "subject": "現在JCBカードの利用が一時的に制約されています。",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が jnet.com"
+   ]
+  },
+  {
+   "uid": "22173",
+   "folder": "INBOX",
+   "date": "2026-03-26T11:50:00+09:00",
+   "name": "サブスクリプション管理",
+   "address": "admin5@cifisma.com",
+   "subject": "iCloudストレージプラン更新のお知らせ",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Apple」があるが送信元が cifisma.com"
+   ]
+  },
+  {
+   "uid": "22172",
+   "folder": "INBOX",
+   "date": "2026-03-25T23:09:01+09:00",
+   "name": "楽天銀行株式会社",
+   "address": "info@luvyoursocialmedia.com",
+   "subject": "楽天カードからのお知らせ",
+   "score": 5,
+   "reasons": [
+    "「楽天」を名乗っているが送信元が luvyoursocialmedia.com",
+    "あおり文句（「登録情報の更新」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22168",
+   "folder": "INBOX",
+   "date": "2026-03-24T02:01:05+09:00",
+   "name": "Prime 会員通知メール",
+   "address": "IR7FUaNdan@otokonokakurega.shop",
+   "subject": "**プライム会員資格更新のため支払い方法を確認してください。**",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が otokonokakurega.shop",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 3 種類）",
+    "怪しいドメイン（otokonokakurega.shop）"
+   ]
+  },
+  {
+   "uid": "22167",
+   "folder": "INBOX",
+   "date": "2026-03-23T18:48:05+09:00",
+   "name": "ANAサポートセンター",
+   "address": "happy-3910.dream@garagenet.co.jp",
+   "subject": "【重要】未加算マイルのお手続きについて",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが garagenet.co.jp から届いている",
+    "本文で「Amazon」を名乗っているが送信元が garagenet.co.jp",
+    "あおり文句（「重要なお知らせ」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22166",
+   "folder": "INBOX",
+   "date": "2026-03-22T16:08:02+09:00",
+   "name": "Prime 会員通知メール",
+   "address": "thQ5J9v@daox.io",
+   "subject": "**プライム会員の更新手続きのためお支払い方法を再確認してください。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が daox.io",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「利用停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22164",
+   "folder": "INBOX",
+   "date": "2026-03-21T22:17:14+09:00",
+   "name": "【自動配信メール】",
+   "address": "8SmUF@lysk.us",
+   "subject": "**プライムの会員資格更新に必要な支払い方法を再確認してください。**",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」を名乗っているが送信元が lysk.us",
+    "あおり文句（「アカウント機能が制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22161",
+   "folder": "INBOX",
+   "date": "2026-03-21T05:51:38+09:00",
+   "name": "えきねっと",
+   "address": "admin_zhw-leqiuzhibo.com@zhw-leqiuzhibo.com",
+   "subject": "【えきねっと】新幹線eチケット 運賃未払いに関する重要なお知らせ",
+   "score": 8,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が zhw-leqiuzhibo.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22159",
+   "folder": "INBOX",
+   "date": "2026-03-20T14:49:04+09:00",
+   "name": "【自動配信メール】",
+   "address": "smYAST@cinderellabra.com",
+   "subject": "**プライム会員資格を更新するために支払い方法をチェックしてください。**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が cinderellabra.com",
+    "あおり文句（「アカウント機能に制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22158",
+   "folder": "INBOX",
+   "date": "2026-03-20T12:58:02+09:00",
+   "name": "【自動配信メール】",
+   "address": "GYSILr2w@ing-cosmetics.ocnk.net",
+   "subject": "**プライム会員の更新には支払い方法の確認が必要です。**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "件名に「Amazon」があるが送信元が ing-cosmetics.ocnk.net",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「支払い方法の確認」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22155",
+   "folder": "INBOX",
+   "date": "2026-03-19T14:47:44+09:00",
+   "name": "三井住友カード",
+   "address": "info@zh5-raybet.com",
+   "subject": "【三井住友カード】Vポイント有効期限のお知らせ",
+   "score": 7,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が zh5-raybet.com",
+    "あおり文句（「ポイント有効期限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22153",
+   "folder": "INBOX",
+   "date": "2026-03-18T22:01:05+09:00",
+   "name": "三井住友カード",
+   "address": "info@online-longzhulive.com",
+   "subject": "【三井住友カード】Vポイント有効期限のお知らせ",
+   "score": 7,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が online-longzhulive.com",
+    "あおり文句（「ポイント有効期限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "22151",
+   "folder": "INBOX",
+   "date": "2026-03-17T16:49:51+09:00",
+   "name": "American Express",
+   "address": "dn3sprs@satoya.shop-pro.jp",
+   "subject": "有効期間終了間近のポイント",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「アメリカン・エキスプレス」を名乗っているが送信元が satoya.shop-pro.jp",
+    "あおり文句（「ポイント 失効」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22150",
+   "folder": "INBOX",
+   "date": "2026-03-17T12:37:58+09:00",
+   "name": "ᴬᵖᵖˡᵉ",
+   "address": "YKlTo@matsusaku.shop-pro.jp",
+   "subject": "認証データを更新してください。",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が matsusaku.shop-pro.jp",
+    "「Apple」の名前を全角や数字で崩して表記",
+    "あおり文句（「お支払い方法の確認」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "22149",
+   "folder": "INBOX",
+   "date": "2026-03-17T11:18:44+09:00",
+   "name": "PayPay",
+   "address": "bcOBqjh@helden.shop-pro.jp",
+   "subject": "**PayPayボーナス抽選キャンペーンのお知らせ**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「PayPay」を名乗っているが送信元が helden.shop-pro.jp",
+    "あおり文句（「当選」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22147",
+   "folder": "INBOX",
+   "date": "2026-03-16T19:53:15+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "MODjrvSSBY@autosns.co.jp",
+   "subject": "アカウントロックのお知らせ",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が autosns.co.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントロック」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22145",
+   "folder": "INBOX",
+   "date": "2026-03-16T14:13:17+09:00",
+   "name": "【LAWSONチケット】キャンペーン事務局&SD-38158",
+   "address": "yukiohta547@danmeirouwen.net",
+   "subject": "【要対応】LAWSON TICKET ご招待キャンペーン特典のお受け取り（期限付き）",
+   "score": 6,
+   "reasons": [
+    "差出人名や件名に見えない文字を混ぜている",
+    "個人名のようなアドレスが danmeirouwen.net から届いている",
+    "あおり文句（「当選」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22142",
+   "folder": "INBOX",
+   "date": "2026-03-14T16:00:20+09:00",
+   "name": "【えきねっと】ご案内窓口",
+   "address": "info@bmkxooo.info",
+   "subject": "【大切なお知らせ】サービスのご利用方法に関する再確認",
+   "score": 9,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が bmkxooo.info",
+    "あおり文句（「利用を制限」など 4 種類）",
+    "怪しいドメイン（bmkxooo.info）"
+   ]
+  },
+  {
+   "uid": "22139",
+   "folder": "INBOX",
+   "date": "2026-03-13T18:24:21+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "Ot6y1uP@beforward.jp",
+   "subject": "**アカウントのアクセスが停止されました。**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が beforward.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントのアクセスが停止」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22132",
+   "folder": "INBOX",
+   "date": "2026-03-11T18:41:37+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "wFIcKTi@lamerr.com",
+   "subject": "MyJCBアカウントに関するロック警告",
+   "score": 8,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が lamerr.com",
+    "あおり文句（「アカウントに関するロック」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22131",
+   "folder": "INBOX",
+   "date": "2026-03-11T17:05:02+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "6ykgHFAhJG@helden.shop-pro.jp",
+   "subject": "**MyJCB - アカウントロックされていることをお知らせします**",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が helden.shop-pro.jp",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントロック」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "22129",
+   "folder": "INBOX",
+   "date": "2026-03-11T15:20:29+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "Ltp0RA3i@shop.bene-bene.com",
+   "subject": "**ログインに失敗しアカウントがロックされました。**",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JCB」を名乗っているが送信元が shop.bene-bene.com",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「アカウントがロック」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22124",
+   "folder": "INBOX",
+   "date": "2026-03-10T23:08:08+09:00",
+   "name": "eki-net",
+   "address": "ajme06G@movi.shop-pro.jp",
+   "subject": "ご確認の上お支払い情報を変更または更新してください。最新の状態でのご利用をお願い申し上げます。",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「JR東日本」を名乗っているが送信元が movi.shop-pro.jp",
+    "あおり文句（「お支払い情報を変更または更新」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22122",
+   "folder": "INBOX",
+   "date": "2026-03-10T14:46:21+09:00",
+   "name": "セゾンカード",
+   "address": "admin@niiqa.birdheard.net",
+   "subject": "【重要】セゾンカードポイント有効期限が迫っています｜お早めにご利用ください",
+   "score": 7,
+   "reasons": [
+    "「セゾン」を名乗っているが送信元が niiqa.birdheard.net",
+    "あおり文句（「ポイント有効期限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "22121",
+   "folder": "INBOX",
+   "date": "2026-03-09T17:58:16+09:00",
+   "name": "J̲C̲B̲ Webmaster",
+   "address": "CpRu84@daca.info",
+   "subject": "アカウントがロックされた通知",
+   "score": 10,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「JCB」を名乗っているが送信元が daca.info",
+    "あおり文句（「アカウントがロック」など 2 種類）",
+    "怪しいドメイン（daca.info）"
+   ]
+  },
+  {
+   "uid": "22118",
+   "folder": "INBOX",
+   "date": "2026-03-09T11:47:15+09:00",
+   "name": "PayPay",
+   "address": "yAeRbey@voodo.es",
+   "subject": "**PayPayボーナスキャンペーン抽選に関するお知らせ**",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「PayPay」を名乗っているが送信元が voodo.es",
+    "あおり文句（「当選」など 2 種類）"
+   ]
+  }
+ ]
 }

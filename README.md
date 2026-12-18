@@ -15,17 +15,19 @@ iPhone の「メール」アプリは、iCloud・Gmail などのアカウント�
 そのアカウントのサーバーに直接つないで調べます。
 
 ```sh
+python3 delete_spam.py --provider softbank --detect               # @i.softbank.jp の場合
 python3 delete_spam.py --provider icloud --detect                 # 直近30日を調べて一覧表示
 python3 delete_spam.py --provider icloud --detect --move-to junk  # 迷惑メールフォルダへ移動
 python3 delete_spam.py --provider icloud --detect --delete        # 削除
 python3 delete_spam.py --provider icloud --detect --days 90       # 直近90日を調べる
 ```
 
-`--provider` は `biglobe`（既定）/ `icloud` / `gmail` / `yahoo`。それ以外は `--host` でサーバー名を指定します。
+`--provider` は `biglobe`（既定）/ `softbank`（@i.softbank.jp）/ `icloud` / `gmail` / `yahoo`。それ以外は `--host` でサーバー名を指定します。
 
 | サービス | パスワード |
 |---|---|
 | BIGLOBE | メールパスワード |
+| SoftBank (@i.softbank.jp) | My SoftBank で確認・設定したパスワード（ユーザー名も My SoftBank で確認） |
 | iCloud | App 用パスワード（account.apple.com →「サインインとセキュリティ」→「App 用パスワード」で作成） |
 | Gmail | アプリ パスワード（2 段階認証を有効にして作成） |
 | Yahoo! メール | パスワード（メール設定で IMAP を有効にしておく） |
@@ -37,6 +39,7 @@ python3 delete_spam.py --provider icloud --detect --days 90       # 直近90日�
 - Amazon・楽天・三井住友・ゆうちょ・佐川急便などを名乗っているのに、送信元が本物のドメインではない
 - 「アカウント停止」「本人確認」「24時間以内」などのあおり文句
 - IP アドレス直のリンク、短縮 URL、怪しいドメイン（.top / .xyz / .cn など）
+- 「Ａｍａｚ０ｎ」のように、ブランド名を全角や数字で崩して書いている
 - 表示名のアドレスと実際の送信元が違う、返信先が別ドメイン
 
 自動判定なので、間違いもあり得ます。最初は一覧だけ見て、問題なければ `--move-to junk`（あとで戻せる）を使うのがおすすめです。

@@ -33,6 +33,7 @@ import ipaddress
 import os
 import re
 import sys
+import unicodedata
 from email.header import decode_header
 from urllib.parse import urlparse
 
@@ -46,6 +47,8 @@ PROVIDERS = {
                "App 用パスワード（https://account.apple.com で作成。Apple アカウントの通常パスワードは使えません）"),
     "gmail": ("imap.gmail.com", 993,
               "アプリ パスワード（Google アカウントの 2 段階認証を有効にして作成）"),
+    "softbank": ("imap.softbank.jp", 993,
+                 "i.softbank.jp のパスワード（My SoftBank で確認・設定。ユーザー名もメールアドレスと違う場合あり）"),
     "yahoo": ("imap.mail.yahoo.co.jp", 993,
               "Yahoo! JAPAN のパスワード（メール設定で IMAP を有効にしておく）"),
 }
@@ -90,6 +93,11 @@ BRANDS = {
                                                               "accountprotection.microsoft.com"]),
     "Netflix": (["netflix", "ネットフリックス"], ["netflix.com"]),
     "BIGLOBE": (["biglobe", "ビッグローブ"], ["biglobe.ne.jp", "biglobe.co.jp"]),
+    "デジタル庁": (["デジタル庁", "マイナポータル", "マイナンバー"], ["digital.go.jp", "myna.go.jp", "cao.go.jp"]),
+    "ETCマイレージ": (["etcマイレージ"], ["smile-etc.jp"]),
+    "協会けんぽ": (["協会けんぽ", "全国健康保険協会"], ["kyoukaikenpo.or.jp"]),
+    "日本年金機構": (["年金機構", "ねんきん"], ["nenkin.go.jp"]),
+    "官公庁": (["厚生労働省", "総務省", "警察庁", "財務省", "法務省"], ["go.jp"]),
 }
 
 # 件名・本文によくある「あおり文句」
@@ -107,6 +115,11 @@ PHISHING_PHRASES = [
     r"(セキュリティ|安全).{0,6}(警告|強化)",
     r"(お荷物|配達).{0,10}(不在|お届けでき|保管)",
     r"(返金|還付)",
+    r"要対応",
+    r"ポイント.{0,12}(有効期限|失効|交換)",
+    r"(登録情報|個人情報|登録内容).{0,8}(更新|確認)",
+    r"(持ち戻り|保管期限|再配達)",
+    r"(誤入金|振込先.{0,4}変更)",
 ]
 
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.gd",
@@ -239,6 +252,16 @@ def decode_str(value) -> str:
     return "".join(out)
 
 
+LOOKALIKE = str.maketrans({"0": "o", "1": "l", "3": "e", "4": "a", "5": "s", "$": "s", "@": "a"})
+
+
+def normalize(text: str) -> str:
+    """全角→半角、小文字化、空白除去、0→o などの「似せ文字」を戻す（Ａｍａｚ０ｎ → amazon）。"""
+    t = unicodedata.normalize("NFKC", text).lower()
+    t = re.sub(r"\s+", "", t)
+    return t + "\n" + t.translate(LOOKALIKE)
+
+
 def domain_of(addr: str) -> str:
     return addr.rsplit("@", 1)[-1].lower().strip(" >.") if "@" in addr else ""
 
@@ -299,8 +322,8 @@ def spam_score(msg):
     from_raw = decode_str(msg.get("From"))
     name, addr = email.utils.parseaddr(from_raw)
     from_domain = domain_of(addr)
-    name_l = name.lower()
-    subject_l = subject.lower()
+    name_l = normalize(name)
+    subject_l = normalize(subject)
 
     # 1. サーバーが既に迷惑メール判定している
     if (msg.get("X-Spam-Flag", "").strip().upper() == "YES"
@@ -321,8 +344,9 @@ def spam_score(msg):
 
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
     for brand, (keywords, legit) in BRANDS.items():
-        in_name = any(k in name_l for k in keywords)
-        in_subject = any(k in subject_l for k in keywords)
+        keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
+        in_name = any(k in name_l for k in keys)
+        in_subject = any(k in subject_l for k in keys)
         if not (in_name or in_subject):
             continue
         if from_domain and domain_matches(from_domain, legit):
@@ -334,6 +358,19 @@ def spam_score(msg):
             score += 2
             reasons.append(f"件名に「{brand}」があるが送信元が {from_domain or '不明'}")
         break
+
+    # 3b. ブランド名を全角や数字で崩して書いている（Ａｍａｚ０ｎ など。本物の会社はやらない）
+    raw_all = name + "\n" + subject + "\n" + body_text(msg)[:5000]
+    raw_l = re.sub(r"\s+", "", raw_all.lower())
+    norm_all = normalize(raw_all)
+    for brand, (keywords, legit) in BRANDS.items():
+        if from_domain and domain_matches(from_domain, legit):
+            continue
+        ascii_keys = [re.sub(r"\s+", "", k.lower()) for k in keywords if k.isascii() and len(k) >= 4]
+        if any(k in norm_all and k not in raw_l for k in ascii_keys):
+            score += 3
+            reasons.append(f"「{brand}」の名前を全角や数字で崩して表記")
+            break
 
     # 4. 表示名にメールアドレスが入っていて、実際のアドレスと違う
     m = re.search(r"[\w.+-]+@([\w-]+\.[\w.-]+)", name)
@@ -352,7 +389,7 @@ def spam_score(msg):
 
     # 6. あおり文句
     text = body_text(msg)
-    haystack = subject + "\n" + text[:5000]
+    haystack = unicodedata.normalize("NFKC", subject + "\n" + text[:5000])
     hits = [p for p in PHISHING_PHRASES if re.search(p, haystack)]
     if hits:
         pts = min(len(hits), 3)

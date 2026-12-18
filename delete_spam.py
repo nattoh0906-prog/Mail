@@ -509,6 +509,29 @@ def apply_action(conn, raw_folder, uids, move_to):
     return done
 
 
+def parse_numbers(text: str, maximum: int):
+    """「1,3,5-8」「all」などを番号のリストにする。"""
+    text = unicodedata.normalize("NFKC", text).strip().lower()
+    if not text:
+        return []
+    if text in ("all", "a", "全部", "すべて"):
+        return list(range(1, maximum + 1))
+    chosen = set()
+    for piece in re.split(r"[,\s、]+", text):
+        if not piece:
+            continue
+        m = re.fullmatch(r"(\d+)(?:[-~〜](\d+))?", piece)
+        if not m:
+            print(f"「{piece}」は番号として読めないので無視します。")
+            continue
+        a = int(m.group(1))
+        b = int(m.group(2) or a)
+        for n in range(min(a, b), max(a, b) + 1):
+            if 1 <= n <= maximum:
+                chosen.add(n)
+    return sorted(chosen)
+
+
 def main(argv=None, conn_factory=None):
     p = argparse.ArgumentParser(description="迷惑メールを探して、確認してから削除・移動します")
     p.add_argument("--provider", choices=sorted(PROVIDERS), default="biglobe",
@@ -538,6 +561,8 @@ def main(argv=None, conn_factory=None):
     action.add_argument("--move-to", metavar="フォルダ",
                         help='見つけたメールをこのフォルダへ移動する（"junk" で迷惑メールフォルダ）')
     p.add_argument("--yes", action="store_true", help="実行前の確認を省略する")
+    p.add_argument("--pick", action="store_true",
+                   help="一覧に番号を付け、削除・移動するメールを番号で選ぶ")
     p.add_argument("--show", type=int, default=50, help="一覧に表示する最大件数（既定 50）")
     args = p.parse_args(argv)
 
@@ -546,6 +571,11 @@ def main(argv=None, conn_factory=None):
 
     host, port, pw_hint = PROVIDERS[args.provider]
     host = args.host or host
+    if args.pick and args.yes:
+        p.error("--pick と --yes は一緒に使えません")
+    if not sys.stdin.isatty() and not (args.user and os.environ.get("MAIL_PASSWORD")):
+        print("メールアドレス（MAIL_USER）とパスワード（MAIL_PASSWORD）が設定されていません。")
+        return 1
     user = args.user or input("メールアドレス: ").strip()
     password = os.environ.get("MAIL_PASSWORD") or getpass.getpass(f"パスワード（{pw_hint}）: ")
 
@@ -609,36 +639,49 @@ def main(argv=None, conn_factory=None):
             return 0
 
         print("\n" + "=" * 70)
-        shown = 0
-        for raw, found in results.items():
-            for uid, (date, frm, subj), reasons in found:
-                if shown >= args.show:
-                    break
-                print(f"[{imap_utf7_decode(raw)}] {date}")
-                print(f"  差出人: {frm}")
-                print(f"  件名  : {subj}")
-                if reasons:
-                    print(f"  理由  : {' / '.join(reasons)}")
-                print("-" * 70)
-                shown += 1
-        if total > shown:
-            print(f"（ほか {total - shown} 件は省略。--show で表示件数を増やせます）")
+        flat = [(raw, item) for raw, found in results.items() for item in found]
+        limit = len(flat) if args.pick else args.show
+        for no, (raw, (uid, (date, frm, subj), reasons)) in enumerate(flat[:limit], 1):
+            print(f"{no:>3}. [{imap_utf7_decode(raw)}] {date}")
+            print(f"     差出人: {frm}")
+            print(f"     件名  : {subj}")
+            if reasons:
+                print(f"     理由  : {' / '.join(reasons)}")
+            print("-" * 70)
+        if total > limit:
+            print(f"（ほか {total - limit} 件は省略。--show で表示件数を増やせます）")
         print(f"合計 {total} 件")
 
         if not (args.delete or move_to):
-            print("\n※ 確認のみです。削除は --delete、迷惑メールフォルダへの移動は --move-to junk を付けて実行してください。")
+            print("\n※ 確認のみです。削除は --delete（1通ずつ選ぶなら --pick も）、"
+                  "迷惑メールフォルダへの移動は --move-to junk を付けて実行してください。")
             return 0
 
         verb = "完全に削除" if args.delete else f"「{imap_utf7_decode(move_to)}」へ移動"
-        if not args.yes:
+        if args.pick:
+            ans = input(f"\n{verb}する番号を入力してください（例: 1,3,5-8 / all = 全部 / 空欄 = 中止）: ")
+            chosen = parse_numbers(ans, len(flat))
+            if not chosen:
+                print("中止しました。")
+                return 0
+            flat = [flat[i - 1] for i in chosen]
+            print(f"{len(flat)} 件を選びました。")
+            ans = input(f"選んだ {len(flat)} 件を{verb}します。よろしいですか？ [y/N]: ")
+            if ans.strip().lower() not in ("y", "yes"):
+                print("中止しました。")
+                return 0
+        elif not args.yes:
             ans = input(f"\n{total} 件を{verb}します。よろしいですか？ [y/N]: ")
             if ans.strip().lower() not in ("y", "yes"):
                 print("中止しました。")
                 return 0
 
+        by_folder = {}
+        for raw, (uid, _s, _r) in flat:
+            by_folder.setdefault(raw, []).append(uid)
         done = 0
-        for raw, found in results.items():
-            done += apply_action(conn, raw, [u for u, _s, _r in found], move_to)
+        for raw, uids in by_folder.items():
+            done += apply_action(conn, raw, uids, move_to)
         print(f"{done} 件を{verb}しました。")
         return 0
     finally:

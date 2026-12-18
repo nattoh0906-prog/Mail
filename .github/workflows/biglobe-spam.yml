@@ -1,0 +1,25 @@
+# 毎朝 BIGLOBE の受信箱から、件名に [spam] が付いたメールを削除する
+name: BIGLOBE [spam] 自動削除
+
+on:
+  schedule:
+    - cron: "13 21 * * *"   # 毎日 21:13 UTC = 日本時間 6:13
+  workflow_dispatch:         # Actions 画面の「Run workflow」で手動実行もできる
+
+permissions:
+  contents: read
+
+jobs:
+  delete-spam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 件名に [spam] が付いたメールを削除
+        env:
+          MAIL_USER: ${{ secrets.BIGLOBE_USER }}
+          MAIL_PASSWORD: ${{ secrets.BIGLOBE_PASSWORD }}
+        run: python3 delete_spam.py --provider biglobe --subject "[spam]" --delete --yes --show 100

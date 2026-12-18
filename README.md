@@ -10,12 +10,24 @@ python3 delete_spam.py --subject "[spam]" --delete   # 削除
 python3 delete_spam.py --subject "[spam]" --all-folders --delete   # 全フォルダ対象
 ```
 
+### 毎日自動で削除する（GitHub Actions）
+`.github/workflows/biglobe-spam.yml` が毎朝 6:13（日本時間）に上の削除を実行します。パソコンの電源は不要です。
+
+1. GitHub のこのリポジトリで Settings → Secrets and variables → Actions → New repository secret
+2. `BIGLOBE_USER` にメールアドレス、`BIGLOBE_PASSWORD` にメールパスワードを登録
+3. Actions タブ →「BIGLOBE [spam] 自動削除」→「Run workflow」で一度手動実行して、ログで結果を確認
+
+- 削除したメールの件名・差出人は、実行ログ（Actions タブ）で確認できます。
+- 定期実行は main ブランチにあるときだけ動きます。
+- リポジトリに 60 日間変更がないと GitHub が定期実行を止めることがあります。止まったら Actions タブで再開してください。
+
 ## iPhone の標準メールのアカウント：迷惑メールらしいものを探す
 iPhone の「メール」アプリは、iCloud・Gmail などのアカウントを表示しているだけです。
 そのアカウントのサーバーに直接つないで調べます。
 
 ```sh
 python3 delete_spam.py --provider softbank --detect               # @i.softbank.jp の場合
+python3 delete_spam.py --provider softbank --detect --delete --pick  # 一覧から番号で選んで削除
 python3 delete_spam.py --provider icloud --detect                 # 直近30日を調べて一覧表示
 python3 delete_spam.py --provider icloud --detect --move-to junk  # 迷惑メールフォルダへ移動
 python3 delete_spam.py --provider icloud --detect --delete        # 削除

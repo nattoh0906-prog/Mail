@@ -67,7 +67,7 @@ SKIP_FOLDER_HINTS = ["ゴミ箱", "削除済み", "送信済み", "下書き", "
 BRANDS = {
     "Amazon": (["amazon", "アマゾン", "prime会費", "prime料金", "prime月額", "プライム会費", "プライム特典", "プライム会員"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
     "楽天": (["楽天", "rakuten"], ["rakuten.co.jp", "rakuten.com", "rakuten-card.co.jp",
-                                   "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp"]),
+                                   "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp", "gnavi.co.jp"]),
     "Apple": (["apple", "icloud", "lcloud", "lcioud", "icioud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com", "appleid.com"]),
     "三井住友": (["三井住友", "smbc", "vpass"], ["smbc.co.jp", "smbc-card.com", "vpass.ne.jp",
                                               "smbc-fs.co.jp", "smbc-gp.co.jp"]),
@@ -78,31 +78,31 @@ BRANDS = {
     "au": (["au pay", "aupay", "auかんたん", "kddi"], ["au.com", "kddi.com", "auone.jp", "aupay.auone.jp"]),
     "ドコモ": (["docomo", "ドコモ"], ["docomo.ne.jp", "nttdocomo.co.jp", "smt.docomo.ne.jp",
                                     "netbk.co.jp", "d-card.jp", "dcard.docomo.ne.jp"]),
-    "イープラス": (["イープラス", "eplus", r"re:(?<![a-z0-9])e\+"], ["eplus.co.jp", "eplus.jp"]),
+    "イープラス": (["イープラス", r"re:(?<![a-z])eplus", r"re:(?<![a-z0-9])e\+"], ["eplus.co.jp", "eplus.jp"]),
     "ソフトバンク": (["softbank", "ソフトバンク"], ["softbank.jp", "softbank.ne.jp", "softbank.co.jp"]),
     "メルカリ": (["mercari", "メルカリ"], ["mercari.com", "mercari.jp", "merpay.com"]),
-    "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp", "ts3card.com"]),
+    "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp", "ts3card.com", "tscubic.com"]),
     "VISA": (["visa"], ["visa.co.jp", "visa.com"]),
     "イオン": (["イオンカード", "イオン銀行", "aeon"], ["aeon.co.jp", "aeonbank.co.jp", "aeon.com", "aeonfinancial.co.jp"]),
     "エポス": (["エポス", "epos"], ["eposcard.co.jp", "0101.co.jp"]),
-    "セゾン": (["セゾン", "saison"], ["saisoncard.co.jp", "saison.co.jp"]),
+    "セゾン": (["セゾン", "saison"], ["saisoncard.co.jp", "saison.co.jp", "saisonid.com"]),
     "国税庁": (["国税庁", "e-tax", "税務署", "税務行政", "所得税"], ["nta.go.jp", "e-tax.nta.go.jp"]),
     "ETC": (["etc利用", "etcサービス", "etc利用照会"], ["etc-meisai.jp", "go-etc.jp", "w-nexco.co.jp",
                                                        "c-nexco.co.jp", "e-nexco.co.jp"]),
     "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント", "jrpoint", "jrポイント", "jrepoint"],
-                 ["eki-net.com", "jreast.co.jp", "jrepoint.jp"]),
+                 ["eki-net.com", "jreast.co.jp", "jrepoint.jp", "suicapoint.com", "mobilesuica.com"]),
     "バクラク": (["バクラク", "layerx"], ["layerx.jp", "layerx.co.jp", "bakuraku.jp"]),
     "ヤマト運輸": (["ヤマト運輸", "クロネコ"], ["kuronekoyamato.co.jp", "yamato-hd.co.jp"]),
     "佐川急便": (["佐川急便", "sagawa"], ["sagawa-exp.co.jp"]),
     "Microsoft": (["microsoft", "マイクロソフト", "outlook"], ["microsoft.com", "outlook.com",
-                                                              "accountprotection.microsoft.com"]),
+                                                              "accountprotection.microsoft.com", "microsoftstoreemail.com"]),
     "Netflix": (["netflix", "ネットフリックス"], ["netflix.com"]),
     "BIGLOBE": (["biglobe", "ビッグローブ"], ["biglobe.ne.jp", "biglobe.co.jp"]),
     "デジタル庁": (["デジタル庁", "マイナポータル", "マイナンバー"], ["digital.go.jp", "myna.go.jp", "cao.go.jp"]),
     "ETCマイレージ": (["etcマイレージ"], ["smile-etc.jp"]),
     "協会けんぽ": (["協会けんぽ", "全国健康保険協会"], ["kyoukaikenpo.or.jp"]),
     "日本年金機構": (["年金機構", "ねんきん"], ["nenkin.go.jp"]),
-    "U-NEXT": (["u-next", "unext", "ユーネクスト"], ["unext.jp", "unext.co.jp"]),
+    "U-NEXT": (["u-next", "unext", "ユーネクスト"], ["unext.jp", "unext.co.jp", "unext-info.jp"]),
     "Uber": (["uber"], ["uber.com"]),
     "Nintendo": (["nintendo", "任天堂"], ["nintendo.co.jp", "nintendo.net", "nintendo.com"]),
     "YouTube": (["youtube"], ["youtube.com", "google.com"]),
@@ -364,6 +364,23 @@ def keyword_hit(keys, text: str) -> bool:
     return any(re.search(k[3:], text) if k.startswith("re:") else k in text for k in keys)
 
 
+# 件名でブランド名のすぐ後に来ても「なりすまし」ではない言葉（景品・キャンペーン・支払い方法の話）
+BRAND_CONTEXT_RE = re.compile(r"^.?(ギフト|gift|商品券|ポイント|ジャンボ|ぐるなび|でもっと|でお得|が当た|キャンペーン|"
+                              r"スーパーsale|sale|presents|会員さま限定|会員限定|ボーナス|払い|に交換|連携|×|x)")
+
+
+def brand_in_subject(keys, text: str) -> bool:
+    """件名にブランド名があり、それが景品やキャンペーンの話ではないか。"""
+    for k in keys:
+        pat = k[3:] if k.startswith("re:") else re.escape(k)
+        for m in re.finditer(pat, text):
+            before = text[max(0, m.start() - 1):m.start()]
+            if before in ("×", "x") or BRAND_CONTEXT_RE.match(text[m.end():m.end() + 12]):
+                continue
+            return True
+    return False
+
+
 def domain_of(addr: str) -> str:
     return addr.rsplit("@", 1)[-1].lower().strip(" >.") if "@" in addr else ""
 
@@ -437,12 +454,17 @@ def spam_score(msg):
     # 2. 送信元の認証失敗（なりすまし）
     auth = " ".join(str(v) for v in (msg.get_all("Authentication-Results") or [])).lower()
     rspf = " ".join(str(v).strip() for v in (msg.get_all("Received-SPF") or [])).lower()
+    # 転送などで本物のメールでも失敗と記録されることがある。リンクが全部送信元自身のサイトなら軽く見る
+    base = ".".join(from_domain.split(".")[-3:] if re.search(r"\.(co|ne|or|ac|go|ed|lg|gr)\.jp$", from_domain)
+                    else from_domain.split(".")[-2:]) if from_domain else ""
+    link_set = link_hosts(body_text(msg))
+    own_links_only = bool(base) and bool(link_set) and all(h == base or h.endswith("." + base) for h in link_set)
     if "dmarc=fail" in auth:
-        score += 3
+        score += 1 if own_links_only else 3
         reasons.append("送信元の認証に失敗（DMARC）")
     elif re.search(r"spf=(fail|softfail)", auth) \
             or re.match(r"(fail|softfail)", rspf) or "dkim=fail" in auth:
-        score += 2
+        score += 1 if own_links_only else 2
         reasons.append("送信元の認証に失敗（SPF/DKIM）")
 
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
@@ -452,7 +474,7 @@ def spam_score(msg):
     for brand, (keywords, legit) in BRANDS.items():
         keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
         in_name = keyword_hit(keys, name_l)
-        in_subject = keyword_hit(keys, subject_l)
+        in_subject = brand_in_subject(keys, subject_l)
         if not (in_name or in_subject) or known_company:
             continue
         if from_domain and domain_matches(from_domain, legit):
@@ -494,7 +516,7 @@ def spam_score(msg):
 
     # 3d. でたらめな文字列のドメイン（yejhryjxag.jiaozuocl.com など）
     labels = from_domain.split(".")[:-1]
-    if any(len(l) >= 6 and re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", l) for l in labels):
+    if any(len(l) >= 6 and re.search(r"[bcdfghjklmnpqrstvwxz]{5,}", l) for l in labels):
         score += 2
         reasons.append(f"でたらめな文字列のドメイン（{from_domain}）")
 
@@ -524,13 +546,15 @@ def spam_score(msg):
     if len(labels_all) >= (4 if two_level else 3):
         first = labels_all[0]
         if 2 <= len(first) <= 8 and re.search(r"\d", first) and re.search(r"[a-z]", first) \
-                and not re.fullmatch(r"(mail|mta|mx|smtp|send|news|mag|m|e)\d+", first):
+                and not known_company \
+                and not re.fullmatch(r"(mail|mta|mx|smtp|send|sender|news|mag|bounce|ma|ml|em|m|e)\d+", first):
             score += 2
             reasons.append(f"使い捨てのような送信元（{from_domain}）")
 
     # 3g. 個人名のようなアドレスで、会社・自治体・学校などのドメインから届いている
     #     （乗っ取られたアカウントからの送信によくある：shawshank-1994@bousai.city.kyoto.lg.jp など）
-    if local and not domain_matches(from_domain, PERSONAL_MAIL_DOMAINS) and not ROLE_WORDS.search(local):
+    if local and not known_company and not domain_matches(from_domain, PERSONAL_MAIL_DOMAINS) \
+            and not ROLE_WORDS.search(local):
         personal = (re.search(r"[a-z]{3,}", local) and re.search(r"\d{3,}", local)) \
             or len(re.findall(r"[-._]", local)) >= 2
         if personal:
@@ -542,7 +566,7 @@ def spam_score(msg):
             reasons.append(f"個人名のようなアドレスが {from_domain} から届いている")
 
     # 3i. 宅配・配送業者を名乗るが、送信元が宅配会社や大手通販ではない
-    if (re.search(r"(配送|配達|お荷物|お届け|荷物|宅配)", name) or re.search(r"(配送|配達|荷物|宅配|ご不在)", subject)) \
+    if (re.search(r"(配送|配達|お荷物|お届け|荷物|宅配)", name) or re.search(r"(配達|荷物|宅配便|ご不在)", subject)) \
             and from_domain \
             and not domain_matches(from_domain, DELIVERY_LEGIT) and not brand_hit and not known_company:
         score += 2
@@ -550,7 +574,11 @@ def spam_score(msg):
 
 
     # 3k. 何階層もある使い捨てのような送信元（png.2lsb.x.super.chance.time.co など）
-    if len(labels_all) - (1 if two_level else 0) >= 5 and not known_company and not domain_matches(from_domain, DELIVERY_LEGIT):
+    sub_labels = labels_all[:-3] if two_level else labels_all[:-2]
+    codey = any((len(l) <= 6 and re.search(r"\d", l)) or len(l) <= 2 for l in sub_labels
+                if not re.fullmatch(r"(mail|mta|mx|smtp|send|sender|news|mag|bounce|ma|ml|em|m|e)\d+", l))
+    if len(labels_all) - (1 if two_level else 0) >= 5 and codey and not known_company \
+            and not domain_matches(from_domain, DELIVERY_LEGIT):
         score += 2
         reasons.append(f"何階層もある使い捨てのような送信元（{from_domain}）")
 

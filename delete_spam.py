@@ -32,6 +32,7 @@ import imaplib
 import ipaddress
 import os
 import re
+import ssl
 import sys
 import unicodedata
 from email.header import decode_header
@@ -548,7 +549,24 @@ def apply_action(conn, raw_folder, uids, move_to):
     return done
 
 
-def write_json(path, provider, results):
+def connect(host, port, conn_factory=None):
+    """IMAP サーバーに暗号化して接続する。つながらなければ古い暗号方式でもう一度試す。"""
+    if conn_factory:
+        return conn_factory(host, port)
+    try:
+        return imaplib.IMAP4_SSL(host, port, timeout=30)
+    except ssl.SSLError as e:
+        print(f"  通常の暗号化で接続できませんでした（{e}）。古い方式で再試行します。")
+    except ConnectionResetError as e:
+        print(f"  接続が切られました（{e}）。古い方式で再試行します。")
+    ctx = ssl.create_default_context()
+    ctx.minimum_version = ssl.TLSVersion.TLSv1
+    ctx.maximum_version = ssl.TLSVersion.TLSv1_2
+    ctx.set_ciphers("DEFAULT:@SECLEVEL=0")
+    return imaplib.IMAP4_SSL(host, port, ssl_context=ctx, timeout=30)
+
+
+def write_json(path, provider, results, error=None, detail=None):
     """アプリが読む候補一覧を書き出す。"""
     import json
     items = []
@@ -570,6 +588,9 @@ def write_json(path, provider, results):
     data = {"provider": provider,
             "checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
             "items": items}
+    if error:
+        data["error"] = error
+        data["error_detail"] = detail
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
@@ -657,14 +678,24 @@ def main(argv=None, conn_factory=None):
         return 1
 
     print(f"{host} に接続中...")
-    conn = (conn_factory or imaplib.IMAP4_SSL)(host, port)
+    def fail(code, detail):
+        if args.json:
+            write_json(args.json, args.provider, {}, error=code, detail=detail)
+        return 1
+
+    try:
+        conn = connect(host, port, conn_factory)
+    except (OSError, imaplib.IMAP4.error) as e:
+        print(f"メールサーバー {host} につながりませんでした: {e!r}")
+        print("サーバーが海外（GitHub など）からの接続を受け付けていない可能性があります。")
+        return fail("connect_failed", f"{type(e).__name__}: {e}")
     try:
         try:
             conn.login(user, password)
         except imaplib.IMAP4.error as e:
             print(f"ログインに失敗しました: {e}")
             print(f"メールアドレスとパスワードを確認してください。パスワード: {pw_hint}")
-            return 1
+            return fail("login_failed", str(e))
 
         folders = list_folders(conn)
         if args.list_folders:

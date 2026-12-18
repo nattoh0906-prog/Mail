@@ -76,8 +76,10 @@ jobs:
           printf '{"provider":"%s","checked_at":"%s","items":[],"error":"not_configured"}\n' \
             "$PROVIDER" "$(date -u +%Y-%m-%dT%H:%M:%S+00:00)" > "out/$PROVIDER.json"
       - name: 候補一覧を data ブランチに保存
+        if: always()
         run: |
           set -e
+          [ -f "out/$PROVIDER.json" ] || { echo "保存するファイルがありません"; exit 0; }
           REPO="$GITHUB_REPOSITORY"
           FILE="candidates/$PROVIDER.json"
           if ! gh api "repos/$REPO/branches/data" >/dev/null 2>&1; then

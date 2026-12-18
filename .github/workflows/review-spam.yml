@@ -80,7 +80,9 @@ jobs:
           fi
       - name: 全メールの点数を表示（調整用）
         if: steps.check.outputs.skip != 'true' && env.ACTION == 'debug'
-        run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 5000
+        run: |
+          if [ -n "$UIDS" ]; then python3 dump_mail.py "$UIDS"; else
+            python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 5000; fi
       - name: 迷惑メールの候補を調べる
         if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug' && steps.del.outputs.pruned != 'true'
         run: |

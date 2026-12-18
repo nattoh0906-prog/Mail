@@ -1,6 +1,6 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-18T19:35:28+00:00",
+ "checked_at": "2026-12-18T19:53:41+00:00",
  "items": [
   {
    "uid": "81587",
@@ -84,19 +84,6 @@
    "reasons": [
     "送信元の認証に失敗（SPF/DKIM）",
     "件名に「Amazon」があるが送信元が cocolozashi.co.jp"
-   ]
-  },
-  {
-   "uid": "74283",
-   "folder": "INBOX",
-   "date": "2025-07-15T09:51:15+00:00",
-   "name": "オートバックスグループ",
-   "address": "ab-group_mail@pub.autobacs.com",
-   "subject": "【大チャンス！】Nintendo Switchが当たる！夏のカーライフはオートバックスで！",
-   "score": 4,
-   "reasons": [
-    "件名に「Nintendo」があるが送信元が pub.autobacs.com",
-    "あおり文句（「当選」など 1 種類）"
    ]
   },
   {
@@ -494,33 +481,6 @@
    ]
   },
   {
-   "uid": "67829",
-   "folder": "INBOX",
-   "date": "2025-01-19T20:14:34+08:00",
-   "name": "PayPay",
-   "address": "paypay-customer@epark.jp",
-   "subject": "2025年！PayPayで最大25,000円分のポイントが当たるチャンス！",
-   "score": 7,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "「PayPay」を名乗っているが送信元が epark.jp",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "67700",
-   "folder": "INBOX",
-   "date": "2025-01-14T19:07:12-06:00",
-   "name": "すかいらーく",
-   "address": "mail@ml.skylark.co.jp",
-   "subject": "【最大100%ポイントバック⁉️】当選確率2分の1！ポイントバックキャンペーンは本日23時59分まで😆✨『実質本日最終日』最大53%OFFの楽天お買い物マラソン開催中💖",
-   "score": 4,
-   "reasons": [
-    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
    "uid": "67621",
    "folder": "INBOX",
    "date": "2025-01-13T16:38:26+09:00",
@@ -693,19 +653,6 @@
    ]
   },
   {
-   "uid": "61620",
-   "folder": "INBOX",
-   "date": "2024-08-09T19:07:44-06:00",
-   "name": "すかいらーく",
-   "address": "mail@ml.skylark.co.jp",
-   "subject": "🔥1等当選で実質無料のチャンス🔥＼衝撃の1個約25円！『バーミヤン餃子』が3,000円OFF👀✨／楽天お買い物マラソンは11日（日）01：59まで💖",
-   "score": 4,
-   "reasons": [
-    "件名に「楽天」があるが送信元が ml.skylark.co.jp",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
    "uid": "61445",
    "folder": "INBOX",
    "date": "2024-08-05T03:33:54+09:00",
@@ -719,19 +666,6 @@
    ]
   },
   {
-   "uid": "61218",
-   "folder": "INBOX",
-   "date": "2024-07-29T13:59:32+09:00",
-   "name": "食べログ",
-   "address": "info-noreply@tabelog.com",
-   "subject": "【再送・要対応】Facebookアカウント連携終了に伴うログイン設定のお願い（8/4まで）",
-   "score": 5,
-   "reasons": [
-    "件名に「Facebook」があるが送信元が tabelog.com",
-    "あおり文句（「重要なお知らせ」など 2 種類）"
-   ]
-  },
-  {
    "uid": "61170",
    "folder": "INBOX",
    "date": "2024-07-27T13:39:00+09:00",
@@ -741,32 +675,6 @@
    "score": 4,
    "reasons": [
     "「三井住友」を名乗っているが送信元が statement-vpas.com"
-   ]
-  },
-  {
-   "uid": "61031",
-   "folder": "INBOX",
-   "date": "2024-07-22T15:50:51+09:00",
-   "name": "食べログ",
-   "address": "info-noreply@tabelog.com",
-   "subject": "【再送・要対応】Facebookアカウント連携終了に伴うログイン設定のお願い（8/4まで）",
-   "score": 5,
-   "reasons": [
-    "件名に「Facebook」があるが送信元が tabelog.com",
-    "あおり文句（「重要なお知らせ」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "60875",
-   "folder": "INBOX",
-   "date": "2024-07-16T22:26:12+00:00",
-   "name": "TP-Link",
-   "address": "marketing.jp@newsletter.tp-link.com",
-   "subject": "【いよいよ開催！】Amazonプライムデー",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
-    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
    ]
   },
   {
@@ -783,19 +691,6 @@
    ]
   },
   {
-   "uid": "60699",
-   "folder": "INBOX",
-   "date": "2024-07-11T05:57:06+00:00",
-   "name": "TP-Link",
-   "address": "marketing.jp@newsletter.tp-link.com",
-   "subject": "Amazonプライムデー先行セール7/11（木）スタート！🎉",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
-    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
-   ]
-  },
-  {
    "uid": "60579",
    "folder": "INBOX",
    "date": "2024-07-06T23:53:11+09:00",
@@ -807,19 +702,6 @@
     "「メルカリ」を名乗っているが送信元が ekosistr.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「アカウントの⁤使用を停止」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "60492",
-   "folder": "INBOX",
-   "date": "2024-07-04T13:43:45+09:00",
-   "name": "食べログ",
-   "address": "info-noreply@tabelog.com",
-   "subject": "【重要】Facebookアカウント連携終了に伴うログイン設定のお願い（8/4まで）",
-   "score": 5,
-   "reasons": [
-    "件名に「Facebook」があるが送信元が tabelog.com",
-    "あおり文句（「重要なお知らせ」など 2 種類）"
    ]
   },
   {
@@ -1174,71 +1056,6 @@
    ]
   },
   {
-   "uid": "56210",
-   "folder": "INBOX",
-   "date": "2023-12-01T03:34:40+00:00",
-   "name": "TP-Link",
-   "address": "marketing.jp@newsletter.tp-link.com",
-   "subject": "Amazon Black Friday本日まで！",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
-    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
-   ]
-  },
-  {
-   "uid": "56102",
-   "folder": "INBOX",
-   "date": "2023-11-24T14:32:22+00:00",
-   "name": "TP-Link",
-   "address": "marketing.jp@newsletter.tp-link.com",
-   "subject": "Amazon Black Friday開催！",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が newsletter.tp-link.com",
-    "アドレスに別のドメイン名（marketing.jp）を埋め込んでいる"
-   ]
-  },
-  {
-   "uid": "55979",
-   "folder": "INBOX",
-   "date": "2023-11-19T09:49:13+08:00",
-   "name": "さくらインターネット",
-   "address": "support@sakura.ad.jp",
-   "subject": "11月度 クレジットカード決済のお知らせ [請求書No.30302996]",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "あおり文句（「お支払い方法へは変更」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "55959",
-   "folder": "INBOX",
-   "date": "2023-11-18T10:59:55+08:00",
-   "name": "さくらインターネット",
-   "address": "support@sakura.ad.jp",
-   "subject": "11月度 クレジットカード決済のお知らせ [請求書No.30302996]",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "あおり文句（「お支払い方法へは変更」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "55815",
-   "folder": "INBOX",
-   "date": "2023-11-10T10:47:23+09:00",
-   "name": "さとふる通信",
-   "address": "com@satofull.co.jp",
-   "subject": "＼明日11日(土)限定開催！／最大25％もらえる3＋8で11日限定キャンペーン【さとふる通信】号外",
-   "score": 6,
-   "reasons": [
-    "件名に「イープラス」があるが送信元が satofull.co.jp",
-    "あおり文句（「本人確認」など 3 種類）"
-   ]
-  },
-  {
    "uid": "55342",
    "folder": "INBOX",
    "date": "2023-10-17T19:49:40+00:00",
@@ -1399,32 +1216,6 @@
    ]
   },
   {
-   "uid": "51357",
-   "folder": "INBOX",
-   "date": "2023-04-05T13:26:39+09:00",
-   "name": "タイムズクラブ",
-   "address": "magazine@timesclub.jp",
-   "subject": "【4/16まで】超ペイペイジャンボ開催中＆PayPayで精算可能／タイムズクラブアプリ",
-   "score": 5,
-   "reasons": [
-    "件名に「PayPay」があるが送信元が timesclub.jp",
-    "あおり文句（「ポイントの確認/交換」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "51024",
-   "folder": "INBOX",
-   "date": "2023-03-15T08:39:40+09:00",
-   "name": "タイムズクラブ",
-   "address": "magazine@timesclub.jp",
-   "subject": "タイムズクラブアプリ／PayPayで精算可能＆超ペイペイジャンボ開催中！",
-   "score": 5,
-   "reasons": [
-    "件名に「PayPay」があるが送信元が timesclub.jp",
-    "あおり文句（「ポイントの確認/交換」など 2 種類）"
-   ]
-  },
-  {
    "uid": "50777",
    "folder": "INBOX",
    "date": "2023-02-28T10:52:44+09:00",
@@ -1486,45 +1277,6 @@
     "「Amazon」を名乗っているが送信元が momoxinxi.com",
     "あおり文句（「アカウントの利用制限」など 3 種類）",
     "怪しいドメイン（www.amzano.co.ip.datyline.shop）"
-   ]
-  },
-  {
-   "uid": "50040",
-   "folder": "INBOX",
-   "date": "2023-01-12T13:13:14+09:00",
-   "name": "タイムズクラブ",
-   "address": "magazine@timesclub.jp",
-   "subject": "タイムズクラブアプリで「PayPay」が利用可能に！",
-   "score": 5,
-   "reasons": [
-    "件名に「PayPay」があるが送信元が timesclub.jp",
-    "あおり文句（「ポイントの確認/交換」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "49685",
-   "folder": "INBOX",
-   "date": "2022-12-19T18:05:45+09:00",
-   "name": "ファミマＴカードメール",
-   "address": "mail@ft.family.co.jp",
-   "subject": "【重要】Apple Payに関するご案内",
-   "score": 5,
-   "reasons": [
-    "件名に「Apple」があるが送信元が ft.family.co.jp",
-    "あおり文句（「重要なお知らせ」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "49144",
-   "folder": "INBOX",
-   "date": "2022-11-16T09:29:30+09:00",
-   "name": "タイムズクラブ",
-   "address": "magazine@timesclub.jp",
-   "subject": "繋がろうシェアしよう★Instagramはじめました",
-   "score": 5,
-   "reasons": [
-    "件名に「Instagram」があるが送信元が timesclub.jp",
-    "あおり文句（「ポイントの確認/交換」など 2 種類）"
    ]
   },
   {
@@ -3459,20 +3211,6 @@
    ]
   },
   {
-   "uid": "37474",
-   "folder": "INBOX",
-   "date": "2020-10-30T00:55:30+00:00",
-   "name": "さんかく屋根の下 事務局",
-   "address": "noreply@komeda-sankaku.com",
-   "subject": "仮登録のお知らせ／さんかく屋根の下",
-   "score": 5,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "あおり文句（「24時間以内」など 1 種類）",
-    "本文で「Apple」を名乗っているが送信元が komeda-sankaku.com"
-   ]
-  },
-  {
    "uid": "36777",
    "folder": "INBOX",
    "date": "2020-08-30T23:35:11+09:00",
@@ -3713,46 +3451,6 @@
    ]
   },
   {
-   "uid": "36264",
-   "folder": "INBOX",
-   "date": "2020-07-08T10:09:57+09:00",
-   "name": "三井住友銀行",
-   "address": "smbc_info@ra.smbc.co.jp",
-   "subject": "＜重要＞【三井住友銀行】2020年7月より、インターネットバンキングでの一部お取引でセキュリティ強化を行います。",
-   "score": 4,
-   "reasons": [
-    "返信先が別ドメイン（ar.smbc.co.jp）",
-    "あおり文句（「本人確認」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "36207",
-   "folder": "INBOX",
-   "date": "2020-06-30T14:01:23+00:00",
-   "name": "PayPal",
-   "address": "paypal@mail.paypal.com",
-   "subject": "[PayPal] 澤野様, お急ぎください！500円割引クーポンのご利用期限が近づいています。",
-   "score": 5,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "あおり文句（「期限が近づ」など 1 種類）",
-    "本文で「BIGLOBE」を名乗っているが送信元が mail.paypal.com"
-   ]
-  },
-  {
-   "uid": "36194",
-   "folder": "INBOX",
-   "date": "2020-06-28T10:10:09+09:00",
-   "name": "",
-   "address": "olentry_sy@vpass.ne.jp",
-   "subject": "【Ｖｉｓａ　ＬＩＮＥ　Ｐａｙ　カード】ご入会審査結果のお知らせ",
-   "score": 4,
-   "reasons": [
-    "「VISA」の名前を全角や数字で崩して表記",
-    "返信先が別ドメイン（smbc-card.com）"
-   ]
-  },
-  {
    "uid": "36148",
    "folder": "INBOX",
    "date": "2020-06-24T14:48:08+09:00",
@@ -3794,19 +3492,6 @@
    ]
   },
   {
-   "uid": "36014",
-   "folder": "INBOX",
-   "date": "2020-06-08T17:00:00+09:00",
-   "name": "ソフトバンクロボティクスキャンペーン事務局",
-   "address": "softbankrobotics_promotion@mb.softbank.co.jp",
-   "subject": "施設を応援しよう。隠れダスト対策施設の利用券10万人に当たるキャンペーン",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
    "uid": "36001",
    "folder": "INBOX",
    "date": "2020-06-06T08:09:06+09:00",
@@ -3818,45 +3503,6 @@
     "使い捨てのような送信元（q01.axv01.work）",
     "短縮 URL のリンク",
     "怪しいドメイン（q01.axv01.work）"
-   ]
-  },
-  {
-   "uid": "35937",
-   "folder": "INBOX",
-   "date": "2020-05-28T09:32:00+00:00",
-   "name": "ニフティ温泉",
-   "address": "onsen_mps@list.nifty.co.jp",
-   "subject": "【ニフティ温泉】注目！営業しているスーパー銭湯や日帰り温泉が簡単に分かる！コロナ対策も！",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "あおり文句（「緊急」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "35858",
-   "folder": "INBOX",
-   "date": "2020-05-16T07:04:31+00:00",
-   "name": "ドミノ・ピザ ジャパン",
-   "address": "mail@dominos.jp",
-   "subject": "◆ドミノ・ピザのネット注文◆商品が出来上がります",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "あおり文句（「ご注文について」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "35856",
-   "folder": "INBOX",
-   "date": "2020-05-16T06:30:35+00:00",
-   "name": "ドミノ・ピザ ジャパン",
-   "address": "mail@dominos.jp",
-   "subject": "◆ドミノ・ピザのネット注文◆ ご注文ありがとうございました",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "あおり文句（「ご注文について」など 1 種類）"
    ]
   },
   {
@@ -3911,19 +3557,6 @@
    "reasons": [
     "送信元の認証に失敗（SPF/DKIM）",
     "怪しいドメイン（mtdata.ru, ww.zapilili.ru, zagony.ru）"
-   ]
-  },
-  {
-   "uid": "35757",
-   "folder": "INBOX",
-   "date": "2020-05-01T17:00:00+09:00",
-   "name": "ソフトバンクロボティクスキャンペーン事務局",
-   "address": "softbankrobotics_promotion@mb.softbank.co.jp",
-   "subject": "隠れダスト対策施設の利用券10万人に当たるキャンペーン！",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "あおり文句（「当選」など 1 種類）"
    ]
   },
   {
@@ -4114,19 +3747,6 @@
    "reasons": [
     "使い捨てのような送信元（x03.spotmail.work）",
     "怪しいドメイン（card.getgetmail.work, x03.spotmail.work）"
-   ]
-  },
-  {
-   "uid": "34705",
-   "folder": "INBOX",
-   "date": "2019-12-17T14:48:19+09:00",
-   "name": "auからの重要なお知らせ",
-   "address": "info@au-cs.ezweb.ne.jp",
-   "subject": "【重要】BIGLOBE会員の方へのau IDのお知らせとパスワード設定のお願い",
-   "score": 4,
-   "reasons": [
-    "件名に「BIGLOBE」があるが送信元が au-cs.ezweb.ne.jp",
-    "あおり文句（「【重要】」など 1 種類）"
    ]
   },
   {
@@ -4665,97 +4285,6 @@
    ]
   },
   {
-   "uid": "33270",
-   "folder": "INBOX",
-   "date": "2019-07-02T11:58:00+00:00",
-   "name": "Mtf Biglobe Ne (via Crashlytics)",
-   "address": "apps@crashlytics.com",
-   "subject": "渡部歩公式 v1.0 (5) for iOS is ready to test",
-   "score": 5,
-   "reasons": [
-    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
-    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
-   ]
-  },
-  {
-   "uid": "33244",
-   "folder": "INBOX",
-   "date": "2019-06-30T07:55:27+00:00",
-   "name": "Mtf Biglobe Ne (via Crashlytics)",
-   "address": "apps@crashlytics.com",
-   "subject": "渡部歩公式 v1.0 (4) for iOS is ready to test",
-   "score": 5,
-   "reasons": [
-    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
-    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
-   ]
-  },
-  {
-   "uid": "33214",
-   "folder": "INBOX",
-   "date": "2019-06-28T11:39:00+00:00",
-   "name": "Mtf Biglobe Ne (via Crashlytics)",
-   "address": "apps@crashlytics.com",
-   "subject": "渡部歩公式 v1.0 (3) for iOS is ready to test",
-   "score": 5,
-   "reasons": [
-    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
-    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
-   ]
-  },
-  {
-   "uid": "33213",
-   "folder": "INBOX",
-   "date": "2019-06-28T11:30:43+00:00",
-   "name": "Mtf Biglobe Ne (via Crashlytics)",
-   "address": "apps@crashlytics.com",
-   "subject": "渡部歩公式 v1.0 (2) for iOS is ready to test",
-   "score": 5,
-   "reasons": [
-    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
-    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
-   ]
-  },
-  {
-   "uid": "33191",
-   "folder": "INBOX",
-   "date": "2019-06-27T19:02:41+09:00",
-   "name": "ソフトバンクオンラインショップinfo（送信専用）",
-   "address": "onlineshop-support@mb.softbank.co.jp",
-   "subject": "【ソフトバンクオンラインショップ】メルマガ配信停止お手続きURLのご連絡",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "あおり文句（「24時間以内」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "33183",
-   "folder": "INBOX",
-   "date": "2019-06-27T06:03:42+00:00",
-   "name": "Mtf Biglobe Ne (via Crashlytics)",
-   "address": "apps@crashlytics.com",
-   "subject": "渡部歩公式 v1.0 (1) has been updated for you",
-   "score": 5,
-   "reasons": [
-    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
-    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
-   ]
-  },
-  {
-   "uid": "33180",
-   "folder": "INBOX",
-   "date": "2019-06-27T06:02:30+00:00",
-   "name": "Mtf Biglobe Ne (via Crashlytics)",
-   "address": "apps@crashlytics.com",
-   "subject": "You’ve been invited to test 渡部歩公式",
-   "score": 5,
-   "reasons": [
-    "「BIGLOBE」を名乗っているが送信元が crashlytics.com",
-    "返信先が別ドメイン（mtf.biglobe.ne.jp）"
-   ]
-  },
-  {
    "uid": "32632",
    "folder": "INBOX",
    "date": "2019-04-01T21:38:52+09:00",
@@ -4844,33 +4373,6 @@
    ]
   },
   {
-   "uid": "31703",
-   "folder": "INBOX",
-   "date": "2018-10-12T16:54:04+09:00",
-   "name": "シマンテックストアインフォメーション",
-   "address": "information@mail.nortonstore.jp",
-   "subject": "【ノートンから重要なお知らせ】データ漏洩情報：Facebookアカウント5,000万件流出について",
-   "score": 7,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "件名に「Facebook」があるが送信元が mail.nortonstore.jp",
-    "あおり文句（「重要なお知らせ」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "31602",
-   "folder": "INBOX",
-   "date": "2018-09-20T18:00:00+09:00",
-   "name": "DiDiキャンペーン事務局",
-   "address": "didi_promotion@mb.softbank.co.jp",
-   "subject": "アプリ事前登録＆シェアでもらえる！ 最大3,000円分のタクシー無料クーポン！",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "返信先が別ドメイン（g.softbank.co.jp）"
-   ]
-  },
-  {
    "uid": "29869",
    "folder": "INBOX",
    "date": "2017-11-15T16:51:09+09:00",
@@ -4882,45 +4384,6 @@
     "送信元の認証に失敗（SPF/DKIM）",
     "返信先が別ドメイン（address）",
     "あおり文句（「無料プレゼント」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "29859",
-   "folder": "INBOX",
-   "date": "2017-11-14T14:05:19+09:00",
-   "name": "JALマイレージバンク",
-   "address": "jmbcyberflash@jmb.jal.com",
-   "subject": "【重要なお知らせ】旅客サービスシステムの刷新に伴うサービスの一時停止について",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「重要なお知らせ」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "29295",
-   "folder": "INBOX",
-   "date": "2017-08-28T13:29:56+09:00",
-   "name": "Ｇポイント【おトク情報】",
-   "address": "gnews@g-plan.net",
-   "subject": "BIGLOBE利用料金が値引きに!?【7,500円相当】が対象者全員にもらえる！",
-   "score": 4,
-   "reasons": [
-    "件名に「BIGLOBE」があるが送信元が g-plan.net",
-    "あおり文句（「ご利用可能枠」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "29042",
-   "folder": "INBOX",
-   "date": "2017-08-01T13:56:46+09:00",
-   "name": "",
-   "address": "info@g-plan.net",
-   "subject": "【保存版】BIGLOBE IDで「Ｇポイント」をご利用いただけます ",
-   "score": 4,
-   "reasons": [
-    "件名に「BIGLOBE」があるが送信元が g-plan.net",
-    "あおり文句（「ポイント交換」など 1 種類）"
    ]
   }
  ]

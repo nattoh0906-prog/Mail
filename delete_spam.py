@@ -573,11 +573,12 @@ def main(argv=None, conn_factory=None):
     host = args.host or host
     if args.pick and args.yes:
         p.error("--pick と --yes は一緒に使えません")
-    if not sys.stdin.isatty() and not (args.user and os.environ.get("MAIL_PASSWORD")):
-        print("メールアドレス（MAIL_USER）とパスワード（MAIL_PASSWORD）が設定されていません。")
+    try:
+        user = args.user or input("ユーザー名（メールアドレス）: ").strip()
+        password = os.environ.get("MAIL_PASSWORD") or getpass.getpass(f"パスワード（{pw_hint}）: ")
+    except EOFError:
+        print("\nユーザー名（MAIL_USER）とパスワード（MAIL_PASSWORD）が設定されていません。")
         return 1
-    user = args.user or input("メールアドレス: ").strip()
-    password = os.environ.get("MAIL_PASSWORD") or getpass.getpass(f"パスワード（{pw_hint}）: ")
 
     print(f"{host} に接続中...")
     conn = (conn_factory or imaplib.IMAP4_SSL)(host, port)

@@ -1,6 +1,6 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-18T16:54:47+00:00",
+ "checked_at": "2026-12-18T16:56:41+00:00",
  "items": [],
  "error": "login_failed",
  "error_detail": "b'Invalid user name or password'"

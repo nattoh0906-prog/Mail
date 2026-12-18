@@ -68,7 +68,7 @@ BRANDS = {
     "Amazon": (["amazon", "アマゾン", "prime会費", "prime料金", "prime月額", "プライム会費", "プライム特典", "プライム会員"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
     "楽天": (["楽天", "rakuten"], ["rakuten.co.jp", "rakuten.com", "rakuten-card.co.jp",
                                    "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp"]),
-    "Apple": (["apple", "icloud", "lcloud", "lcioud", "icioud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com"]),
+    "Apple": (["apple", "icloud", "lcloud", "lcioud", "icioud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com", "appleid.com"]),
     "三井住友": (["三井住友", "smbc", "vpass"], ["smbc.co.jp", "smbc-card.com", "vpass.ne.jp",
                                               "smbc-fs.co.jp", "smbc-gp.co.jp"]),
     "三菱UFJ": (["三菱ufj", "mufg"], ["mufg.jp", "bk.mufg.jp", "cr.mufg.jp"]),
@@ -115,7 +115,9 @@ BRANDS = {
     "Spotify": (["spotify"], ["spotify.com"]),
     "ANA": (["anaのマイレージ", "anaマイレージ", "全日空", "anaマイル"], ["ana.co.jp", "121.ana.co.jp"]),
     "JAL": (["jalマイレージ", "日本航空", "jalマイル"], ["jal.co.jp", "jal.com"]),
-    "タカシマヤ": (["タカシマヤ", "高島屋", "takashimaya"], ["takashimaya.co.jp", "takashimaya-card.co.jp"]),
+    "タカシマヤ": (["タカシマヤカード", "高島屋カード", "takashimaya-card"], ["takashimaya.co.jp", "takashimaya-card.co.jp"]),
+    "ビューカード": (["ビューカード", "viewcard"], ["viewcard.co.jp", "jreast.co.jp"]),
+    "UCカード": (["ucカード", "uccard"], ["uccard.co.jp"]),
     "官公庁": (["厚生労働省", "総務省", "警察庁", "財務省", "法務省"], ["go.jp"]),
 }
 
@@ -166,7 +168,7 @@ SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.g
               "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
 SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
                    "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq",
-                   "tokyo", "shop", "online", "site", "store", "life", "live", "today", "asia", "info", "cc", "ru"}
+                   "tokyo", "shop", "online", "site", "store", "life", "live", "today", "asia", "cc", "ru"}
 
 # 宅配・通販の本物の送信元（「配送」「お荷物」を名乗るメールがここ以外から来たら怪しい）
 DELIVERY_LEGIT = ["kuronekoyamato.co.jp", "yamato-hd.co.jp", "sagawa-exp.co.jp", "japanpost.jp",
@@ -326,15 +328,17 @@ HOMOGLYPHS = str.maketrans({
 })
 
 # 見えない文字・文字の向きを変える制御文字（「⁦i‮duolC⁩」→ 画面では iCloud に見える）
-INVISIBLE_RE = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad\u034f\u180e"
-                          "\ufe00-\ufe0f\U000e0000-\U000e01ef]")
+INVISIBLE_RE = re.compile("[\u200b\u200c\u200e\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad\u034f\u180e"
+                          "\ufe00-\ufe0d\U000e0000-\U000e01ef]")
+# 比較の前に取り除くだけの文字（絵文字の ⚠️ などに付く普通の記号。混ざっていても怪しくはない）
+STRIP_RE = re.compile("[\u200d\ufe0e\ufe0f]")
 # 文字に重ねる記号（J̲C̲B̲ の下線、Amazǒn の ˇ など）。日本語の濁点・半濁点は残す
 COMBINING_RE = re.compile("[\u0300-\u036f\u1ab0-\u1aff\u1dc0-\u1dff\u20d0-\u20ff\ufe20-\ufe2f]")
 
 
 def normalize(text: str) -> str:
     """全角→半角、小文字化、空白除去、0→o などの「似せ文字」を戻す（Ａｍａｚ０ｎ → amazon）。"""
-    t = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", text))
+    t = unicodedata.normalize("NFKC", STRIP_RE.sub("", INVISIBLE_RE.sub("", text)))
     t = COMBINING_RE.sub("", unicodedata.normalize("NFD", t))
     t = unicodedata.normalize("NFC", t).lower().translate(HOMOGLYPHS)
     t = re.sub(r"\s+", "", t)
@@ -496,7 +500,9 @@ def spam_score(msg):
 
     # 3f. 使い捨てのサブドメイン（k88.xxx.tokyo、9b18.xxx.com、vy5agc.xxx.com など）
     labels_all = from_domain.split(".")
-    if len(labels_all) >= 3:
+    # co.jp や com.au のような 2 段の末尾なら、会社名の部分を除いて 4 段以上のときだけ見る
+    two_level = re.search(r"\.(co|ne|or|ac|go|ed|lg|gr|ad|com|net|org)\.[a-z]{2}$", from_domain)
+    if len(labels_all) >= (4 if two_level else 3):
         first = labels_all[0]
         if 2 <= len(first) <= 8 and re.search(r"\d", first) and re.search(r"[a-z]", first) \
                 and not re.fullmatch(r"(mail|mta|mx|smtp|send|news|mag|m|e)\d+", first):

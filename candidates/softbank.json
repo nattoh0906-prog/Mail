@@ -1,6 +1,6 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-18T17:50:57+00:00",
+ "checked_at": "2026-12-18T17:58:03+00:00",
  "items": [
   {
    "uid": "23464",
@@ -172,9 +172,9 @@
    "uid": "23452",
    "folder": "INBOX",
    "date": "2026-11-17T06:36:25+09:00",
-   "name": "lCIoud カスタマーサポート",
+   "name": "lCIoud カ‍スタマー‍サポート",
    "address": "hmatsuda@royalde.com.tr",
-   "subject": "【Apple】お支払い方法のご確認手続き",
+   "subject": "【Apple】お支払‍い方法のご確認手続き",
    "score": 13,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
@@ -204,7 +204,7 @@
    "date": "2026-11-16T16:01:45+09:00",
    "name": "",
    "address": "imada.kunihiko@yk-c.jp",
-   "subject": "ヤマト運輸（お荷物配送）",
+   "subject": "ヤマ‍‍‍‍‍‍ト運‍‍‍‍‍‍輸（お荷‍‍‍‍‍‍物配‍‍‍‍‍‍送）",
    "score": 11,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
@@ -260,7 +260,7 @@
    "uid": "23446",
    "folder": "INBOX",
    "date": "2026-11-15T23:54:21+09:00",
-   "name": "lCIoud カスタマーサポート",
+   "name": "lCIo‍ud カ‍スタマーサポート",
    "address": "m-takamura@scanimate.net",
    "subject": "【Apple Account】iCloudストレージのお支払いについて",
    "score": 10,
@@ -381,7 +381,7 @@
    "uid": "23438",
    "folder": "INBOX",
    "date": "2026-11-15T04:06:33+09:00",
-   "name": "lCIoud カスタマーサポート",
+   "name": "lCI‍oud カスタマーサポート",
    "address": "maikichi@baasar.com",
    "subject": "お支払い方法の確認が必要です",
    "score": 10,
@@ -412,7 +412,7 @@
    "date": "2026-11-14T16:27:24+09:00",
    "name": "",
    "address": "strong-and-brave1@rio-hotels.co.jp",
-   "subject": "ヤマト運輸（お荷物配送）",
+   "subject": "ヤマ‍‍‍‍‍‍ト運‍‍‍‍‍‍輸（お荷‍‍‍‍‍‍物配‍‍‍‍‍‍送）",
    "score": 10,
    "reasons": [
     "送信元の認証に失敗（SPF/DKIM）",
@@ -646,12 +646,11 @@
    "name": "【アマ ゾン】 サイト 公式",
    "address": "shopping@japanet.co.jp",
    "subject": "Amazonプライム会員の資格を終了する",
-   "score": 11,
+   "score": 9,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
     "「Amazon」を名乗っているが送信元が japanet.co.jp",
-    "あおり文句（「お支払い方法の更新」など 2 種類）",
-    "怪しいドメイン（jiaozhou.info）"
+    "あおり文句（「お支払い方法の更新」など 2 種類）"
    ]
   },
   {
@@ -673,11 +672,10 @@
    "name": "自動配信メール",
    "address": "apwfr_eeqg@catpoweronsite.com",
    "subject": "ご確認ください：保有マイル期限のチェック（ANAのマイレージバンク）",
-   "score": 8,
+   "score": 6,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
-    "件名に「ANA」があるが送信元が catpoweronsite.com",
-    "怪しいドメイン（metapersonalagent1.info）"
+    "件名に「ANA」があるが送信元が catpoweronsite.com"
    ]
   },
   {
@@ -686,7 +684,7 @@
    "date": "2026-10-27T12:06:23+09:00",
    "name": "",
    "address": "hiderror_moonwing@itsev.sakura.ne.jp",
-   "subject": "ヤマト運輸（お荷物配送）",
+   "subject": "ヤマ‍‍‍‍‍‍ト運‍‍‍‍‍‍輸（お荷‍‍‍‍‍‍物配‍‍‍‍‍‍送）",
    "score": 11,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
@@ -702,11 +700,10 @@
    "name": "Apple Account",
    "address": "invoice@deals.yamesf.info",
    "subject": "iCloud+",
-   "score": 9,
+   "score": 7,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
-    "「Apple」を名乗っているが送信元が deals.yamesf.info",
-    "怪しいドメイン（deals.yamesf.info）"
+    "「Apple」を名乗っているが送信元が deals.yamesf.info"
    ]
   },
   {
@@ -716,10 +713,9 @@
    "name": "Apple Account",
    "address": "noreply@teamfeed.ewdnt.info",
    "subject": "iCloud+",
-   "score": 6,
+   "score": 4,
    "reasons": [
-    "「Apple」を名乗っているが送信元が teamfeed.ewdnt.info",
-    "怪しいドメイン（teamfeed.ewdnt.info）"
+    "「Apple」を名乗っているが送信元が teamfeed.ewdnt.info"
    ]
   },
   {
@@ -729,10 +725,9 @@
    "name": "U-NEXT",
    "address": "noreply@rewardmailer.bpprs.info",
    "subject": "【U-NEXT】今月分の決済を完了できませんでした",
-   "score": 6,
+   "score": 4,
    "reasons": [
-    "「U-NEXT」を名乗っているが送信元が rewardmailer.bpprs.info",
-    "怪しいドメイン（rewardmailer.bpprs.info）"
+    "「U-NEXT」を名乗っているが送信元が rewardmailer.bpprs.info"
    ]
   },
   {
@@ -742,11 +737,10 @@
    "name": "Netflix",
    "address": "noreply@booklet.okcsg.info",
    "subject": "Netflix のお支払いが完了していません",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "「Netflix」を名乗っているが送信元が booklet.okcsg.info",
-    "あおり文句（「お支払い方法を更新」など 1 種類）",
-    "怪しいドメイン（booklet.okcsg.info）"
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
    ]
   },
   {
@@ -756,11 +750,10 @@
    "name": "Netflix",
    "address": "noreply@salehub.ewdnt.info",
    "subject": "Netflix のお支払いが完了していません",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "「Netflix」を名乗っているが送信元が salehub.ewdnt.info",
-    "あおり文句（「お支払い方法を更新」など 1 種類）",
-    "怪しいドメイン（salehub.ewdnt.info）"
+    "あおり文句（「お支払い方法を更新」など 1 種類）"
    ]
   },
   {
@@ -818,7 +811,7 @@
    "date": "2026-10-22T12:32:21+09:00",
    "name": "",
    "address": "the-heavens-vehicle@kumapooh.typepad.jp",
-   "subject": "【りゅうぎんVisaデビットカード】ご利用のお知らせ",
+   "subject": "【りゅうぎんV‍‍‍‍i‍‍‍‍s‍‍‍‍aデビットカ‍‍‍‍ー‍‍‍‍ド‍‍‍‍】ご利‍‍‍‍用のお‍‍‍‍知らせ",
    "score": 12,
    "reasons": [
     "送信元の認証に失敗（SPF/DKIM）",
@@ -850,10 +843,9 @@
    "name": "Apple Account",
    "address": "info@edmelite.dtgca.info",
    "subject": "iCloud+",
-   "score": 6,
+   "score": 4,
    "reasons": [
-    "「Apple」を名乗っているが送信元が edmelite.dtgca.info",
-    "怪しいドメイン（edmelite.dtgca.info）"
+    "「Apple」を名乗っているが送信元が edmelite.dtgca.info"
    ]
   },
   {
@@ -891,10 +883,9 @@
    "name": "Apple Account",
    "address": "confirm@bonusmax.zaiav.info",
    "subject": "iCloud+",
-   "score": 6,
+   "score": 4,
    "reasons": [
-    "「Apple」を名乗っているが送信元が bonusmax.zaiav.info",
-    "怪しいドメイン（bonusmax.zaiav.info）"
+    "「Apple」を名乗っているが送信元が bonusmax.zaiav.info"
    ]
   },
   {
@@ -903,7 +894,7 @@
    "date": "2026-10-20T04:53:37-08:00",
    "name": "",
    "address": "haru-saya117.9mami@fudaya.jp",
-   "subject": "【ヤマト運輸】お荷物破損に伴う全額返金・補償手続きのお願い",
+   "subject": "【ヤ‍‍‍‍マ‍‍‍‍ト運‍‍‍‍輸】お荷物破損に伴う全額返金・補償手続きのお願い",
    "score": 12,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
@@ -1700,11 +1691,10 @@
    "name": "【アマ ゾン】 サイト 公式",
    "address": "appazoam.soire@amazon.co.jp",
    "subject": "Amazon アカウントは一時保留中です",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
-    "あおり文句（「お支払い方法の更新」など 2 種類）",
-    "怪しいドメイン（tongliao.info）"
+    "あおり文句（「お支払い方法の更新」など 2 種類）"
    ]
   },
   {
@@ -1714,11 +1704,10 @@
    "name": "【アマ ゾン】 サイト 公式",
    "address": "appaom.soire@amazon.co.jp",
    "subject": "Amazon アカウントは一時保留中です",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
-    "あおり文句（「お支払い方法の更新」など 2 種類）",
-    "怪しいドメイン（huanggang.info）"
+    "あおり文句（「お支払い方法の更新」など 2 種類）"
    ]
   },
   {
@@ -2366,7 +2355,7 @@
    "uid": "22937",
    "folder": "INBOX",
    "date": "2026-08-07T20:14:32+14:00",
-   "name": "セゾンカード",
+   "name": "セ‍‍ゾ‍‍ン‍‍カード",
    "address": "mens-egg7511@watarase-kai.jp",
    "subject": "【セゾンカード】ご利用内容確認のお願い",
    "score": 11,
@@ -2456,11 +2445,10 @@
    "name": "えきねっと（eki-net）",
    "address": "eki.stroe@info.co.jp",
    "subject": "（eki-net）本人確認情報の確認・更新について",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "「JR東日本」を名乗っているが送信元が info.co.jp",
-    "あおり文句（「本人確認」など 1 種類）",
-    "怪しいドメイン（tongliao.info）"
+    "あおり文句（「本人確認」など 1 種類）"
    ]
   },
   {
@@ -4408,11 +4396,10 @@
    "name": "ANAマイレージクラブ",
    "address": "vmta-info@ana.co.jp",
    "subject": "ANAマイレージクラブ：未登録マイルのご確認",
-   "score": 6,
+   "score": 4,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
-    "あおり文句（「72時間以内」など 1 種類）",
-    "怪しいドメイン（angyuan.info）"
+    "あおり文句（「72時間以内」など 1 種類）"
    ]
   },
   {
@@ -4478,12 +4465,11 @@
    "name": "えきねっと（送信専用）",
    "address": "info@vffrdpa.info",
    "subject": "【JR東日本】サービス向上を目的とした登録情報の更新手続きについて",
-   "score": 11,
+   "score": 9,
    "reasons": [
     "「JR東日本」を名乗っているが送信元が vffrdpa.info",
     "でたらめな文字列のドメイン（vffrdpa.info）",
-    "あおり文句（「利用を制限」など 4 種類）",
-    "怪しいドメイン（vffrdpa.info）"
+    "あおり文句（「利用を制限」など 4 種類）"
    ]
   },
   {
@@ -4595,19 +4581,6 @@
     "送信元の認証に失敗（DMARC）",
     "「アメリカン・エキスプレス」を名乗っているが送信元が rednails.jp",
     "あおり文句（「重要なお知らせ」など 4 種類）"
-   ]
-  },
-  {
-   "uid": "22188",
-   "folder": "INBOX",
-   "date": "2026-03-31T10:21:16+09:00",
-   "name": "決済サービス管理（送信専用）",
-   "address": "info@eflcog.info",
-   "subject": "【通知】ご登録内容の確認をお願いしております",
-   "score": 4,
-   "reasons": [
-    "あおり文句（「ご利用を制限」など 2 種類）",
-    "怪しいドメイン（eflcog.info）"
    ]
   },
   {
@@ -4775,11 +4748,11 @@
    "name": "ANAサポートセンター",
    "address": "happy-3910.dream@garagenet.co.jp",
    "subject": "【重要】未加算マイルのお手続きについて",
-   "score": 8,
+   "score": 10,
    "reasons": [
     "送信元の認証に失敗（SPF/DKIM）",
+    "「ANA」を名乗っているが送信元が garagenet.co.jp",
     "個人名のようなアドレスが garagenet.co.jp から届いている",
-    "本文で「Amazon」を名乗っているが送信元が garagenet.co.jp",
     "あおり文句（「重要なお知らせ」など 3 種類）"
    ]
   },
@@ -4960,11 +4933,10 @@
    "name": "【えきねっと】ご案内窓口",
    "address": "info@bmkxooo.info",
    "subject": "【大切なお知らせ】サービスのご利用方法に関する再確認",
-   "score": 9,
+   "score": 7,
    "reasons": [
     "「JR東日本」を名乗っているが送信元が bmkxooo.info",
-    "あおり文句（「利用を制限」など 4 種類）",
-    "怪しいドメイン（bmkxooo.info）"
+    "あおり文句（「利用を制限」など 4 種類）"
    ]
   },
   {
@@ -5060,12 +5032,11 @@
    "name": "J̲C̲B̲ Webmaster",
    "address": "CpRu84@daca.info",
    "subject": "アカウントがロックされた通知",
-   "score": 10,
+   "score": 8,
    "reasons": [
     "送信元の認証に失敗（SPF/DKIM）",
     "「JCB」を名乗っているが送信元が daca.info",
-    "あおり文句（「アカウントがロック」など 2 種類）",
-    "怪しいドメイン（daca.info）"
+    "あおり文句（「アカウントがロック」など 2 種類）"
    ]
   },
   {

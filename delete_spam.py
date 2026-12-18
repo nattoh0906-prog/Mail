@@ -510,7 +510,9 @@ def spam_score(msg):
     from_base2 = ".".join(from_domain.split(".")[-2:]) if from_domain else ""
     dkim_pass = "dkim=pass" in auth
     spoof_known = False
-    if env_domain and from_domain and not dkim_pass and env_base != from_base2 \
+    # 本物の会社が配信業者経由で送るときは、リンク先が自社サイトになっているので除く
+    links_to_self = any(h == base or h.endswith("." + base) for h in link_set) if base else False
+    if env_domain and from_domain and not dkim_pass and env_base != from_base2 and not links_to_self \
             and not env_domain.endswith(from_base2) and not from_domain.endswith(env_base):
         if any(domain_matches(from_domain, lg) for _k, lg in BRANDS.values()) \
                 or domain_matches(from_domain, PERSONAL_MAIL_DOMAINS):

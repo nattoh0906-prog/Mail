@@ -41,7 +41,7 @@ from urllib.parse import urlparse
 # メールサービスごとの接続先
 # ---------------------------------------------------------------------------
 PROVIDERS = {
-    "biglobe": ("imap.biglobe.ne.jp", 993,
+    "biglobe": ("mail.biglobe.ne.jp", 993,
                 "メールパスワード（BIGLOBE ID のパスワードとは別の場合あり）"),
     "icloud": ("imap.mail.me.com", 993,
                "App 用パスワード（https://account.apple.com で作成。Apple アカウントの通常パスワードは使えません）"),

@@ -68,7 +68,7 @@ BRANDS = {
     "Amazon": (["amazon", "アマゾン"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
     "楽天": (["楽天", "rakuten"], ["rakuten.co.jp", "rakuten.com", "rakuten-card.co.jp",
                                    "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp"]),
-    "Apple": (["apple", "icloud", "アップル"], ["apple.com", "icloud.com", "me.com"]),
+    "Apple": (["apple", "icloud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com"]),
     "三井住友": (["三井住友", "smbc", "vpass"], ["smbc.co.jp", "smbc-card.com", "vpass.ne.jp",
                                               "smbc-fs.co.jp", "smbc-gp.co.jp"]),
     "三菱UFJ": (["三菱ufj", "mufg"], ["mufg.jp", "bk.mufg.jp", "cr.mufg.jp"]),
@@ -78,12 +78,12 @@ BRANDS = {
     "au": (["au pay", "aupay", "auかんたん", "kddi"], ["au.com", "kddi.com", "auone.jp", "aupay.auone.jp"]),
     "ドコモ": (["docomo", "ドコモ"], ["docomo.ne.jp", "nttdocomo.co.jp", "smt.docomo.ne.jp",
                                     "netbk.co.jp", "d-card.jp", "dcard.docomo.ne.jp"]),
-    "イープラス": (["イープラス"], ["eplus.co.jp", "eplus.jp"]),
+    "イープラス": (["イープラス", "eplus", r"re:(?<![a-z0-9])e\+"], ["eplus.co.jp", "eplus.jp"]),
     "ソフトバンク": (["softbank", "ソフトバンク"], ["softbank.jp", "softbank.ne.jp", "softbank.co.jp"]),
     "メルカリ": (["mercari", "メルカリ"], ["mercari.com", "mercari.jp", "merpay.com"]),
     "JCB": (["jcb"], ["jcb.co.jp", "qa.jcb.co.jp"]),
     "VISA": (["visa"], ["visa.co.jp", "visa.com"]),
-    "イオン": (["イオンカード", "aeon"], ["aeon.co.jp", "aeonbank.co.jp", "aeon.com", "aeonfinancial.co.jp"]),
+    "イオン": (["イオンカード", "イオン銀行", "aeon"], ["aeon.co.jp", "aeonbank.co.jp", "aeon.com", "aeonfinancial.co.jp"]),
     "エポス": (["エポス", "epos"], ["eposcard.co.jp", "0101.co.jp"]),
     "セゾン": (["セゾン", "saison"], ["saisoncard.co.jp", "saison.co.jp"]),
     "国税庁": (["国税庁", "e-tax", "税務署"], ["nta.go.jp", "e-tax.nta.go.jp"]),
@@ -102,6 +102,15 @@ BRANDS = {
     "ETCマイレージ": (["etcマイレージ"], ["smile-etc.jp"]),
     "協会けんぽ": (["協会けんぽ", "全国健康保険協会"], ["kyoukaikenpo.or.jp"]),
     "日本年金機構": (["年金機構", "ねんきん"], ["nenkin.go.jp"]),
+    "U-NEXT": (["u-next", "unext", "ユーネクスト"], ["unext.jp", "unext.co.jp"]),
+    "Uber": (["uber"], ["uber.com"]),
+    "Nintendo": (["nintendo", "任天堂"], ["nintendo.co.jp", "nintendo.net", "nintendo.com"]),
+    "YouTube": (["youtube"], ["youtube.com", "google.com"]),
+    "TikTok": (["tiktok"], ["tiktok.com", "tiktokv.com"]),
+    "アメリカン・エキスプレス": (["americanexpress", "amex", "アメリカン・エキスプレス", "アメックス"],
+                         ["americanexpress.com", "americanexpress.co.jp", "aexp.com"]),
+    "SBI": (["sbi"], ["sbisec.co.jp", "sbishinseibank.co.jp", "netbk.co.jp", "sbigroup.co.jp"]),
+    "東京電力": (["東京電力", "tepco"], ["tepco.co.jp"]),
     "官公庁": (["厚生労働省", "総務省", "警察庁", "財務省", "法務省"], ["go.jp"]),
 }
 
@@ -125,12 +134,44 @@ PHISHING_PHRASES = [
     r"(登録情報|個人情報|登録内容).{0,8}(更新|確認)",
     r"(持ち戻り|保管期限|再配達)",
     r"(誤入金|振込先.{0,4}変更)",
+    r"送電.{0,4}停止",
+    r"(ご)?利用(可能)?枠",
+    r"再発行",
+    r"身に覚えのない",
+    r"会員.{0,4}継続",
+    r"未決済",
+    r"休眠",
+    r"二段階認証",
+    r"情報確認.{0,2}手続",
+    r"安心・?安全な(ご)?利用",
+    r"(配送|お届け).{0,6}(保留|停止)",
+    r"番号.{0,2}変更",
+    r"トライアル.{0,10}(終了|期限)",
+    r"期限が(近づ|迫)",
+    r"【重要】",
+    r"(ステータス|会員資格).{0,4}(更新|変更|停止)",
+    r"契約内容.{0,6}確認",
+    r"(設定|登録|手続き?)が完了して(おりません|いません)",
+    r"荷物.{0,6}(配達|お届け).{0,4}(お知らせ|ご案内)",
+    r"(ご購入|ご注文).{0,4}について",
+    r"受取.{0,4}手続",
 ]
 
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.gd",
               "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
 SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
-                   "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq"}
+                   "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq",
+                   "tokyo", "shop", "online", "site", "store", "life", "live", "today"}
+
+# 個人のメールでよく使われるドメイン（ここからの個人名アドレスは普通）
+PERSONAL_MAIL_DOMAINS = ["docomo.ne.jp", "ezweb.ne.jp", "au.com", "softbank.ne.jp", "i.softbank.jp",
+                         "ymobile.ne.jp", "gmail.com", "icloud.com", "me.com", "mac.com", "yahoo.co.jp",
+                         "ymail.ne.jp", "outlook.jp", "outlook.com", "hotmail.com", "hotmail.co.jp",
+                         "live.jp", "biglobe.ne.jp", "nifty.com", "ocn.ne.jp", "so-net.ne.jp",
+                         "rakuten.jp", "excite.co.jp", "jcom.zaq.ne.jp", "zoho.com", "proton.me"]
+# 会社の「役割」アドレス（info@ など）に使われる単語
+ROLE_WORDS = re.compile(r"(info|no-?reply|support|mail|news|order|shop|contact|service|admin|"
+                        r"notice|magazine|reply|member|auto|system|center|desk|help)", re.I)
 
 URL_RE = re.compile(r"https?://[^\s\"'<>()\[\]]+", re.I)
 
@@ -262,15 +303,32 @@ def decode_str(value) -> str:
 
 LOOKALIKE = str.maketrans({"0": "o", "1": "l", "3": "e", "4": "a", "5": "s", "$": "s", "@": "a"})
 
+# 英字に見えるキリル文字・ギリシャ文字・小さい大文字（Amazоn の о、AᴍericanExpreꜱꜱ の ᴍ ꜱ など）
+HOMOGLYPHS = str.maketrans({
+    "а": "a", "в": "b", "е": "e", "к": "k", "м": "m", "н": "h", "о": "o", "р": "p", "с": "c",
+    "т": "t", "у": "y", "х": "x", "і": "i", "ј": "j", "ѕ": "s", "ԁ": "d", "һ": "h", "ӏ": "l",
+    "ԛ": "q", "ԝ": "w", "ɡ": "g",
+    "α": "a", "β": "b", "ε": "e", "ι": "i", "κ": "k", "ν": "v", "ο": "o", "ρ": "p", "τ": "t",
+    "υ": "u", "χ": "x",
+    "ᴀ": "a", "ʙ": "b", "ᴄ": "c", "ᴅ": "d", "ᴇ": "e", "ꜰ": "f", "ɢ": "g", "ʜ": "h", "ɪ": "i",
+    "ᴊ": "j", "ᴋ": "k", "ʟ": "l", "ᴍ": "m", "ɴ": "n", "ᴏ": "o", "ᴘ": "p", "ʀ": "r", "ꜱ": "s",
+    "ᴛ": "t", "ᴜ": "u", "ᴠ": "v", "ᴡ": "w", "ʏ": "y", "ᴢ": "z",
+})
 
-INVISIBLE_RE = re.compile("[\u200b-\u200f\u2060-\u2064\ufeff\u00ad]")
+# 見えない文字・文字の向きを変える制御文字（「⁦i‮duolC⁩」→ 画面では iCloud に見える）
+INVISIBLE_RE = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad]")
 
 
 def normalize(text: str) -> str:
     """全角→半角、小文字化、空白除去、0→o などの「似せ文字」を戻す（Ａｍａｚ０ｎ → amazon）。"""
-    t = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", text)).lower()
+    t = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", text)).lower().translate(HOMOGLYPHS)
     t = re.sub(r"\s+", "", t)
     return t + "\n" + t.translate(LOOKALIKE)
+
+
+def keyword_hit(keys, text: str) -> bool:
+    """keys のどれかが text に含まれるか。"re:" で始まるものは正規表現として扱う。"""
+    return any(re.search(k[3:], text) if k.startswith("re:") else k in text for k in keys)
 
 
 def domain_of(addr: str) -> str:
@@ -356,8 +414,8 @@ def spam_score(msg):
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
     for brand, (keywords, legit) in BRANDS.items():
         keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
-        in_name = any(k in name_l for k in keys)
-        in_subject = any(k in subject_l for k in keys)
+        in_name = keyword_hit(keys, name_l)
+        in_subject = keyword_hit(keys, subject_l)
         if not (in_name or in_subject):
             continue
         if from_domain and domain_matches(from_domain, legit):
@@ -366,7 +424,7 @@ def spam_score(msg):
             score += 4
             reasons.append(f"「{brand}」を名乗っているが送信元が {from_domain or '不明'}")
         else:
-            score += 2
+            score += 3
             reasons.append(f"件名に「{brand}」があるが送信元が {from_domain or '不明'}")
         break
 
@@ -377,7 +435,8 @@ def spam_score(msg):
     for brand, (keywords, legit) in BRANDS.items():
         if from_domain and domain_matches(from_domain, legit):
             continue
-        ascii_keys = [re.sub(r"\s+", "", k.lower()) for k in keywords if k.isascii() and len(k) >= 4]
+        ascii_keys = [re.sub(r"\s+", "", k.lower()) for k in keywords
+                      if k.isascii() and len(k) >= 4 and not k.startswith("re:")]
         if any(k in norm_all and k not in raw_l for k in ascii_keys):
             score += 3
             reasons.append(f"「{brand}」の名前を全角や数字で崩して表記")
@@ -400,6 +459,46 @@ def spam_score(msg):
     if any(len(l) >= 6 and re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", l) for l in labels):
         score += 2
         reasons.append(f"でたらめな文字列のドメイン（{from_domain}）")
+
+    # 3e. @ より前がでたらめな文字列（wcukhegmdr5z3dj9sk1u@ など）
+    lp = local.replace(".", "").replace("_", "").replace("-", "")
+    digits = sum(c.isdigit() for c in lp)
+    letters = sum(c.isalpha() for c in lp)
+    flips = len(re.findall(r"(?<=\d)[a-z]|(?<=[a-z])\d", lp))
+    raw_local = addr.rsplit("@", 1)[0] if "@" in addr else ""
+    mixed_case = (sum(c.isupper() for c in raw_local) >= 2 and sum(c.islower() for c in raw_local) >= 2
+                  and any(c.isdigit() for c in raw_local) and len(raw_local) >= 10)
+    if (len(lp) >= 10 and digits >= 3 and letters >= 4 and flips >= 3) \
+            or re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", lp) or mixed_case:
+        score += 2
+        reasons.append("でたらめな文字列のアドレス")
+
+    # 3f. 使い捨てのサブドメイン（k88.xxx.tokyo、9b18.xxx.com、vy5agc.xxx.com など）
+    labels_all = from_domain.split(".")
+    if len(labels_all) >= 3:
+        first = labels_all[0]
+        if 2 <= len(first) <= 8 and re.search(r"\d", first) and re.search(r"[a-z]", first) \
+                and not re.fullmatch(r"(mail|mta|mx|smtp|send|news|mag|m|e)\d+", first):
+            score += 2
+            reasons.append(f"使い捨てのような送信元（{from_domain}）")
+
+    # 3g. 個人名のようなアドレスで、会社・自治体・学校などのドメインから届いている
+    #     （乗っ取られたアカウントからの送信によくある：shawshank-1994@bousai.city.kyoto.lg.jp など）
+    if local and not domain_matches(from_domain, PERSONAL_MAIL_DOMAINS) and not ROLE_WORDS.search(local):
+        personal = (re.search(r"[a-z]{3,}", local) and re.search(r"\d{3,}", local)) \
+            or len(re.findall(r"[-._]", local)) >= 2
+        if personal:
+            if re.search(r"\.(lg|ed|go|ac|or)\.jp$", from_domain) \
+                    or re.search(r"(blog|hatena|sakura|jimdo|wix|ameba)", from_domain):
+                score += 2
+            else:
+                score += 1
+            reasons.append(f"個人名のようなアドレスが {from_domain} から届いている")
+
+    # 3h. 件名全体を < > で囲んでいる（最近の迷惑メールによくある形）
+    if re.fullmatch(r"\s*[<〈《≪].*[>〉》≫]\s*", unicodedata.normalize("NFKC", subject)):
+        score += 2
+        reasons.append("件名全体を < > で囲んでいる（迷惑メールによくある形）")
 
     # 4. 表示名にメールアドレスが入っていて、実際のアドレスと違う
     m = re.search(r"[\w.+-]+@([\w-]+\.[\w.-]+)", name)

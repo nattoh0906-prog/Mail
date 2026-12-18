@@ -91,10 +91,9 @@ jobs:
           fi
           for i in 1 2 3; do
             SHA=$(gh api "repos/$REPO/contents/$FILE?ref=data" --jq .sha 2>/dev/null || true)
-            ARGS=(-X PUT "repos/$REPO/contents/$FILE" -f message="Update $FILE" -f branch=data
-                  -f content="$(base64 -w0 "out/$PROVIDER.json")")
-            [ -n "$SHA" ] && ARGS+=(-f sha="$SHA")
-            if gh api "${ARGS[@]}" >/dev/null; then echo "保存しました: $FILE"; exit 0; fi
+            # 中身が大きいとコマンド引数に入りきらないので、送る内容をファイルにしてから渡す
+            python3 -c 'import base64,json,sys; f,sha=sys.argv[1],sys.argv[2]; b={"message":"Update "+f,"branch":"data","content":base64.b64encode(open(sys.argv[3],"rb").read()).decode()}; b.update({"sha":sha} if sha else {}); json.dump(b,open("body.json","w"))' "$FILE" "$SHA" "out/$PROVIDER.json"
+            if gh api -X PUT "repos/$REPO/contents/$FILE" --input body.json >/dev/null; then echo "保存しました: $FILE"; exit 0; fi
             sleep 3
           done
           exit 1

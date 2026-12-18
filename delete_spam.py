@@ -166,6 +166,13 @@ PHISHING_PHRASES = [
     r"荷物.{0,6}(配達|お届け).{0,4}(お知らせ|ご案内)",
     r"(ご購入|ご注文).{0,4}について",
     r"受取.{0,4}手続",
+    # 昔からある出会い系・お金をあげます系
+    r"(支援|詐欺).{0,6}(勝訴|賠償|返金|被害)",
+    r"\d+\s*(億|千万|百万)円",
+    r"\d+万円.{0,6}(受取|受け取|支援|振込|入金|進呈)",
+    r"(セフレ|人妻|エロ|写メ|出会い|大人の関係|恋人.{0,4}見つか)",
+    r"(副業|在宅.{0,4}(求人|ワーク)|稼げ)",
+    r"(当サイト|受給申請|ご入金(処理)?を受け付け)",
 ]
 
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.gd",
@@ -540,6 +547,17 @@ def spam_score(msg):
         score += 2
         reasons.append(f"配送の連絡を名乗るが送信元が {from_domain}")
 
+
+    # 3k. 何階層もある使い捨てのような送信元（png.2lsb.x.super.chance.time.co など）
+    if len(labels_all) - (1 if two_level else 0) >= 5 and not known_company and not domain_matches(from_domain, DELIVERY_LEGIT):
+        score += 2
+        reasons.append(f"何階層もある使い捨てのような送信元（{from_domain}）")
+
+    # 3l. 件名が空、または意味のない数文字だけ（個人のアドレス以外から）
+    if from_domain and not known_company and not domain_matches(from_domain, PERSONAL_MAIL_DOMAINS) \
+            and re.fullmatch(r"\s*([A-Za-z0-9]{1,5})?\s*", subject):
+        score += 4
+        reasons.append("件名が空、または意味のない文字だけ")
 
     # 3h. 件名全体を < > で囲んでいる（最近の迷惑メールによくある形）
     if re.fullmatch(r"\s*[<〈《≪].*[>〉》≫]\s*", unicodedata.normalize("NFKC", subject)):

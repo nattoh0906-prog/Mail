@@ -89,7 +89,7 @@ BRANDS = {
     "国税庁": (["国税庁", "e-tax", "税務署", "税務行政", "所得税"], ["nta.go.jp", "e-tax.nta.go.jp"]),
     "ETC": (["etc利用", "etcサービス", "etc利用照会"], ["etc-meisai.jp", "go-etc.jp", "w-nexco.co.jp",
                                                        "c-nexco.co.jp", "e-nexco.co.jp"]),
-    "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント", "jrpoint", "jrポイント"],
+    "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント", "jrpoint", "jrポイント", "jrepoint"],
                  ["eki-net.com", "jreast.co.jp", "jrepoint.jp"]),
     "バクラク": (["バクラク", "layerx"], ["layerx.jp", "layerx.co.jp", "bakuraku.jp"]),
     "ヤマト運輸": (["ヤマト運輸", "クロネコ"], ["kuronekoyamato.co.jp", "yamato-hd.co.jp"]),
@@ -113,10 +113,12 @@ BRANDS = {
     "東京電力": (["東京電力", "tepco"], ["tepco.co.jp"]),
     "NHK": (["nhk", "受信料"], ["nhk.or.jp", "nhk-cs.jp", "nhk.jp"]),
     "Spotify": (["spotify"], ["spotify.com"]),
-    "ANA": (["anaのマイレージ", "anaマイレージ", "全日空", "anaマイル"], ["ana.co.jp", "121.ana.co.jp"]),
+    "ANA": (["anaのマイレージ", "anaマイレージ", "全日空", "anaマイル", r"re:(?<![a-z])ana(?![a-z])"], ["ana.co.jp", "121.ana.co.jp"]),
     "JAL": (["jalマイレージ", "日本航空", "jalマイル"], ["jal.co.jp", "jal.com"]),
     "タカシマヤ": (["タカシマヤカード", "高島屋カード", "takashimaya-card"], ["takashimaya.co.jp", "takashimaya-card.co.jp"]),
-    "ビューカード": (["ビューカード", "viewcard"], ["viewcard.co.jp", "jreast.co.jp"]),
+    "ビューカード": (["ビューカード", "viewcard"], ["viewcard.co.jp", "jreast.co.jp", "viewsnet.jp"]),
+    "オリコ": (["オリコ", "orico"], ["orico.co.jp"]),
+    "ヨドバシ": (["ヨドバシ", "yodobashi"], ["yodobashi.com", "yodobashi.co.jp"]),
     "UCカード": (["ucカード", "uccard"], ["uccard.co.jp"]),
     "官公庁": (["厚生労働省", "総務省", "警察庁", "財務省", "法務省"], ["go.jp"]),
 }
@@ -330,6 +332,9 @@ HOMOGLYPHS = str.maketrans({
 # 見えない文字・文字の向きを変える制御文字（「⁦i‮duolC⁩」→ 画面では iCloud に見える）
 INVISIBLE_RE = re.compile("[\u200b\u200c\u200e\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad\u034f\u180e"
                           "\ufe00-\ufe0d\U000e0000-\U000e01ef]")
+# 絵文字どうしをつなぐ以外の場所にある「ゼロ幅接合子」（日本語の文字の間に挟んでフィルターを避ける手口）
+EMOJI = "\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\ufe0f"
+STRAY_ZWJ_RE = re.compile(f"(?<![{EMOJI}])\u200d|\u200d(?![{EMOJI}])")
 # 比較の前に取り除くだけの文字（絵文字の ⚠️ などに付く普通の記号。混ざっていても怪しくはない）
 STRIP_RE = re.compile("[\u200d\ufe0e\ufe0f]")
 # 文字に重ねる記号（J̲C̲B̲ の下線、Amazǒn の ˇ など）。日本語の濁点・半濁点は残す
@@ -466,7 +471,7 @@ def spam_score(msg):
             break
 
     # 3b'. 見えない文字を混ぜてフィルターをすり抜けようとしている
-    if INVISIBLE_RE.search(name + subject):
+    if INVISIBLE_RE.search(name + subject) or STRAY_ZWJ_RE.search(name + subject):
         score += 3
         reasons.append("差出人名や件名に見えない文字を混ぜている")
 

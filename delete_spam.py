@@ -439,7 +439,9 @@ def is_ip(host: str) -> bool:
 TRUSTED_SENDERS = [
     "ml.skylark.co.jp", "tabelog.com", "newsletter.tp-link.com", "timesclub.jp",
     "crashlytics.com", "g-plan.net", "mb.softbank.co.jp",
-    "mail@dominos.jp", "support@sakura.ad.jp", "olentry_sy@vpass.ne.jp",
+    "pub.autobacs.com", "satofull.co.jp", "ft.family.co.jp", "ra.smbc.co.jp", "mail.paypal.com",
+    "list.nifty.co.jp", "au-cs.ezweb.ne.jp", "mail.nortonstore.jp", "jmb.jal.com", "komeda-sankaku.com",
+    "mail@dominos.jp", "support@sakura.ad.jp", "olentry_sy@vpass.ne.jp", "paypay-customer@epark.jp",
 ]
 
 

@@ -28,6 +28,7 @@ import datetime
 import email
 import email.utils
 import getpass
+import html
 import imaplib
 import ipaddress
 import os
@@ -111,6 +112,9 @@ BRANDS = {
                          ["americanexpress.com", "americanexpress.co.jp", "aexp.com"]),
     "SBI": (["sbi"], ["sbisec.co.jp", "sbishinseibank.co.jp", "netbk.co.jp", "sbigroup.co.jp"]),
     "東京電力": (["東京電力", "tepco"], ["tepco.co.jp"]),
+    "東京ガス": (["東京ガス", "tokyogas", "tokyo-gas"], ["tokyo-gas.co.jp", "tokyo-gas.jp", "tokyogas.co.jp"]),
+    "大阪ガス": (["大阪ガス", "osakagas"], ["osakagas.co.jp"]),
+    "Mastercard": (["mastercard", "マスターカード"], ["mastercard.co.jp", "mastercard.com"]),
     "NHK": (["nhk", "受信料"], ["nhk.or.jp", "nhk-cs.jp", "nhk.jp"]),
     "Spotify": (["spotify"], ["spotify.com"]),
     "ANA": (["anaのマイレージ", "anaマイレージ", "全日空", "anaマイル", r"re:(?<![a-z])ana(?![a-z])"], ["ana.co.jp", "121.ana.co.jp"]),
@@ -196,7 +200,7 @@ PERSONAL_MAIL_DOMAINS = ["docomo.ne.jp", "ezweb.ne.jp", "au.com", "softbank.ne.j
 ROLE_WORDS = re.compile(r"(info|no-?reply|support|mail|news|order|shop|contact|service|admin|"
                         r"notice|magazine|reply|member|auto|system|center|desk|help)", re.I)
 
-URL_RE = re.compile(r"https?://[^\s\"'<>()\[\]]+", re.I)
+URL_RE = re.compile(r"https?://[^\s\"'<>()\[\]（）&]+", re.I)
 
 
 # ---------------------------------------------------------------------------
@@ -411,11 +415,27 @@ def body_text(msg) -> str:
                 continue
         else:
             texts.append(payload.decode("utf-8", "replace"))
-    return "\n".join(texts)
+    # 「&#x0005229;」のような文字参照で書いてフィルターをすり抜けるものがあるので元の文字に戻す
+    return html.unescape("\n".join(texts))
+
+
+# 🄰（U+1F130〜）や 🅰（U+1F170〜）のような囲み文字。普通の英字に読み替える
+BOXED_RE = re.compile(r"[\U0001F130-\U0001F149\U0001F150-\U0001F169\U0001F170-\U0001F189\u24B6-\u24E9]")
+
+
+def unbox(text: str) -> str:
+    def one(m):
+        c = ord(m.group(0))
+        for start in (0x1F130, 0x1F150, 0x1F170):
+            if start <= c < start + 26:
+                return chr(ord("a") + c - start)
+        return unicodedata.normalize("NFKC", m.group(0)).lower()
+    return BOXED_RE.sub(one, text)
 
 
 def link_hosts(text: str):
     hosts = set()
+    text = unicodedata.normalize("NFKC", unbox(text))
     for url in URL_RE.findall(text):
         try:
             host = (urlparse(url).hostname or "").lower()
@@ -482,6 +502,25 @@ def spam_score(msg):
             or re.match(r"(fail|softfail)", rspf) or "dkim=fail" in auth:
         score += 1 if own_links_only else 2
         reasons.append("送信元の認証に失敗（SPF/DKIM）")
+
+    # 2b. 差出人のドメインと、実際に送ってきたサーバーのドメインが違い、署名（DKIM）もない＝差出人を偽装
+    m = re.search(r"smtp\.mailfrom=(?:[^@\s;]*@)?([\w.-]+)", auth)
+    env_domain = m.group(1).lower() if m else ""
+    env_base = ".".join(env_domain.split(".")[-2:])
+    from_base2 = ".".join(from_domain.split(".")[-2:]) if from_domain else ""
+    dkim_pass = "dkim=pass" in auth
+    spoof_known = False
+    if env_domain and from_domain and not dkim_pass and env_base != from_base2 \
+            and not env_domain.endswith(from_base2) and not from_domain.endswith(env_base):
+        if any(domain_matches(from_domain, lg) for _k, lg in BRANDS.values()) \
+                or domain_matches(from_domain, PERSONAL_MAIL_DOMAINS):
+            score += 3
+            spoof_known = True
+            reasons.append(f"差出人を {from_domain} と偽装（実際は {env_domain} から送信）")
+    # 2c. 送信元の認証が何もない（SPF も DKIM もなし）
+    if "spf=none" in auth and "dkim=none" in auth and "spf=pass" not in auth and not spoof_known:
+        score += 1
+        reasons.append("送信元の認証がない（SPF・DKIM なし）")
 
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
     brand_hit = False
@@ -649,6 +688,18 @@ def spam_score(msg):
 
     # 7. リンク先
     hosts = link_hosts(text)
+    raw_urls = re.findall(r"https?://\S{0,200}", text)
+    if any(BOXED_RE.search(u) for u in raw_urls):
+        score += 3
+        reasons.append("リンク先を特殊な文字（🄰 など）で崩して表記")
+    by_tld = {}
+    for h in hosts:
+        if not is_ip(h) and "." in h:
+            by_tld.setdefault(tld_of(h), set()).add(".".join(h.split(".")[-2:]))
+    junk = [t for t, d in by_tld.items() if len(d) >= 5 and t not in ("com", "jp", "net", "org")]
+    if junk:
+        score += 2
+        reasons.append(f"関係のないリンクを大量に埋め込んでいる（.{junk[0]} が {len(by_tld[junk[0]])} 個）")
     if any(is_ip(h) for h in hosts):
         score += 2
         reasons.append("IP アドレス直のリンク")

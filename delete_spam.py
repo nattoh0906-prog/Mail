@@ -65,7 +65,7 @@ SKIP_FOLDER_HINTS = ["ゴミ箱", "削除済み", "送信済み", "下書き", "
 # ---------------------------------------------------------------------------
 # 名前によく使われるブランド → 本物が使うドメイン
 BRANDS = {
-    "Amazon": (["amazon", "アマゾン", "prime会費", "prime料金", "prime月額", "プライム会費", "プライム特典"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
+    "Amazon": (["amazon", "アマゾン", "prime会費", "prime料金", "prime月額", "プライム会費", "プライム特典", "プライム会員"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
     "楽天": (["楽天", "rakuten"], ["rakuten.co.jp", "rakuten.com", "rakuten-card.co.jp",
                                    "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp"]),
     "Apple": (["apple", "icloud", "lcloud", "lcioud", "icioud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com"]),
@@ -89,7 +89,7 @@ BRANDS = {
     "国税庁": (["国税庁", "e-tax", "税務署", "税務行政", "所得税"], ["nta.go.jp", "e-tax.nta.go.jp"]),
     "ETC": (["etc利用", "etcサービス", "etc利用照会"], ["etc-meisai.jp", "go-etc.jp", "w-nexco.co.jp",
                                                        "c-nexco.co.jp", "e-nexco.co.jp"]),
-    "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント"],
+    "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント", "jrpoint", "jrポイント"],
                  ["eki-net.com", "jreast.co.jp", "jrepoint.jp"]),
     "バクラク": (["バクラク", "layerx"], ["layerx.jp", "layerx.co.jp", "bakuraku.jp"]),
     "ヤマト運輸": (["ヤマト運輸", "クロネコ"], ["kuronekoyamato.co.jp", "yamato-hd.co.jp"]),
@@ -166,7 +166,7 @@ SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.g
               "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
 SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
                    "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq",
-                   "tokyo", "shop", "online", "site", "store", "life", "live", "today", "asia"}
+                   "tokyo", "shop", "online", "site", "store", "life", "live", "today", "asia", "info", "cc", "ru"}
 
 # 宅配・通販の本物の送信元（「配送」「お荷物」を名乗るメールがここ以外から来たら怪しい）
 DELIVERY_LEGIT = ["kuronekoyamato.co.jp", "yamato-hd.co.jp", "sagawa-exp.co.jp", "japanpost.jp",
@@ -326,12 +326,17 @@ HOMOGLYPHS = str.maketrans({
 })
 
 # 見えない文字・文字の向きを変える制御文字（「⁦i‮duolC⁩」→ 画面では iCloud に見える）
-INVISIBLE_RE = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad]")
+INVISIBLE_RE = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad\u034f\u180e"
+                          "\ufe00-\ufe0f\U000e0000-\U000e01ef]")
+# 文字に重ねる記号（J̲C̲B̲ の下線、Amazǒn の ˇ など）。日本語の濁点・半濁点は残す
+COMBINING_RE = re.compile("[\u0300-\u036f\u1ab0-\u1aff\u1dc0-\u1dff\u20d0-\u20ff\ufe20-\ufe2f]")
 
 
 def normalize(text: str) -> str:
     """全角→半角、小文字化、空白除去、0→o などの「似せ文字」を戻す（Ａｍａｚ０ｎ → amazon）。"""
-    t = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", text)).lower().translate(HOMOGLYPHS)
+    t = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", text))
+    t = COMBINING_RE.sub("", unicodedata.normalize("NFD", t))
+    t = unicodedata.normalize("NFC", t).lower().translate(HOMOGLYPHS)
     t = re.sub(r"\s+", "", t)
     return t + "\n" + t.translate(LOOKALIKE)
 
@@ -423,11 +428,13 @@ def spam_score(msg):
 
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
     brand_hit = False
+    # 送信元がどこかの有名企業の本物のドメイン（ソフトバンクが PayPay の話をする、など）なら名乗りの判定はしない
+    known_company = bool(from_domain) and any(domain_matches(from_domain, lg) for _k, lg in BRANDS.values())
     for brand, (keywords, legit) in BRANDS.items():
         keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
         in_name = keyword_hit(keys, name_l)
         in_subject = keyword_hit(keys, subject_l)
-        if not (in_name or in_subject):
+        if not (in_name or in_subject) or known_company:
             continue
         if from_domain and domain_matches(from_domain, legit):
             continue
@@ -441,7 +448,7 @@ def spam_score(msg):
         break
 
     # 3b. ブランド名を全角や数字で崩して書いている（Ａｍａｚ０ｎ など。本物の会社はやらない）
-    raw_all = name + "\n" + subject + "\n" + body_text(msg)[:5000]
+    raw_all = name + "\n" + subject
     raw_l = re.sub(r"\s+", "", raw_all.lower())
     norm_all = normalize(raw_all)
     for brand, (keywords, legit) in BRANDS.items():
@@ -511,15 +518,14 @@ def spam_score(msg):
 
     # 3i. 宅配・配送業者を名乗るが、送信元が宅配会社や大手通販ではない
     if re.search(r"(配送|配達|お荷物|お届け|荷物|宅配)", name + subject) and from_domain \
-            and not domain_matches(from_domain, DELIVERY_LEGIT) and not brand_hit:
+            and not domain_matches(from_domain, DELIVERY_LEGIT) and not brand_hit and not known_company:
         score += 2
         reasons.append(f"配送の連絡を名乗るが送信元が {from_domain}")
 
     # 3j. 送信元の認証に失敗しているうえ、本文で有名企業を名乗っている（偽の領収書など）
     auth_failed = "dmarc=fail" in auth or re.search(r"(spf|dkim)=(fail|softfail)", auth) \
         or re.match(r"(fail|softfail)", rspf)
-    if auth_failed and not brand_hit and from_domain \
-            and not any(domain_matches(from_domain, lg) for _k, lg in BRANDS.values()):
+    if auth_failed and not brand_hit and from_domain and not known_company:
         head = normalize(body_text(msg)[:1500])
         for brand, (keywords, legit) in BRANDS.items():
             keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]

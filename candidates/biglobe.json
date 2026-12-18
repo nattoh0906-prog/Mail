@@ -1,35 +1,5 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-18T17:33:32+00:00",
- "items": [
-  {
-   "uid": "92412",
-   "folder": "INBOX",
-   "date": "2026-12-01T13:47:04+09:00",
-   "name": "三井力-ド会員のお知らせ",
-   "address": "avxw@kiabrmdlyc.documentarystructure.com",
-   "subject": "【お知らせ】ポイントの有効期限について",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のドメイン（kiabrmdlyc.documentarystructure.com）",
-    "あおり文句（「ポイントの有効期限」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "92376",
-   "folder": "INBOX",
-   "date": "2026-11-29T13:33:06+09:00",
-   "name": "e-Tax",
-   "address": "e_Tax_info_20261129020@hanauta-utau.com",
-   "subject": "【国税庁】所得税の還付手続きについてのご案内",
-   "score": 12,
-   "reasons": [
-    "「国税庁」を名乗っているが送信元が hanauta-utau.com",
-    "「国税庁」の名前を全角や数字で崩して表記",
-    "差出人名や件名に見えない文字を混ぜている",
-    "あおり文句（「還付」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  }
- ]
+ "checked_at": "2026-12-18T17:35:02+00:00",
+ "items": []
 }

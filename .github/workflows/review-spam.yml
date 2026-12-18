@@ -25,7 +25,7 @@ on:
       days:
         description: "直近何日分を調べるか"
         required: false
-        default: "30"
+        default: "365"
 
 permissions:
   contents: write
@@ -45,7 +45,7 @@ jobs:
       PROVIDER: ${{ matrix.provider }}
       ACTION: ${{ inputs.action || 'list' }}
       UIDS: ${{ inputs.uids }}
-      DAYS: ${{ inputs.days || '30' }}
+      DAYS: ${{ inputs.days || '365' }}
       MAIL_USER: ${{ matrix.provider == 'softbank' && secrets.SOFTBANK_USER || secrets.BIGLOBE_USER }}
       MAIL_PASSWORD: ${{ matrix.provider == 'softbank' && secrets.SOFTBANK_PASSWORD || secrets.BIGLOBE_PASSWORD }}
       GH_TOKEN: ${{ github.token }}

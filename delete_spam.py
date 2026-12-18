@@ -65,10 +65,10 @@ SKIP_FOLDER_HINTS = ["ゴミ箱", "削除済み", "送信済み", "下書き", "
 # ---------------------------------------------------------------------------
 # 名前によく使われるブランド → 本物が使うドメイン
 BRANDS = {
-    "Amazon": (["amazon", "アマゾン"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
+    "Amazon": (["amazon", "アマゾン", "prime会費", "prime料金", "prime月額", "プライム会費", "プライム特典"], ["amazon.co.jp", "amazon.com", "amazon.jp"]),
     "楽天": (["楽天", "rakuten"], ["rakuten.co.jp", "rakuten.com", "rakuten-card.co.jp",
                                    "rakuten-bank.co.jp", "rakuten-sec.co.jp", "rakuten.ne.jp"]),
-    "Apple": (["apple", "icloud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com"]),
+    "Apple": (["apple", "icloud", "lcloud", "lcioud", "icioud", "アップル", "app store", "appleid"], ["apple.com", "icloud.com", "me.com"]),
     "三井住友": (["三井住友", "smbc", "vpass"], ["smbc.co.jp", "smbc-card.com", "vpass.ne.jp",
                                               "smbc-fs.co.jp", "smbc-gp.co.jp"]),
     "三菱UFJ": (["三菱ufj", "mufg"], ["mufg.jp", "bk.mufg.jp", "cr.mufg.jp"]),
@@ -86,7 +86,7 @@ BRANDS = {
     "イオン": (["イオンカード", "イオン銀行", "aeon"], ["aeon.co.jp", "aeonbank.co.jp", "aeon.com", "aeonfinancial.co.jp"]),
     "エポス": (["エポス", "epos"], ["eposcard.co.jp", "0101.co.jp"]),
     "セゾン": (["セゾン", "saison"], ["saisoncard.co.jp", "saison.co.jp"]),
-    "国税庁": (["国税庁", "e-tax", "税務署"], ["nta.go.jp", "e-tax.nta.go.jp"]),
+    "国税庁": (["国税庁", "e-tax", "税務署", "税務行政", "所得税"], ["nta.go.jp", "e-tax.nta.go.jp"]),
     "ETC": (["etc利用", "etcサービス", "etc利用照会"], ["etc-meisai.jp", "go-etc.jp", "w-nexco.co.jp",
                                                        "c-nexco.co.jp", "e-nexco.co.jp"]),
     "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント"],
@@ -111,6 +111,11 @@ BRANDS = {
                          ["americanexpress.com", "americanexpress.co.jp", "aexp.com"]),
     "SBI": (["sbi"], ["sbisec.co.jp", "sbishinseibank.co.jp", "netbk.co.jp", "sbigroup.co.jp"]),
     "東京電力": (["東京電力", "tepco"], ["tepco.co.jp"]),
+    "NHK": (["nhk", "受信料"], ["nhk.or.jp", "nhk-cs.jp", "nhk.jp"]),
+    "Spotify": (["spotify"], ["spotify.com"]),
+    "ANA": (["anaのマイレージ", "anaマイレージ", "全日空", "anaマイル"], ["ana.co.jp", "121.ana.co.jp"]),
+    "JAL": (["jalマイレージ", "日本航空", "jalマイル"], ["jal.co.jp", "jal.com"]),
+    "タカシマヤ": (["タカシマヤ", "高島屋", "takashimaya"], ["takashimaya.co.jp", "takashimaya-card.co.jp"]),
     "官公庁": (["厚生労働省", "総務省", "警察庁", "財務省", "法務省"], ["go.jp"]),
 }
 
@@ -161,7 +166,12 @@ SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.g
               "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
 SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
                    "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq",
-                   "tokyo", "shop", "online", "site", "store", "life", "live", "today"}
+                   "tokyo", "shop", "online", "site", "store", "life", "live", "today", "asia"}
+
+# 宅配・通販の本物の送信元（「配送」「お荷物」を名乗るメールがここ以外から来たら怪しい）
+DELIVERY_LEGIT = ["kuronekoyamato.co.jp", "yamato-hd.co.jp", "sagawa-exp.co.jp", "japanpost.jp",
+                  "amazon.co.jp", "amazon.com", "rakuten.co.jp", "yahoo.co.jp", "mercari.jp",
+                  "mercari.com", "zozo.jp", "uniqlo.com", "yodobashi.com", "askul.co.jp", "lohaco.jp"]
 
 # 個人のメールでよく使われるドメイン（ここからの個人名アドレスは普通）
 PERSONAL_MAIL_DOMAINS = ["docomo.ne.jp", "ezweb.ne.jp", "au.com", "softbank.ne.jp", "i.softbank.jp",
@@ -412,6 +422,7 @@ def spam_score(msg):
         reasons.append("送信元の認証に失敗（SPF/DKIM）")
 
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
+    brand_hit = False
     for brand, (keywords, legit) in BRANDS.items():
         keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
         in_name = keyword_hit(keys, name_l)
@@ -420,6 +431,7 @@ def spam_score(msg):
             continue
         if from_domain and domain_matches(from_domain, legit):
             continue
+        brand_hit = True
         if in_name:
             score += 4
             reasons.append(f"「{brand}」を名乗っているが送信元が {from_domain or '不明'}")
@@ -467,7 +479,8 @@ def spam_score(msg):
     flips = len(re.findall(r"(?<=\d)[a-z]|(?<=[a-z])\d", lp))
     raw_local = addr.rsplit("@", 1)[0] if "@" in addr else ""
     mixed_case = (sum(c.isupper() for c in raw_local) >= 2 and sum(c.islower() for c in raw_local) >= 2
-                  and any(c.isdigit() for c in raw_local) and len(raw_local) >= 10)
+                  and any(c.isdigit() for c in raw_local) and len(raw_local) >= 7
+                  and not re.fullmatch(r"[A-Z][a-z]+[A-Z][a-z]+\d*", raw_local))
     rewritten = "_at_" in local  # 転送サービスが書き換えたアドレス（no_reply_at_example_co_jp_xxxx）
     if not rewritten and ((len(lp) >= 10 and digits >= 3 and letters >= 4 and flips >= 3)
                           or re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", lp) or mixed_case):
@@ -495,6 +508,25 @@ def spam_score(msg):
             else:
                 score += 1
             reasons.append(f"個人名のようなアドレスが {from_domain} から届いている")
+
+    # 3i. 宅配・配送業者を名乗るが、送信元が宅配会社や大手通販ではない
+    if re.search(r"(配送|配達|お荷物|お届け|荷物|宅配)", name + subject) and from_domain \
+            and not domain_matches(from_domain, DELIVERY_LEGIT) and not brand_hit:
+        score += 2
+        reasons.append(f"配送の連絡を名乗るが送信元が {from_domain}")
+
+    # 3j. 送信元の認証に失敗しているうえ、本文で有名企業を名乗っている（偽の領収書など）
+    auth_failed = "dmarc=fail" in auth or re.search(r"(spf|dkim)=(fail|softfail)", auth) \
+        or re.match(r"(fail|softfail)", rspf)
+    if auth_failed and not brand_hit and from_domain \
+            and not any(domain_matches(from_domain, lg) for _k, lg in BRANDS.values()):
+        head = normalize(body_text(msg)[:1500])
+        for brand, (keywords, legit) in BRANDS.items():
+            keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
+            if keyword_hit(keys, head):
+                score += 2
+                reasons.append(f"本文で「{brand}」を名乗っているが送信元が {from_domain}")
+                break
 
     # 3h. 件名全体を < > で囲んでいる（最近の迷惑メールによくある形）
     if re.fullmatch(r"\s*[<〈《≪].*[>〉》≫]\s*", unicodedata.normalize("NFKC", subject)):

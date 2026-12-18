@@ -120,6 +120,8 @@ BRANDS = {
     "オリコ": (["オリコ", "orico"], ["orico.co.jp"]),
     "ヨドバシ": (["ヨドバシ", "yodobashi"], ["yodobashi.com", "yodobashi.co.jp"]),
     "UCカード": (["ucカード", "uccard"], ["uccard.co.jp"]),
+    "Instagram": (["instagram", "インスタグラム"], ["instagram.com", "facebookmail.com", "meta.com"]),
+    "Facebook": (["facebook", "フェイスブック"], ["facebook.com", "facebookmail.com", "meta.com"]),
     "官公庁": (["厚生労働省", "総務省", "警察庁", "財務省", "法務省"], ["go.jp"]),
 }
 
@@ -170,7 +172,7 @@ SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.g
               "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
 SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
                    "monster", "quest", "bond", "cfd", "lol", "work", "fit", "vip", "mom", "gq",
-                   "tokyo", "shop", "online", "site", "store", "life", "live", "today", "asia", "cc", "ru"}
+                   "shop", "online", "site", "store", "life", "live", "today", "asia", "cc", "ru"}
 
 # 宅配・通販の本物の送信元（「配送」「お荷物」を名乗るメールがここ以外から来たら怪しい）
 DELIVERY_LEGIT = ["kuronekoyamato.co.jp", "yamato-hd.co.jp", "sagawa-exp.co.jp", "japanpost.jp",
@@ -497,9 +499,13 @@ def spam_score(msg):
     mixed_case = (sum(c.isupper() for c in raw_local) >= 2 and sum(c.islower() for c in raw_local) >= 2
                   and any(c.isdigit() for c in raw_local) and len(raw_local) >= 7
                   and not re.fullmatch(r"[A-Z][a-z]+[A-Z][a-z]+\d*", raw_local))
+    parts = [x for x in re.split(r"[-._+]", local) if x]
+    def gibberish(x):
+        d, l = sum(c.isdigit() for c in x), sum(c.isalpha() for c in x)
+        f = len(re.findall(r"(?<=\d)[a-z]|(?<=[a-z])\d", x))
+        return (len(x) >= 10 and d >= 3 and l >= 4 and f >= 3) or re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", x)
     rewritten = "_at_" in local  # 転送サービスが書き換えたアドレス（no_reply_at_example_co_jp_xxxx）
-    if not rewritten and ((len(lp) >= 10 and digits >= 3 and letters >= 4 and flips >= 3)
-                          or re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", lp) or mixed_case):
+    if not rewritten and (any(gibberish(x) for x in parts) or mixed_case):
         score += 2
         reasons.append("でたらめな文字列のアドレス")
 
@@ -528,22 +534,12 @@ def spam_score(msg):
             reasons.append(f"個人名のようなアドレスが {from_domain} から届いている")
 
     # 3i. 宅配・配送業者を名乗るが、送信元が宅配会社や大手通販ではない
-    if re.search(r"(配送|配達|お荷物|お届け|荷物|宅配)", name + subject) and from_domain \
+    if (re.search(r"(配送|配達|お荷物|お届け|荷物|宅配)", name) or re.search(r"(配送|配達|荷物|宅配|ご不在)", subject)) \
+            and from_domain \
             and not domain_matches(from_domain, DELIVERY_LEGIT) and not brand_hit and not known_company:
         score += 2
         reasons.append(f"配送の連絡を名乗るが送信元が {from_domain}")
 
-    # 3j. 送信元の認証に失敗しているうえ、本文で有名企業を名乗っている（偽の領収書など）
-    auth_failed = "dmarc=fail" in auth or re.search(r"(spf|dkim)=(fail|softfail)", auth) \
-        or re.match(r"(fail|softfail)", rspf)
-    if auth_failed and not brand_hit and from_domain and not known_company:
-        head = normalize(body_text(msg)[:1500])
-        for brand, (keywords, legit) in BRANDS.items():
-            keys = [re.sub(r"\s+", "", k.lower()) for k in keywords]
-            if keyword_hit(keys, head):
-                score += 2
-                reasons.append(f"本文で「{brand}」を名乗っているが送信元が {from_domain}")
-                break
 
     # 3h. 件名全体を < > で囲んでいる（最近の迷惑メールによくある形）
     if re.fullmatch(r"\s*[<〈《≪].*[>〉》≫]\s*", unicodedata.normalize("NFKC", subject)):
@@ -574,6 +570,19 @@ def spam_score(msg):
         score += pts
         sample = re.search(hits[0], haystack).group(0)
         reasons.append(f"あおり文句（「{sample}」など {len(hits)} 種類）")
+
+    # 3j. 送信元の認証に失敗しているうえ、本文で有名企業を名乗っている、あおり文句もある（偽の領収書など）
+    auth_failed = "dmarc=fail" in auth or re.search(r"(spf|dkim)=(fail|softfail)", auth) \
+        or re.match(r"(fail|softfail)", rspf)
+    if hits and auth_failed and not brand_hit and from_domain and not known_company:
+        head = normalize(body_text(msg)[:1500])
+        for brand, (keywords, legit) in BRANDS.items():
+            keys = [re.sub(r"\s+", "", k.lower()) for k in keywords
+                    if not k.startswith("re:") and len(k) >= 4 or not k.isascii()]
+            if keyword_hit(keys, head):
+                score += 2
+                reasons.append(f"本文で「{brand}」を名乗っているが送信元が {from_domain}")
+                break
 
     # 7. リンク先
     hosts = link_hosts(text)

@@ -434,6 +434,20 @@ def is_ip(host: str) -> bool:
         return False
 
 
+# 実際に届いている本物のお知らせ（他社名を件名に出す・転送で認証が崩れるなど誤判定しやすいもの）。
+# ドメインごと（先頭が @ でないもの）またはアドレス単位で指定。怪しいリンクがあるときは信用しない。
+TRUSTED_SENDERS = [
+    "ml.skylark.co.jp", "tabelog.com", "newsletter.tp-link.com", "timesclub.jp",
+    "crashlytics.com", "g-plan.net", "mb.softbank.co.jp",
+    "mail@dominos.jp", "support@sakura.ad.jp", "olentry_sy@vpass.ne.jp",
+]
+
+
+def is_trusted_sender(addr, from_domain):
+    a = addr.lower()
+    return any(a == t if "@" in t else domain_matches(from_domain, [t]) for t in TRUSTED_SENDERS)
+
+
 def spam_score(msg):
     """迷惑メールらしさを点数にする。(点数, 理由のリスト) を返す。"""
     score, reasons = 0, []
@@ -644,6 +658,10 @@ def spam_score(msg):
     if bad_tld:
         score += 2
         reasons.append(f"怪しいドメイン（{', '.join(sorted(bad_tld)[:3])}）")
+
+    link_bad = bad_tld or hosts & SHORTENERS or any(is_ip(h) for h in hosts)
+    if from_domain and is_trusted_sender(addr, from_domain) and not link_bad:
+        return 0, []
 
     return score, reasons
 

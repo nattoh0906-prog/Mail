@@ -1,59 +1,7 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-18T17:49:36+00:00",
+ "checked_at": "2026-12-18T17:56:48+00:00",
  "items": [
-  {
-   "uid": "92626",
-   "folder": "INBOX",
-   "date": "2026-12-12T16:18:44+09:00",
-   "name": "カブアンド",
-   "address": "noreply@kabuand.com",
-   "subject": "まだ間に合う！年内配送の返礼品⏰⚡最大54,000円OFFクーポン、ふるさと納税にも使えます‼",
-   "score": 5,
-   "reasons": [
-    "差出人名や件名に見えない文字を混ぜている",
-    "配送の連絡を名乗るが送信元が kabuand.com"
-   ]
-  },
-  {
-   "uid": "92432",
-   "folder": "INBOX",
-   "date": "2026-12-02T05:44:50+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "「ロケットナウサービス利用規約」 等改訂のお知らせ",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
-   "uid": "92262",
-   "folder": "INBOX",
-   "date": "2026-11-25T08:24:54+09:00",
-   "name": "カブアンド",
-   "address": "noreply@kabuand.com",
-   "subject": "⚠ 【重要】明日23:59まで！ ⚠",
-   "score": 4,
-   "reasons": [
-    "差出人名や件名に見えない文字を混ぜている",
-    "あおり文句（「【重要】」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "92161",
-   "folder": "INBOX",
-   "date": "2026-11-21T08:46:59+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【最大2,000円OFF】 ４日限定で、ハズレなしのご褒美くじ♪",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
   {
    "uid": "92007",
    "folder": "INBOX",
@@ -113,19 +61,6 @@
    ]
   },
   {
-   "uid": "91341",
-   "folder": "INBOX",
-   "date": "2026-10-15T19:06:22+09:00",
-   "name": "ソースネクスト",
-   "address": "info@sourcenext.info",
-   "subject": "【ソースネクスト】当社サイトへの不正アクセスによるお客様情報流出のお詫びとパスワード再設定のお願い",
-   "score": 5,
-   "reasons": [
-    "あおり文句（「不正アクセス」など 3 種類）",
-    "怪しいドメイン（sourcenext.info）"
-   ]
-  },
-  {
    "uid": "91291",
    "folder": "INBOX",
    "date": "2026-10-13T16:26:56+09:00",
@@ -137,6 +72,19 @@
     "「三井住友」を名乗っているが送信元が westmorelandlions.org",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「ポイントの失効」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "91261",
+   "folder": "INBOX",
+   "date": "2026-10-11T23:33:25-06:00",
+   "name": "e‍オリコ",
+   "address": "support@teratreenetworks.com",
+   "subject": "【オリコカー‍ド‍】‍お客‍様情報‍の‍確‍認‍をお願い‍い‍た‍します（‍問い合わせ番‍号：10657922）",
+   "score": 7,
+   "reasons": [
+    "「オリコ」を名乗っているが送信元が teratreenetworks.com",
+    "差出人名や件名に見えない文字を混ぜている"
    ]
   },
   {
@@ -157,7 +105,7 @@
    "uid": "91148",
    "folder": "INBOX",
    "date": "2026-10-05T23:08:25-03:30",
-   "name": "セゾンカード",
+   "name": "セゾ‍ンカ‍ード",
    "address": "short@ynot.net.au",
    "subject": "【クレディセゾン】お客様情報の確認をお願いいたします（問い合わせ番号：129010）",
    "score": 7,
@@ -167,29 +115,16 @@
    ]
   },
   {
-   "uid": "91137",
+   "uid": "91021",
    "folder": "INBOX",
-   "date": "2026-10-05T08:25:16+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "同じお店で5回注文すると…最大3,000円OFF！",
-   "score": 4,
+   "date": "2026-09-27T20:22:28-11:00",
+   "name": "e‍オリコ",
+   "address": "central@horsehairbraceletsbyerica.com",
+   "subject": "【オリ‍コカード】‍お‍客様‍情‍報の確‍認をお願い‍いたします‍（問‍い合‍わせ‍番‍号‍：133515）",
+   "score": 7,
    "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
-   "uid": "91017",
-   "folder": "INBOX",
-   "date": "2026-09-28T05:56:45+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "観戦のおともに★応援グルメ、もう決めましたか？",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
+    "「オリコ」を名乗っているが送信元が horsehairbraceletsbyerica.com",
+    "差出人名や件名に見えない文字を混ぜている"
    ]
   },
   {
@@ -248,25 +183,25 @@
    ]
   },
   {
-   "uid": "90849",
+   "uid": "90842",
    "folder": "INBOX",
-   "date": "2026-09-18T07:19:29+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【もうすぐ連休】これだけは伝えておきたいです！",
-   "score": 4,
+   "date": "2026-09-18T14:49:48+09:00",
+   "name": "ビ‍ュ‍‍ー‍カー‍ド‍",
+   "address": "air@lean-kaizen-kanban.com",
+   "subject": "【ビューカード】お客様情報の確認をお願いいたします（問い合わせ番号：（117170）",
+   "score": 7,
    "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
+    "「ビューカード」を名乗っているが送信元が lean-kaizen-kanban.com",
+    "差出人名や件名に見えない文字を混ぜている"
    ]
   },
   {
    "uid": "90825",
    "folder": "INBOX",
    "date": "2026-09-17T14:39:43+09:00",
-   "name": "アメリカン・エキスプレス",
+   "name": "アメリ‍カン‍・エ‍キ‍‍スプレ‍ス‍",
    "address": "more@arosha.com",
-   "subject": "【American Express】年収情報更新のお願い",
+   "subject": "【‍Ame‍rica‍n‍ E‍x‍p‍ress‍】‍年‍収‍‍情報‍更‍‍新‍のお願い",
    "score": 10,
    "reasons": [
     "「アメリカン・エキスプレス」を名乗っているが送信元が arosha.com",
@@ -275,10 +210,23 @@
    ]
   },
   {
+   "uid": "90776",
+   "folder": "INBOX",
+   "date": "2026-09-14T16:54:58+09:00",
+   "name": "A‍N‍A‍‍",
+   "address": "account@aspect-data-technology.com",
+   "subject": "【重‍要‍】申請者‍情報‍ご‍確‍認のお願‍い（ANA補償申請）",
+   "score": 7,
+   "reasons": [
+    "「ANA」を名乗っているが送信元が aspect-data-technology.com",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
    "uid": "90686",
    "folder": "INBOX",
    "date": "2026-09-09T11:34:07+09:00",
-   "name": "セゾンカード",
+   "name": "セゾンカ‍ー‍ド",
    "address": "determine@globalwestmarine.com",
    "subject": "【セゾンカード】会員情報の定期確認のお願い",
    "score": 8,
@@ -286,19 +234,6 @@
     "「セゾン」を名乗っているが送信元が globalwestmarine.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「ポイントの確認・交換」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "90694",
-   "folder": "INBOX",
-   "date": "2026-09-09T08:00:21+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【NEW】 ロケットナウでApple Payが使えるようになりました。",
-   "score": 5,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "件名に「Apple」があるが送信元が privaterelay.appleid.com"
    ]
   },
   {
@@ -322,21 +257,20 @@
    "name": "問い合わせデスク（会員向け）",
    "address": "mail-notice@poker8.trooas.info",
    "subject": "【重要】セゾン ご利用に関する確認のお願い",
-   "score": 8,
+   "score": 6,
    "reasons": [
     "件名に「セゾン」があるが送信元が poker8.trooas.info",
     "使い捨てのような送信元（poker8.trooas.info）",
-    "あおり文句（「【重要】」など 1 種類）",
-    "怪しいドメイン（poker8.trooas.info）"
+    "あおり文句（「【重要】」など 1 種類）"
    ]
   },
   {
    "uid": "90665",
    "folder": "INBOX",
    "date": "2026-09-07T17:53:14+09:00",
-   "name": "三井住友カード",
+   "name": "三井‍住友カード",
    "address": "town@fiestaonline.com",
-   "subject": "【三井住友カード】お客様情報の確認をお願いいたします",
+   "subject": "【‍三‍井住友カード】お‍客‍様‍‍情報‍の‍確‍認‍‍をお願‍いいたし‍ま‍す",
    "score": 7,
    "reasons": [
     "「三井住友」を名乗っているが送信元が fiestaonline.com",
@@ -358,25 +292,12 @@
    ]
   },
   {
-   "uid": "90639",
-   "folder": "INBOX",
-   "date": "2026-09-05T18:12:47+09:00",
-   "name": "相談センター／会員様向け",
-   "address": "members@saints.angel.pqyoh.info",
-   "subject": "【ご依頼】：Visaカードの利用確認をお願いします",
-   "score": 5,
-   "reasons": [
-    "件名に「VISA」があるが送信元が saints.angel.pqyoh.info",
-    "怪しいドメイン（pqyoh.info, saints.angel.pqyoh.info）"
-   ]
-  },
-  {
    "uid": "90618",
    "folder": "INBOX",
    "date": "2026-09-04T13:04:06+09:00",
-   "name": "アメリカン・エキスプレス",
+   "name": "ア‍‍メリ‍カン‍・‍エキスプレス‍",
    "address": "determine@lyrishares.com",
-   "subject": "【American Express】年収情報更新のお願い",
+   "subject": "【‍Am‍er‍‍ic‍an ‍E‍x‍pres‍‍s】年収‍情報更‍新の‍お願‍い",
    "score": 11,
    "reasons": [
     "「アメリカン・エキスプレス」を名乗っているが送信元が lyrishares.com",
@@ -386,17 +307,29 @@
    ]
   },
   {
+   "uid": "90532",
+   "folder": "INBOX",
+   "date": "2026-08-30T15:49:34+09:00",
+   "name": "A‍NA",
+   "address": "unit@animalcontrolmontreal.com",
+   "subject": "【重‍要】‍申‍‍請‍者情‍報ご‍確認の‍お願い‍（ANA‍‍補償申‍請‍‍）",
+   "score": 7,
+   "reasons": [
+    "「ANA」を名乗っているが送信元が animalcontrolmontreal.com",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
    "uid": "90525",
    "folder": "INBOX",
    "date": "2026-08-29T03:26:07-09:00",
    "name": "ANAのマイレージクラブ：会員サービス",
    "address": "email@bench.huuzc.info",
    "subject": "ANAのマイレージバンク｜マイル期限の確認依頼",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "「ANA」を名乗っているが送信元が bench.huuzc.info",
-    "あおり文句（「ポイントに交換」など 1 種類）",
-    "怪しいドメイン（bench.huuzc.info, huuzc.info）"
+    "あおり文句（「ポイントに交換」など 1 種類）"
    ]
   },
   {
@@ -406,11 +339,10 @@
    "name": "ANAのマイレージクラブより",
    "address": "messages@died.devices.qc0q0m.info",
    "subject": "【キャンペーン開催中】｜マイルで買い物と特典交換",
-   "score": 7,
+   "score": 5,
    "reasons": [
     "「ANA」を名乗っているが送信元が died.devices.qc0q0m.info",
-    "あおり文句（「ポイント、電子マネー、ギフト券に交換」など 1 種類）",
-    "怪しいドメイン（died.devices.qc0q0m.info, qc0q0m.info）"
+    "あおり文句（「ポイント、電子マネー、ギフト券に交換」など 1 種類）"
    ]
   },
   {
@@ -428,27 +360,15 @@
    ]
   },
   {
-   "uid": "90466",
-   "folder": "INBOX",
-   "date": "2026-08-25T08:54:09+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【MUSINSAコラボ】韓国の人気アイテムが90%OFFで買えるチャンス！",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
    "uid": "90421",
    "folder": "INBOX",
    "date": "2026-08-22T11:41:11+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式会社ビュ‍ーカー‍ド‍",
    "address": "hope@rostamis.com",
-   "subject": "【重要】カードの機能を一部制限しております",
-   "score": 5,
+   "subject": "【重要】カー‍ド‍の‍機‍能を一部制‍限し‍て‍おり‍ます‍",
+   "score": 9,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が rostamis.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「重要なお知らせ」など 2 種類）"
    ]
@@ -457,9 +377,9 @@
    "uid": "90362",
    "folder": "INBOX",
    "date": "2026-08-18T15:04:07+09:00",
-   "name": "ANAマイレージクラブ事務局",
+   "name": "ANA‍マ‍イレ‍ージクラブ‍事務‍局‍",
    "address": "too@ancestryangel.com",
-   "subject": "【重要】ANAマイレージクラブ：マイル加算手続きのご案内",
+   "subject": "【‍‍重‍‍要】AN‍Aマ‍イレー‍ジクラ‍ブ：‍マ‍イル加算‍‍手続きのご案内",
    "score": 7,
    "reasons": [
     "「ANA」を名乗っているが送信元が ancestryangel.com",
@@ -470,11 +390,12 @@
    "uid": "90332",
    "folder": "INBOX",
    "date": "2026-08-16T11:51:47+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株‍式会社‍ビュ‍ーカ‍ー‍ド",
    "address": "large@framhus.com",
-   "subject": "【ビューカード】登録情報の再確認のお願い",
-   "score": 4,
+   "subject": "【‍ビューカード‍】‍登録‍情‍報の再‍確‍‍認の‍‍お‍願い‍",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が framhus.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
    ]
@@ -483,11 +404,12 @@
    "uid": "90316",
    "folder": "INBOX",
    "date": "2026-08-15T12:14:23+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式‍会社ビューカ‍ード",
    "address": "doctor@goldfilledchains.com",
-   "subject": "【ビューカード】登録情報の再確認のお願い",
-   "score": 4,
+   "subject": "【ビューカー‍ド】‍‍登‍録‍情‍報‍‍の‍再‍確‍‍認‍‍の‍‍‍お願‍い‍",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が goldfilledchains.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
    ]
@@ -496,9 +418,9 @@
    "uid": "90314",
    "folder": "INBOX",
    "date": "2026-08-15T10:12:35+09:00",
-   "name": "ANAマイレージクラブ事務局",
+   "name": "A‍N‍‍A‍‍マ‍イレージ‍クラ‍ブ‍事‍務‍局‍",
    "address": "perhaps@hungarybudapest.com",
-   "subject": "【重要】ANAマイレージクラブ：マイル加算手続きのご案内",
+   "subject": "【重‍要】‍A‍NA‍‍マイ‍レ‍ージ‍クラ‍‍ブ：マイ‍ル‍加算手続きの‍ご案‍内‍‍",
    "score": 8,
    "reasons": [
     "「ANA」を名乗っているが送信元が hungarybudapest.com",
@@ -507,27 +429,15 @@
    ]
   },
   {
-   "uid": "90320",
-   "folder": "INBOX",
-   "date": "2026-08-15T08:37:54+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【お盆限定】100%当たり！最大3,000円クーポンくじ★",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
    "uid": "90311",
    "folder": "INBOX",
    "date": "2026-08-14T18:42:53+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式‍会社ビューカード‍",
    "address": "staff@dolphinmusandamtour.com",
-   "subject": "【ビューカード】登録情報の再確認のお願い",
-   "score": 4,
+   "subject": "【‍‍ビ‍ューカー‍ド】‍登‍録情‍‍‍報‍‍の再‍‍確‍認の‍‍お願‍‍い‍",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が dolphinmusandamtour.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
    ]
@@ -536,11 +446,12 @@
    "uid": "90303",
    "folder": "INBOX",
    "date": "2026-08-14T10:32:52+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式‍会社‍ビュー‍カード",
    "address": "this@wearableonsale.com",
-   "subject": "【ビューカード】登録情報の再確認のお願い",
-   "score": 4,
+   "subject": "【ビューカード】‍登‍録‍情‍‍報‍の再‍‍確‍認‍の‍お‍願‍い‍",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が wearableonsale.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
    ]
@@ -549,9 +460,9 @@
    "uid": "90270",
    "folder": "INBOX",
    "date": "2026-08-12T14:52:20+09:00",
-   "name": "ANAマイレージクラブ事務局",
+   "name": "A‍N‍‍Aマ‍イ‍レ‍‍ー‍ジクラブ事務局",
    "address": "account@doghousecoral.com",
-   "subject": "【重要】ANAマイレージクラブ：マイル加算手続きのご案内",
+   "subject": "【‍重要‍】ANAマ‍イレ‍ー‍ジク‍ラブ：‍‍マ‍イ‍ル加算手‍‍続きのご案‍‍内‍‍",
    "score": 7,
    "reasons": [
     "「ANA」を名乗っているが送信元が doghousecoral.com",
@@ -562,7 +473,7 @@
    "uid": "90269",
    "folder": "INBOX",
    "date": "2026-08-12T13:31:23+09:00",
-   "name": "セゾンカード",
+   "name": "セ‍ゾ‍ンカー‍ド‍",
    "address": "chance@handcarvedharleys.com",
    "subject": "【クレディセゾン】お客様情報の確認をお願いいたします（問い合わせ番号：8863299）",
    "score": 7,
@@ -575,7 +486,7 @@
    "uid": "90266",
    "folder": "INBOX",
    "date": "2026-08-12T10:30:26+09:00",
-   "name": "セゾンカード",
+   "name": "セ‍ゾ‍ン‍カー‍ド",
    "address": "agree@le-shark.com",
    "subject": "【クレディセゾン】お客様情報の確認をお願いいたします（問い合わせ番号：05628165）",
    "score": 9,
@@ -589,7 +500,7 @@
    "uid": "90241",
    "folder": "INBOX",
    "date": "2026-08-10T11:17:00+09:00",
-   "name": "セゾンカード",
+   "name": "セゾン‍カード",
    "address": "particularly@ratremovalcharlestonsc.com",
    "subject": "【クレディセゾン】お客様情報の確認をお願いいたします（問い合わせ番号：6379565）",
    "score": 7,
@@ -602,11 +513,12 @@
    "uid": "90230",
    "folder": "INBOX",
    "date": "2026-08-09T12:48:25+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株‍式会‍社ビ‍ューカー‍ド",
    "address": "senior@ground-vac.com",
-   "subject": "【ビューカード】登録情報の再確認のお願い",
-   "score": 4,
+   "subject": "【‍‍ビュ‍ーカード‍】‍‍登‍録‍‍情‍‍報‍の‍再‍‍確‍認の‍お‍願‍‍い",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が ground-vac.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
    ]
@@ -615,11 +527,12 @@
    "uid": "90225",
    "folder": "INBOX",
    "date": "2026-08-09T10:05:31+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式会‍社ビュー‍カー‍ド‍",
    "address": "whose@windwitcher.net",
-   "subject": "【重要】カードの機能を一部制限しております",
-   "score": 4,
+   "subject": "【重‍要】カー‍ドの機能を一部制限してお‍り‍ます",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が windwitcher.net",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「利用を一部制限」など 1 種類）"
    ]
@@ -628,11 +541,12 @@
    "uid": "90221",
    "folder": "INBOX",
    "date": "2026-08-08T22:27:11+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式会社ビューカー‍ド",
    "address": "pressure@metrocontractor.com",
-   "subject": "【ビューカード】登録情報の再確認のお願い",
-   "score": 4,
+   "subject": "【‍ビュ‍ー‍カー‍ド‍】‍‍‍登録情‍報の‍再‍確‍認の‍‍お‍願‍‍い‍",
+   "score": 8,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が metrocontractor.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
    ]
@@ -651,23 +565,10 @@
    ]
   },
   {
-   "uid": "90171",
-   "folder": "INBOX",
-   "date": "2026-08-05T09:35:05+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【ロケットナウ限定】MUSINSAポップアップ先行入場チャンス★",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
    "uid": "90122",
    "folder": "INBOX",
    "date": "2026-08-02T12:44:59+09:00",
-   "name": "会員通知メール",
+   "name": "会員通知‍メール",
    "address": "and@bottleservicehost.com",
    "subject": "【Amazon.co.jp】Prime会費決済確認に関するお知らせ",
    "score": 7,
@@ -681,7 +582,7 @@
    "uid": "90113",
    "folder": "INBOX",
    "date": "2026-08-01T23:26:22+09:00",
-   "name": "アップル（日本）",
+   "name": "アップル‍（‍日本）‍",
    "address": "sign@sc-wood.com.tw",
    "subject": "Apple Account に関するセキュリティ通知",
    "score": 11,
@@ -696,7 +597,7 @@
    "uid": "90106",
    "folder": "INBOX",
    "date": "2026-08-01T16:26:10+09:00",
-   "name": "会員通知メール",
+   "name": "会員通‍知メール",
    "address": "power@ventotenewifi.com",
    "subject": "【Amazon.co.jp】Prime会費決済確認に関するお知らせ",
    "score": 7,
@@ -710,9 +611,9 @@
    "uid": "90104",
    "folder": "INBOX",
    "date": "2026-08-01T14:42:55+09:00",
-   "name": "三井住友カード",
+   "name": "三井住友カ‍ー‍‍ド‍",
    "address": "current@fairmontholidays.com",
-   "subject": "【三井住友カード】登録情報の再確認のお願い",
+   "subject": "【三井‍住‍友カ‍ー‍ド‍】登録‍情‍報‍の‍再‍確認の‍お願い‍",
    "score": 8,
    "reasons": [
     "「三井住友」を名乗っているが送信元が fairmontholidays.com",
@@ -724,9 +625,9 @@
    "uid": "90103",
    "folder": "INBOX",
    "date": "2026-08-01T14:42:19+09:00",
-   "name": "三井住友カード",
+   "name": "三‍井住‍友カード‍‍",
    "address": "death@sugadaira-kameya.co.jp",
-   "subject": "カード利用制限による利用不可のお知らせ【三井住友カード】",
+   "subject": "カー‍ド‍利用‍制限によ‍る利用不‍可のお‍知らせ‍【三井‍住‍友‍カー‍ド‍】",
    "score": 8,
    "reasons": [
     "「三井住友」を名乗っているが送信元が sugadaira-kameya.co.jp",
@@ -738,9 +639,9 @@
    "uid": "90095",
    "folder": "INBOX",
    "date": "2026-07-31T17:19:52+09:00",
-   "name": "三井住友カード",
+   "name": "三‍井住友カ‍ード‍",
    "address": "help@manitowocdumpsterrental.com",
-   "subject": "カード利用制限による利用不可のお知らせ【三井住友カード】",
+   "subject": "カード利用制‍限‍に‍よ‍る利用不可のお‍知らせ【三井‍住友カー‍ド‍】‍",
    "score": 8,
    "reasons": [
     "「三井住友」を名乗っているが送信元が manitowocdumpsterrental.com",
@@ -752,9 +653,9 @@
    "uid": "90093",
    "folder": "INBOX",
    "date": "2026-07-31T16:32:59+09:00",
-   "name": "三井住友カード",
+   "name": "三‍井住友‍カ‍ード",
    "address": "hold@atr-c.jp",
-   "subject": "【三井住友カード】登録情報の再確認のお願い",
+   "subject": "【三井‍住‍友カード】登録‍情報の‍再確認のお願い‍",
    "score": 8,
    "reasons": [
     "「三井住友」を名乗っているが送信元が atr-c.jp",
@@ -766,27 +667,14 @@
    "uid": "90033",
    "folder": "INBOX",
    "date": "2026-07-27T19:36:31+09:00",
-   "name": "三井住友カード",
+   "name": "三‍井住友‍カ‍ード",
    "address": "feeling@hike-log.com",
-   "subject": "【三井住友カード】登録情報の再確認のお願い",
+   "subject": "【三井‍住‍友カード】登録‍情報の‍再確認のお願い‍",
    "score": 8,
    "reasons": [
     "「三井住友」を名乗っているが送信元が hike-log.com",
     "差出人名や件名に見えない文字を混ぜている",
     "あおり文句（「登録情報の確認」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "90014",
-   "folder": "INBOX",
-   "date": "2026-07-26T17:26:53+09:00",
-   "name": "カブアンド",
-   "address": "noreply@kabuand.com",
-   "subject": "KABU&カードデビューで最大【10万円】当たる🥇✨",
-   "score": 4,
-   "reasons": [
-    "差出人名や件名に見えない文字を混ぜている",
-    "あおり文句（「当選」など 1 種類）"
    ]
   },
   {
@@ -808,7 +696,7 @@
    "uid": "89944",
    "folder": "INBOX",
    "date": "2026-07-22T17:11:25+09:00",
-   "name": "アップル（日本）",
+   "name": "アップル‍（‍日本）",
    "address": "family@mandmllc.net",
    "subject": "Apple IDのご利用に関する確認のお願い（自動配信）",
    "score": 11,
@@ -823,7 +711,7 @@
    "uid": "89943",
    "folder": "INBOX",
    "date": "2026-07-22T17:04:11+09:00",
-   "name": "アップル（日本）",
+   "name": "ア‍ップル（‍日‍本‍）",
    "address": "among@bqsmgmt.com",
    "subject": "Apple Account に関するセキュリティ通知",
    "score": 13,
@@ -850,45 +738,6 @@
    ]
   },
   {
-   "uid": "89854",
-   "folder": "INBOX",
-   "date": "2026-07-13T09:55:08+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "楽天ペイ決済が新規オープン！もうチェックしましたか？",
-   "score": 5,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "件名に「楽天」があるが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
-   "uid": "89589",
-   "folder": "INBOX",
-   "date": "2026-06-20T10:43:03+00:00",
-   "name": "RocketNow",
-   "address": "no_reply_at_rocketnow_co_jp_pc2jtpzdqt_4e754383@privaterelay.appleid.com",
-   "subject": "【100%当たり】応援クーポンくじが明日スタート！",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
-   "uid": "89529",
-   "folder": "INBOX",
-   "date": "2026-06-15T10:16:54+00:00",
-   "name": "共通オートバックスID",
-   "address": "no-reply_at_autobacs_com_4shhrmbds8_afb2e571@privaterelay.appleid.com",
-   "subject": "[オートバックス共通ID]会員登録完了のご案内",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「Apple」を名乗っているが送信元が privaterelay.appleid.com"
-   ]
-  },
-  {
    "uid": "89519",
    "folder": "INBOX",
    "date": "2026-06-14T09:39:23+00:00",
@@ -902,10 +751,23 @@
    ]
   },
   {
+   "uid": "89496",
+   "folder": "INBOX",
+   "date": "2026-06-12T08:46:08+09:00",
+   "name": "ヨドバシ・ドット・コム・13224",
+   "address": "hanakohayashi@vukat.cceclub.com",
+   "subject": "【ヨドバシ.com】アカウントの一時利用制限とパスワード再設定のお願い #1781221548",
+   "score": 7,
+   "reasons": [
+    "「ヨドバシ」を名乗っているが送信元が vukat.cceclub.com",
+    "あおり文句（「アカウントの一時利用制限」など 3 種類）"
+   ]
+  },
+  {
    "uid": "89482",
    "folder": "INBOX",
    "date": "2026-06-11T12:26:58+09:00",
-   "name": "三井住友カード",
+   "name": "三‍‍井‍住‍友‍カ‍ー‍ド",
    "address": "or@olilebaron.com",
    "subject": "【三井住友カード】お客様情報の確認をお願いいたします",
    "score": 7,
@@ -918,7 +780,7 @@
    "uid": "89257",
    "folder": "INBOX",
    "date": "2026-05-31T12:20:38+09:00",
-   "name": "イオンフィナンシャルサービス株式会社",
+   "name": "イ‍オンフィ‍ナ‍ンシ‍ャル‍サ‍ー‍ビス株‍式‍会‍社‍",
    "address": "newspaper@lovelanguage.com.mx",
    "subject": "【AEON】ご支援に感謝して、10000ポイントを贈呈",
    "score": 6,
@@ -931,7 +793,7 @@
    "uid": "89161",
    "folder": "INBOX",
    "date": "2026-05-27T22:41:10+09:00",
-   "name": "三井住友カード",
+   "name": "三‍‍井‍住‍友‍カ‍ード",
    "address": "difference@internetemb.com",
    "subject": "【三井住友カード】お客様情報の確認をお願いいたします",
    "score": 7,
@@ -941,31 +803,32 @@
    ]
   },
   {
+   "uid": "87649",
+   "folder": "INBOX",
+   "date": "2026-04-28T14:35:49+09:00",
+   "name": "JRE POINT事務局",
+   "address": "admin@mail23.iaave.com",
+   "subject": "JRE POINT有効期限のお知らせ",
+   "score": 6,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が mail23.iaave.com",
+    "あおり文句（「ポイント有効期限」など 2 種類）"
+   ]
+  },
+  {
    "uid": "86952",
    "folder": "INBOX",
    "date": "2026-04-17T15:52:57+09:00",
-   "name": "株式会社ビューカード",
+   "name": "株式会社‍ビューカード",
    "address": "n13fgz3699ia@unix-okinawa.co.jp",
    "subject": "【ビューカード】お客様情報更新に関するお願い（住所・電話番号等）に変更はございませんか？",
-   "score": 8,
+   "score": 12,
    "reasons": [
+    "「ビューカード」を名乗っているが送信元が unix-okinawa.co.jp",
     "差出人名や件名に見えない文字を混ぜている",
     "でたらめな文字列のアドレス",
     "個人名のようなアドレスが unix-okinawa.co.jp から届いている",
     "あおり文句（「重要なお知らせ」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "86788",
-   "folder": "INBOX",
-   "date": "2026-04-14T10:08:44+09:00",
-   "name": "和倉温泉加賀屋",
-   "address": "noreply@489pro.com",
-   "subject": "日本橋高島屋「春の味百選」出店のご案内｜わくうらだより",
-   "score": 4,
-   "reasons": [
-    "件名に「タカシマヤ」があるが送信元が 489pro.com",
-    "返信先が別ドメイン（kagaya.co.jp）"
    ]
   },
   {
@@ -1078,16 +941,16 @@
    ]
   },
   {
-   "uid": "85422",
+   "uid": "82849",
    "folder": "INBOX",
-   "date": "2026-02-22T16:21:36+09:00",
-   "name": "セブンカード",
-   "address": "mail-news@7card.co.jp",
-   "subject": "【重要】セブンカードからの大切なお知らせ",
-   "score": 5,
+   "date": "2025-12-23T05:03:14+09:00",
+   "name": "【UCカード株式会社】",
+   "address": "ynoa3afi@starslink.jp",
+   "subject": "＜重要＞登録情報の確認をお願い",
+   "score": 7,
    "reasons": [
-    "使い捨てのような送信元（7card.co.jp）",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
+    "「UCカード」を名乗っているが送信元が starslink.jp",
+    "あおり文句（「ご利用制限」など 4 種類）"
    ]
   },
   {
@@ -1111,9 +974,9 @@
    "name": "【UCカード】",
    "address": "y1tht1fmmc@8jigen.co.jp",
    "subject": "＜重要＞登録情報の確認をお願い",
-   "score": 5,
+   "score": 7,
    "reasons": [
-    "使い捨てのような送信元（8jigen.co.jp）",
+    "「UCカード」を名乗っているが送信元が 8jigen.co.jp",
     "あおり文句（「ご利用制限」など 4 種類）"
    ]
   },

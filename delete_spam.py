@@ -86,7 +86,9 @@ BRANDS = {
     "国税庁": (["国税庁", "e-tax", "税務署"], ["nta.go.jp", "e-tax.nta.go.jp"]),
     "ETC": (["etc利用", "etcサービス", "etc利用照会"], ["etc-meisai.jp", "go-etc.jp", "w-nexco.co.jp",
                                                        "c-nexco.co.jp", "e-nexco.co.jp"]),
-    "えきねっと": (["えきねっと", "eki-net", "jr東日本"], ["eki-net.com", "jreast.co.jp"]),
+    "JR東日本": (["えきねっと", "えきネット", "eki-net", "jr東日本", "東日本旅客鉄道", "jreリワード", "jreポイント"],
+                 ["eki-net.com", "jreast.co.jp", "jrepoint.jp"]),
+    "バクラク": (["バクラク", "layerx"], ["layerx.jp", "layerx.co.jp", "bakuraku.jp"]),
     "ヤマト運輸": (["ヤマト運輸", "クロネコ"], ["kuronekoyamato.co.jp", "yamato-hd.co.jp"]),
     "佐川急便": (["佐川急便", "sagawa"], ["sagawa-exp.co.jp"]),
     "Microsoft": (["microsoft", "マイクロソフト", "outlook"], ["microsoft.com", "outlook.com",
@@ -371,6 +373,19 @@ def spam_score(msg):
             score += 3
             reasons.append(f"「{brand}」の名前を全角や数字で崩して表記")
             break
+
+    # 3c. アドレスの @ より前に別のドメイン名を埋め込んでいる（no-reply.layerx.jp@caifuzd.com など）
+    local = addr.rsplit("@", 1)[0].lower() if "@" in addr else ""
+    m = re.search(r"[a-z0-9-]+\.(?:co\.jp|ne\.jp|or\.jp|go\.jp|ac\.jp|jp|com|net|org)\b", local)
+    if m and not from_domain.endswith(m.group(0)):
+        score += 3
+        reasons.append(f"アドレスに別のドメイン名（{m.group(0)}）を埋め込んでいる")
+
+    # 3d. でたらめな文字列のドメイン（yejhryjxag.jiaozuocl.com など）
+    labels = from_domain.split(".")[:-1]
+    if any(len(l) >= 6 and re.search(r"[bcdfghjklmnpqrstvwxyz]{5,}", l) for l in labels):
+        score += 2
+        reasons.append(f"でたらめな文字列のドメイン（{from_domain}）")
 
     # 4. 表示名にメールアドレスが入っていて、実際のアドレスと違う
     m = re.search(r"[\w.+-]+@([\w-]+\.[\w.-]+)", name)

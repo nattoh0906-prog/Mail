@@ -1,8 +1,11 @@
-# 迷惑メールの候補を一覧にする（list）/ 選んだメールだけ削除する（delete）
-# Claude とのチャットから実行して使う
+# 迷惑メールの候補を調べて data ブランチの candidates/<サービス>.json に保存する（list）
+# delete のときは指定した UID を削除してから、候補を調べ直して保存する
+# spam-app（スマホ用アプリ）や Claude とのチャットから実行して使う
 name: 迷惑メール確認・削除
 
 on:
+  schedule:
+    - cron: "43 21 * * *"   # 毎日 21:43 UTC = 日本時間 6:43（[spam] 自動削除のあと）
   workflow_dispatch:
     inputs:
       provider:
@@ -11,7 +14,7 @@ on:
         options: [biglobe, softbank]
         default: biglobe
       action:
-        description: "list = 候補を一覧表示 / delete = UID を指定して削除"
+        description: "list = 候補を調べる / delete = UID を指定して削除"
         type: choice
         options: [list, delete]
         default: list
@@ -20,36 +23,68 @@ on:
         required: false
         default: ""
       days:
-        description: "list のとき：直近何日分を調べるか"
+        description: "直近何日分を調べるか"
         required: false
         default: "30"
 
 permissions:
-  contents: read
-
-concurrency:
-  group: review-spam-${{ inputs.provider }}
+  contents: write
 
 jobs:
   review:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        provider: ${{ github.event_name == 'schedule' && fromJSON('["biglobe","softbank"]') || fromJSON(format('["{0}"]', inputs.provider)) }}
+    concurrency:
+      group: spam-data-${{ matrix.provider }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      PROVIDER: ${{ matrix.provider }}
+      ACTION: ${{ inputs.action || 'list' }}
+      UIDS: ${{ inputs.uids }}
+      DAYS: ${{ inputs.days || '30' }}
+      MAIL_USER: ${{ matrix.provider == 'softbank' && secrets.SOFTBANK_USER || secrets.BIGLOBE_USER }}
+      MAIL_PASSWORD: ${{ matrix.provider == 'softbank' && secrets.SOFTBANK_PASSWORD || secrets.BIGLOBE_PASSWORD }}
+      GH_TOKEN: ${{ github.token }}
     steps:
+      - name: 設定の確認
+        id: check
+        run: |
+          if [ -z "$MAIL_USER" ] || [ -z "$MAIL_PASSWORD" ]; then
+            echo "::notice::$PROVIDER のユーザー名・パスワードが Secrets に登録されていないので、スキップします。"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
+        if: steps.check.outputs.skip != 'true'
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
-      - name: 実行
-        env:
-          PROVIDER: ${{ inputs.provider }}
-          ACTION: ${{ inputs.action }}
-          UIDS: ${{ inputs.uids }}
-          DAYS: ${{ inputs.days }}
-          MAIL_USER: ${{ inputs.provider == 'softbank' && secrets.SOFTBANK_USER || secrets.BIGLOBE_USER }}
-          MAIL_PASSWORD: ${{ inputs.provider == 'softbank' && secrets.SOFTBANK_PASSWORD || secrets.BIGLOBE_PASSWORD }}
+      - name: 選んだメールを削除
+        if: steps.check.outputs.skip != 'true' && env.ACTION == 'delete'
+        run: python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
+      - name: 迷惑メールの候補を調べる
+        if: steps.check.outputs.skip != 'true'
+        run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"
+      - name: 候補一覧を data ブランチに保存
+        if: steps.check.outputs.skip != 'true'
         run: |
-          if [ "$ACTION" = "list" ]; then
-            python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300
-          else
-            python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
+          set -e
+          REPO="$GITHUB_REPOSITORY"
+          FILE="candidates/$PROVIDER.json"
+          if ! gh api "repos/$REPO/branches/data" >/dev/null 2>&1; then
+            MAIN_SHA=$(gh api "repos/$REPO/git/ref/heads/main" --jq .object.sha)
+            gh api -X POST "repos/$REPO/git/refs" -f ref=refs/heads/data -f sha="$MAIN_SHA" >/dev/null
           fi
+          for i in 1 2 3; do
+            SHA=$(gh api "repos/$REPO/contents/$FILE?ref=data" --jq .sha 2>/dev/null || true)
+            ARGS=(-X PUT "repos/$REPO/contents/$FILE" -f message="Update $FILE" -f branch=data
+                  -f content="$(base64 -w0 "out/$PROVIDER.json")")
+            [ -n "$SHA" ] && ARGS+=(-f sha="$SHA")
+            if gh api "${ARGS[@]}" >/dev/null; then echo "保存しました: $FILE"; exit 0; fi
+            sleep 3
+          done
+          exit 1

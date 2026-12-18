@@ -548,6 +548,33 @@ def apply_action(conn, raw_folder, uids, move_to):
     return done
 
 
+def write_json(path, provider, results):
+    """アプリが読む候補一覧を書き出す。"""
+    import json
+    items = []
+    for raw, found in results.items():
+        for uid, (date, frm, subj), reasons in found:
+            score = 0
+            if reasons and reasons[0].endswith("点"):
+                score = int(reasons[0][:-1])
+                reasons = reasons[1:]
+            name, addr = email.utils.parseaddr(frm)
+            try:
+                ts = email.utils.parsedate_to_datetime(date).isoformat()
+            except Exception:
+                ts = ""
+            items.append({"uid": uid.decode(), "folder": imap_utf7_decode(raw), "date": ts,
+                          "name": name, "address": addr, "subject": subj,
+                          "score": score, "reasons": reasons})
+    items.sort(key=lambda x: x["date"], reverse=True)
+    data = {"provider": provider,
+            "checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+            "items": items}
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+
 def parse_numbers(text: str, maximum: int):
     """「1,3,5-8」「all」などを番号のリストにする。"""
     text = unicodedata.normalize("NFKC", text).strip().lower()
@@ -604,6 +631,8 @@ def main(argv=None, conn_factory=None):
     p.add_argument("--yes", action="store_true", help="実行前の確認を省略する")
     p.add_argument("--pick", action="store_true",
                    help="一覧に番号を付け、削除・移動するメールを番号で選ぶ")
+    p.add_argument("--json", metavar="ファイル",
+                   help="見つかったメールの一覧を JSON で書き出す（アプリ用）")
     p.add_argument("--show", type=int, default=50, help="一覧に表示する最大件数（既定 50）")
     args = p.parse_args(argv)
 
@@ -682,6 +711,9 @@ def main(argv=None, conn_factory=None):
             if found:
                 results[raw] = found
                 total += len(found)
+
+        if args.json:
+            write_json(args.json, args.provider, results)
 
         if total == 0:
             print("\n対象のメールはありませんでした。")

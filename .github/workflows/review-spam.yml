@@ -63,15 +63,30 @@ jobs:
         if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
+      - name: 前回の候補一覧を取得
+        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug'
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/candidates/$PROVIDER.json?ref=data" \
+            -H "Accept: application/vnd.github.raw" > prev.json 2>/dev/null || echo "" > prev.json
       - name: 選んだメールを削除
+        id: del
         if: steps.check.outputs.skip != 'true' && env.ACTION == 'delete'
-        run: python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
+        run: |
+          python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
+          # 一覧からは削除したメールだけ取り除く（メールボックス全体を調べ直すと時間がかかるため）
+          mkdir -p out
+          if python3 merge_candidates.py prune prev.json "out/$PROVIDER.json" "$UIDS"; then
+            echo "pruned=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: 全メールの点数を表示（調整用）
         if: steps.check.outputs.skip != 'true' && env.ACTION == 'debug'
         run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 5000
       - name: 迷惑メールの候補を調べる
-        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug'
-        run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"
+        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug' && steps.del.outputs.pruned != 'true'
+        run: |
+          python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"
+          # 直近の分だけ調べたときは、それより古い前回の候補を残す
+          python3 merge_candidates.py keep-old prev.json "out/$PROVIDER.json" "$DAYS"
       - name: 未登録であることを記録
         if: steps.check.outputs.skip == 'true'
         run: |

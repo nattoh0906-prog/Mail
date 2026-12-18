@@ -69,8 +69,13 @@ jobs:
       - name: 迷惑メールの候補を調べる
         if: steps.check.outputs.skip != 'true'
         run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"
+      - name: 未登録であることを記録
+        if: steps.check.outputs.skip == 'true'
+        run: |
+          mkdir -p out
+          printf '{"provider":"%s","checked_at":"%s","items":[],"error":"not_configured"}\n' \
+            "$PROVIDER" "$(date -u +%Y-%m-%dT%H:%M:%S+00:00)" > "out/$PROVIDER.json"
       - name: 候補一覧を data ブランチに保存
-        if: steps.check.outputs.skip != 'true'
         run: |
           set -e
           REPO="$GITHUB_REPOSITORY"

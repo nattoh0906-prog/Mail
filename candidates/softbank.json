@@ -1,6 +1,6 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-18T18:17:46+00:00",
+ "checked_at": "2026-12-18T18:50:33+00:00",
  "items": [
   {
    "uid": "20663",
@@ -169,8 +169,8 @@
    "score": 9,
    "reasons": [
     "送信元の認証に失敗（DMARC）",
-    "本文で「Amazon」を名乗っているが送信元が wind.ocn.ne.jp",
     "あおり文句（「72時間以内」など 2 種類）",
+    "本文で「Amazon」を名乗っているが送信元が wind.ocn.ne.jp",
     "怪しいドメイン（hdztw.asia）"
    ]
   },
@@ -207,10 +207,9 @@
    "name": "ANA Mileage Club",
    "address": "tsubone_sendai95_life611@jinwh.com",
    "subject": "【お知らせ】ANAマイレージクラブ：マイル加算のための手続き    Thread=035580",
-   "score": 6,
+   "score": 4,
    "reasons": [
     "件名に「ANA」があるが送信元が jinwh.com",
-    "でたらめな文字列のアドレス",
     "個人名のようなアドレスが jinwh.com から届いている"
    ]
   },
@@ -225,84 +224,6 @@
    "reasons": [
     "「ANA」を名乗っているが送信元が seziu.com",
     "あおり文句（「【重要】」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "20618",
-   "folder": "INBOX",
-   "date": "2025-05-12T11:26:04-07:00",
-   "name": "Instagram",
-   "address": "security@mail.instagram.com",
-   "subject": "Apple iPhoneでのMobile SafariからInstagramへの新しいログイン",
-   "score": 4,
-   "reasons": [
-    "件名に「Apple」があるが送信元が mail.instagram.com",
-    "あおり文句（「不審なログイン」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "20560",
-   "folder": "INBOX",
-   "date": "2025-04-13T14:45:28+00:00",
-   "name": "",
-   "address": "info@mail.plusmember.jp",
-   "subject": "\u001b(IRYO6^\u001b$BG[?.2r=|\u001b(BURL\u001b$B$N$*CN$i$;\u001b(B",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「SBI」を名乗っているが送信元が mail.plusmember.jp"
-   ]
-  },
-  {
-   "uid": "20524",
-   "folder": "INBOX",
-   "date": "2025-04-08T00:24:13+00:00",
-   "name": "",
-   "address": "info@mail.plusmember.jp",
-   "subject": "\u001b(IRYO6^\u001b$BG[?.2r=|\u001b(BURL\u001b$B$N$*CN$i$;\u001b(B",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「SBI」を名乗っているが送信元が mail.plusmember.jp"
-   ]
-  },
-  {
-   "uid": "20476",
-   "folder": "INBOX",
-   "date": "2025-03-30T07:51:43+00:00",
-   "name": "",
-   "address": "info@mail.fanpla.jp",
-   "subject": "【KPP CLUB】ログイン設定完了のお知らせ",
-   "score": 4,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "本文で「ソフトバンク」を名乗っているが送信元が mail.fanpla.jp"
-   ]
-  },
-  {
-   "uid": "20328",
-   "folder": "INBOX",
-   "date": "2025-02-10T19:03:05+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2025.02.10.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "20324",
-   "folder": "INBOX",
-   "date": "2025-02-07T20:32:23+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "【KPP CLUB】リニューアルおよび運営会社移管のお知らせ ",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「返金」など 2 種類）"
    ]
   },
   {
@@ -334,19 +255,6 @@
    ]
   },
   {
-   "uid": "20215",
-   "folder": "INBOX",
-   "date": "2024-12-23T19:02:35+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.12.23.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
    "uid": "20193",
    "folder": "INBOX",
    "date": "2024-12-19T07:45:41+09:00",
@@ -371,58 +279,6 @@
    "reasons": [
     "使い捨てのような送信元（gk2.so-net.ne.jp）",
     "怪しいドメイン（aiful-sale.shop）"
-   ]
-  },
-  {
-   "uid": "19736",
-   "folder": "INBOX",
-   "date": "2024-10-28T19:51:03+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.10.28.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "19735",
-   "folder": "INBOX",
-   "date": "2024-10-28T19:18:41+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.10.28.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "19569",
-   "folder": "INBOX",
-   "date": "2024-10-21T19:02:55+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.10.21.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "19202",
-   "folder": "INBOX",
-   "date": "2024-09-23T19:03:02+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.09.23.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
    ]
   },
   {
@@ -2088,10 +1944,9 @@
    "name": "Amazon.co.jp",
    "address": "Kingly-nattoh@creema.jp",
    "subject": "【重要】Amazon.co.jp: 支払い方法の承認手続きに関するお願い",
-   "score": 9,
+   "score": 7,
    "reasons": [
     "「Amazon」を名乗っているが送信元が creema.jp",
-    "でたらめな文字列のアドレス",
     "あおり文句（「【重要】」など 1 種類）",
     "怪しいドメイン（vtbhybckediooukemkiia.𝕪𝕘𝕙𝕠𝕧𝕟𝕣.cn）"
    ]
@@ -2667,10 +2522,9 @@
    "name": "東京電力エナジーパートナー",
    "address": "Healthy-nattoh@creema.jp",
    "subject": "【重要】東京電力エナジーパートナー：電気料金未払いのご通知とお支払いのお願い",
-   "score": 11,
+   "score": 9,
    "reasons": [
     "「東京電力」を名乗っているが送信元が creema.jp",
-    "でたらめな文字列のアドレス",
     "あおり文句（「重要なお知らせ」など 3 種類）",
     "怪しいドメイン（fwyoltdpsafk.𝕗𝕚𝕞𝕪𝕥𝕗𝕗.cn）"
    ]
@@ -2827,19 +2681,6 @@
     "「Amazon」を名乗っているが送信元が creema.jp",
     "あおり文句（「重要なお知らせ」など 3 種類）",
     "怪しいドメイン（hwkyuzggexdrfyid.𝕪𝕡𝕒𝕚𝕜𝕖.cn）"
-   ]
-  },
-  {
-   "uid": "18853",
-   "folder": "INBOX",
-   "date": "2024-08-12T19:02:29+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.08.12.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
    ]
   },
   {
@@ -3353,10 +3194,9 @@
    "name": "Amazon.co.jp",
    "address": "Lynn-nattoh@creema.jp",
    "subject": "【重要】支払い方法の承認が必要です - お早めに手続きをお願いいたします",
-   "score": 9,
+   "score": 7,
    "reasons": [
     "「Amazon」を名乗っているが送信元が creema.jp",
-    "でたらめな文字列のアドレス",
     "あおり文句（「【重要】」など 1 種類）",
     "怪しいドメイン（dyphtjajgmtvukplmsapsaani.𝕪𝕘𝕙𝕠𝕧𝕟𝕣.cn）"
    ]
@@ -3752,19 +3592,6 @@
    ]
   },
   {
-   "uid": "18651",
-   "folder": "INBOX",
-   "date": "2024-07-08T19:02:34+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.07.08.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
    "uid": "18609",
    "folder": "INBOX",
    "date": "2024-06-17T13:54:43+08:00",
@@ -3793,19 +3620,6 @@
    ]
   },
   {
-   "uid": "18538",
-   "folder": "INBOX",
-   "date": "2024-05-13T19:02:56+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.05.13.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
    "uid": "18520",
    "folder": "INBOX",
    "date": "2024-05-06T11:16:25+08:00",
@@ -3829,19 +3643,6 @@
    "reasons": [
     "「ヤマト運輸」を名乗っているが送信元が asken.jp",
     "あおり文句（「お荷物お届け時ご不在」など 2 種類）"
-   ]
-  },
-  {
-   "uid": "18480",
-   "folder": "INBOX",
-   "date": "2024-04-15T19:02:54+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.04.15.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
    ]
   },
   {
@@ -3900,19 +3701,6 @@
    ]
   },
   {
-   "uid": "18312",
-   "folder": "INBOX",
-   "date": "2024-01-29T19:03:08+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2024.01.29.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
    "uid": "18187",
    "folder": "INBOX",
    "date": "2023-12-11T02:57:43+08:00",
@@ -3926,370 +3714,16 @@
    ]
   },
   {
-   "uid": "18123",
+   "uid": "17513",
    "folder": "INBOX",
-   "date": "2023-11-13T19:01:42+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.11.13.MON.]",
+   "date": "2023-01-22T20:40:14+09:00",
+   "name": "※期限1月31日迄",
+   "address": "consulate@speculator.work",
+   "subject": "★当選のお知らせ★(=^･ｪ･^=)招き猫くじ　",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18111",
-   "folder": "INBOX",
-   "date": "2023-11-06T19:03:13+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.11.6.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18096",
-   "folder": "INBOX",
-   "date": "2023-10-30T19:02:54+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.10.30.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia, x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18086",
-   "folder": "INBOX",
-   "date": "2023-10-23T19:02:49+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.10.23.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia, x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18071",
-   "folder": "INBOX",
-   "date": "2023-10-16T19:03:27+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.10.16.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia, x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18050",
-   "folder": "INBOX",
-   "date": "2023-10-09T19:02:10+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.10.09.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia, x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18038",
-   "folder": "INBOX",
-   "date": "2023-10-02T19:02:38+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.10.02.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia, x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18026",
-   "folder": "INBOX",
-   "date": "2023-09-25T19:03:11+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.09.25.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia, x-con.tokyo）"
-   ]
-  },
-  {
-   "uid": "18015",
-   "folder": "INBOX",
-   "date": "2023-09-18T19:03:23+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.09.18.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "18006",
-   "folder": "INBOX",
-   "date": "2023-09-11T19:03:30+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.09.11.MON.]",
-   "score": 5,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「当選」など 1 種類）",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17972",
-   "folder": "INBOX",
-   "date": "2023-09-04T19:03:01+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.09.04.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17938",
-   "folder": "INBOX",
-   "date": "2023-08-28T19:03:26+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.08.28.MON.]",
-   "score": 5,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「当選」など 1 種類）",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17917",
-   "folder": "INBOX",
-   "date": "2023-08-21T19:03:09+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.08.21.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17904",
-   "folder": "INBOX",
-   "date": "2023-08-14T19:02:58+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.08.14.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17888",
-   "folder": "INBOX",
-   "date": "2023-08-07T19:02:22+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.08.07.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17873",
-   "folder": "INBOX",
-   "date": "2023-07-31T19:02:08+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.07.31.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17862",
-   "folder": "INBOX",
-   "date": "2023-07-24T19:09:20+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.07.24.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17853",
-   "folder": "INBOX",
-   "date": "2023-07-17T19:17:33+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.07.17.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17837",
-   "folder": "INBOX",
-   "date": "2023-07-10T19:15:51+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.07.10.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17830",
-   "folder": "INBOX",
-   "date": "2023-07-03T19:02:59+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.07.03.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17809",
-   "folder": "INBOX",
-   "date": "2023-06-26T19:02:34+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.06.26.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17791",
-   "folder": "INBOX",
-   "date": "2023-06-19T19:03:41+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.06.19.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17779",
-   "folder": "INBOX",
-   "date": "2023-06-12T19:04:00+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.06.12.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（www800.asia）"
-   ]
-  },
-  {
-   "uid": "17763",
-   "folder": "INBOX",
-   "date": "2023-05-31T17:02:02+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "【重要】クレジットカード自動更新に設定している会員様へのご案内",
-   "score": 5,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「お支払い方法の「変更」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "17579",
-   "folder": "INBOX",
-   "date": "2023-02-20T19:04:03+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.02.20.MON.]",
-   "score": 5,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「当選」など 1 種類）",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "17525",
-   "folder": "INBOX",
-   "date": "2023-01-30T19:04:19+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.01.30.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "17515",
-   "folder": "INBOX",
-   "date": "2023-01-23T20:39:50+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2023.01.23.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
-   ]
-  },
-  {
-   "uid": "17401",
-   "folder": "INBOX",
-   "date": "2022-12-05T19:03:12+09:00",
-   "name": "KPP CLUB事務局",
-   "address": "kpp-club@kyary.net",
-   "subject": "KPP CLUB メールマガジン [2022.12.05.MON.]",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "怪しいドメイン（hanako.tokyo）"
+    "あおり文句（「当選」など 2 種類）",
+    "怪しいドメイン（speculator.work）"
    ]
   },
   {
@@ -4338,6 +3772,19 @@
    ]
   },
   {
+   "uid": "17318",
+   "folder": "INBOX",
+   "date": "2022-11-04T01:12:45+09:00",
+   "name": "●裏ニュース速報●",
+   "address": "ppzbiybtvmtn@icg.jobww-xrdnunvgl.com",
+   "subject": "【悪用厳禁】意中のあの娘もあなたの虜に！？",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「配送停止」など 2 種類）"
+   ]
+  },
+  {
    "uid": "17317",
    "folder": "INBOX",
    "date": "2022-11-04T00:20:14+09:00",
@@ -4357,11 +3804,11 @@
    "name": "sоftbank",
    "address": "obsessive@jubilation.work",
    "subject": "★sоftbank★重要なお知らせ【9月30日期日】",
-   "score": 11,
+   "score": 12,
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が jubilation.work",
     "「ソフトバンク」の名前を全角や数字で崩して表記",
-    "あおり文句（「重要なお知らせ」など 2 種類）",
+    "あおり文句（「重要なお知らせ」など 3 種類）",
     "怪しいドメイン（jubilation.work）"
    ]
   },
@@ -4395,45 +3842,6 @@
    ]
   },
   {
-   "uid": "16965",
-   "folder": "INBOX",
-   "date": "2022-06-25T17:01:43+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【期間限定】マッサージが最大2,000円OFFなど期間限定のクーポン情報をお届け！",
-   "score": 5,
-   "reasons": [
-    "配送の連絡を名乗るが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "16954",
-   "folder": "INBOX",
-   "date": "2022-06-21T20:00:23+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【6/30(木)まで】期間中の予約でAmazonギフト券が最大5,000円分当たるラストチャンス",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "16953",
-   "folder": "INBOX",
-   "date": "2022-06-21T18:10:10+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【6/30(木)まで】お持ちの抽選券でAmazonギフト券が最大5,000円分当たるラストチャンス",
-   "score": 4,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「セキュリティ強化」など 1 種類）"
-   ]
-  },
-  {
    "uid": "16747",
    "folder": "INBOX",
    "date": "2022-04-01T19:26:39+09:00",
@@ -4445,46 +3853,6 @@
     "「ソフトバンク」を名乗っているが送信元が poll.work",
     "あおり文句（「重要なお知らせ」など 1 種類）",
     "怪しいドメイン（poll.work）"
-   ]
-  },
-  {
-   "uid": "16718",
-   "folder": "INBOX",
-   "date": "2022-03-23T08:11:18+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "《朗報》Amazonギフト券1,000円分が当たります!!EPARKアプリ限定開催",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "16717",
-   "folder": "INBOX",
-   "date": "2022-03-22T18:27:12+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【4,000万会員突破キャンペーン】最大50,000円分のAmazonギフト券が当たる！",
-   "score": 6,
-   "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
-   ]
-  },
-  {
-   "uid": "16605",
-   "folder": "INBOX",
-   "date": "2022-02-12T11:58:52+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
    ]
   },
   {
@@ -4508,39 +3876,64 @@
    "name": "Sоftbank",
    "address": "indigence@trait.work",
    "subject": "【祝★当選】Sоftbank懸賞にて(1)件の賞金ギフトに当選しました！",
-   "score": 11,
+   "score": 12,
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が trait.work",
     "「ソフトバンク」の名前を全角や数字で崩して表記",
-    "あおり文句（「至急」など 2 種類）",
+    "あおり文句（「至急」など 3 種類）",
     "怪しいドメイン（trait.work）"
    ]
   },
   {
-   "uid": "16587",
+   "uid": "16589",
    "folder": "INBOX",
-   "date": "2022-02-05T08:06:08+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【Amazonギフト券1万円分進呈】ゴールドパスポート会員さまに朗報!!",
-   "score": 6,
+   "date": "2022-02-05T13:01:52+09:00",
+   "name": "",
+   "address": "info@millar-mechtild.com",
+   "subject": "",
+   "score": 4,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
-   "uid": "16574",
+   "uid": "16557",
    "folder": "INBOX",
-   "date": "2022-01-29T12:23:36+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2022-01-25T05:44:37+09:00",
+   "name": "",
+   "address": "iukjintfmeiuwigcpigr@e8bsr7fw.u.n6p.com",
+   "subject": "日本国内で支援金が受給出来るサイトは当サイトのみです。従って当サイト以外からのメールは全て【詐欺】と強く認識をしてください。正式名称は【支援返金賠償金10億6300万円】となります。【支援返金賠償金10億6300万円受け取りはコチラから】⇒⇒⇒",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（e8bsr7fw.u.n6p.com）",
+    "あおり文句（「返金」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "16555",
+   "folder": "INBOX",
+   "date": "2022-01-25T03:50:17+09:00",
+   "name": "",
+   "address": "ejiknrsndzznsisj@fd.6c.9.ic.n6p.com",
+   "subject": "【1月25日送金スケジュール】",
    "score": 4,
    "reasons": [
     "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "何階層もある使い捨てのような送信元（fd.6c.9.ic.n6p.com）"
+   ]
+  },
+  {
+   "uid": "16550",
+   "folder": "INBOX",
+   "date": "2022-01-25T00:40:48+09:00",
+   "name": "",
+   "address": "iukjintfmeiuwigcpigr@9x.c.vkd9n.n6p.com",
+   "subject": "詐欺師リスト※【東明】【古澤舞子】【ストライプ】【Platinum（眞鍋みゆき、酒井有紀）】【Class（小島優子 監査官：杉山）】【ステップ】【Bridge（原田光雄 遠藤ひとみ）】【チャンス莉乃(さしこ)】【CONTINENT】【LUNA】【アンドロメダ】【Twinkle】【Color】【AL、王】【SNS連盟、全国SNS協会】という詐欺師及び詐欺サイト被害等が報告されております。",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（9x.c.vkd9n.n6p.com）",
+    "何階層もある使い捨てのような送信元（9x.c.vkd9n.n6p.com）",
+    "あおり文句（「詐欺サイト被害」など 1 種類）"
    ]
   },
   {
@@ -4557,6 +3950,19 @@
    ]
   },
   {
+   "uid": "16547",
+   "folder": "INBOX",
+   "date": "2022-01-24T05:53:10+09:00",
+   "name": "",
+   "address": "ejiknrsndzznsisj@lg.akmt8.a.n6p.com",
+   "subject": "このまま騙されっぱなしでいいんですか？",
+   "score": 4,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "何階層もある使い捨てのような送信元（lg.akmt8.a.n6p.com）"
+   ]
+  },
+  {
    "uid": "16541",
    "folder": "INBOX",
    "date": "2022-01-24T01:54:10+09:00",
@@ -4570,30 +3976,72 @@
    ]
   },
   {
+   "uid": "16536",
+   "folder": "INBOX",
+   "date": "2022-01-23T05:14:00+09:00",
+   "name": "",
+   "address": "ejiknrsndzznsisj@hj.zy.m3ph.n6p.com",
+   "subject": "支援詐欺勝訴しました。お金をお振込みします",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "何階層もある使い捨てのような送信元（hj.zy.m3ph.n6p.com）",
+    "あおり文句（「支援詐欺勝訴」など 1 種類）"
+   ]
+  },
+  {
    "uid": "16534",
    "folder": "INBOX",
    "date": "2022-01-23T03:11:13+09:00",
    "name": "",
    "address": "ejiknrsndzznsisj@tz1h.2tz.k.n6p.com",
    "subject": "訴えたお金が返却されました。お受け取りください",
-   "score": 4,
+   "score": 6,
    "reasons": [
     "でたらめな文字列のアドレス",
-    "使い捨てのような送信元（tz1h.2tz.k.n6p.com）"
+    "使い捨てのような送信元（tz1h.2tz.k.n6p.com）",
+    "何階層もある使い捨てのような送信元（tz1h.2tz.k.n6p.com）"
    ]
   },
   {
-   "uid": "16528",
+   "uid": "16532",
    "folder": "INBOX",
-   "date": "2022-01-22T12:16:56+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2022-01-23T01:12:59+09:00",
+   "name": "",
+   "address": "ejiknrsndzznsisj@6.c7ds2p.x.n6p.com",
+   "subject": "【確約通知】支援詐欺のお金を賠償できますのでご連絡ください。",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "何階層もある使い捨てのような送信元（6.c7ds2p.x.n6p.com）",
+    "あおり文句（「支援詐欺のお金を賠償」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "16525",
+   "folder": "INBOX",
+   "date": "2022-01-22T05:31:55+09:00",
+   "name": "",
+   "address": "ejiknrsndzznsisj@spj.m.giys.n6p.com",
+   "subject": "裁判に勝訴しました。お受け取りください",
    "score": 4,
    "reasons": [
     "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "何階層もある使い捨てのような送信元（spj.m.giys.n6p.com）"
+   ]
+  },
+  {
+   "uid": "16524",
+   "folder": "INBOX",
+   "date": "2022-01-22T04:17:39+09:00",
+   "name": "",
+   "address": "bmwdgsbanmrarzuema@cuqlx.mc.2.n6p.com",
+   "subject": "支援による被害額をお知らせください",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "何階層もある使い捨てのような送信元（cuqlx.mc.2.n6p.com）",
+    "あおり文句（「支援による被害」など 1 種類）"
    ]
   },
   {
@@ -4603,10 +4051,11 @@
    "name": "",
    "address": "ezfuacamrsgtbynm@rktb5.t1gx.n6p.com",
    "subject": "50億円受取おめでとうございます。",
-   "score": 4,
+   "score": 5,
    "reasons": [
     "でたらめな文字列のアドレス",
-    "使い捨てのような送信元（rktb5.t1gx.n6p.com）"
+    "使い捨てのような送信元（rktb5.t1gx.n6p.com）",
+    "あおり文句（「50億円」など 1 種類）"
    ]
   },
   {
@@ -4616,10 +4065,24 @@
    "name": "",
    "address": "ejiknrsndzznsisj@h3n7.gizhu.n6p.com",
    "subject": "支援詐欺勝訴しました。お金をお振込みします",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "使い捨てのような送信元（h3n7.gizhu.n6p.com）",
+    "あおり文句（「支援詐欺勝訴」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "16518",
+   "folder": "INBOX",
+   "date": "2022-01-22T01:28:36+09:00",
+   "name": "",
+   "address": "ejiknrsndzznsisj@rwcq.va.t1.n6p.com",
+   "subject": "訴えたお金が返却されました。お受け取りください",
    "score": 4,
    "reasons": [
     "でたらめな文字列のアドレス",
-    "使い捨てのような送信元（h3n7.gizhu.n6p.com）"
+    "何階層もある使い捨てのような送信元（rwcq.va.t1.n6p.com）"
    ]
   },
   {
@@ -4637,20 +4100,6 @@
    ]
   },
   {
-   "uid": "16506",
-   "folder": "INBOX",
-   "date": "2022-01-15T13:42:41+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
    "uid": "16499",
    "folder": "INBOX",
    "date": "2022-01-12T22:55:54+09:00",
@@ -4665,87 +4114,76 @@
    ]
   },
   {
-   "uid": "16489",
+   "uid": "16476",
    "folder": "INBOX",
-   "date": "2022-01-08T11:59:06+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2022-01-03T22:38:45+09:00",
+   "name": "",
+   "address": "info@humongous-depth.com",
+   "subject": "",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
-   "uid": "16465",
+   "uid": "16475",
    "folder": "INBOX",
-   "date": "2021-12-30T11:57:49+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2022-01-03T15:01:25+09:00",
+   "name": "",
+   "address": "info@arrogance-wrath.com",
+   "subject": "",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
-   "uid": "16452",
+   "uid": "16462",
    "folder": "INBOX",
-   "date": "2021-12-25T12:22:03+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2021-12-29T00:51:22+09:00",
+   "name": "",
+   "address": "conduct-pursue@f6tq.u.rbq.winer.wining.road.com",
+   "subject": "ご注文内容確認",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "使い捨てのような送信元（f6tq.u.rbq.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（f6tq.u.rbq.winer.wining.road.com）"
    ]
   },
   {
-   "uid": "16435",
+   "uid": "16454",
    "folder": "INBOX",
-   "date": "2021-12-18T12:20:38+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2021-12-25T22:12:21+09:00",
+   "name": "",
+   "address": "info@contain-youth.com",
+   "subject": "",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
-   "uid": "16417",
+   "uid": "16453",
    "folder": "INBOX",
-   "date": "2021-12-11T12:02:47+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからｸｰﾎﾟﾝのお知らせ♪",
+   "date": "2021-12-25T15:45:32+09:00",
+   "name": "",
+   "address": "info@protection-argue.com",
+   "subject": "",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
-   "uid": "16385",
+   "uid": "16384",
    "folder": "INBOX",
-   "date": "2021-11-27T12:19:03+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
+   "date": "2021-11-27T11:29:12+09:00",
+   "name": "",
+   "address": "info@aside-compare.com",
+   "subject": "",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
@@ -4759,6 +4197,18 @@
    "reasons": [
     "でたらめな文字列のドメイン（vufkpvhjhxpwrcroxus.xyz）",
     "怪しいドメイン（vufkpvhjhxpwrcroxus.xyz）"
+   ]
+  },
+  {
+   "uid": "16379",
+   "folder": "INBOX",
+   "date": "2021-11-26T16:36:07+09:00",
+   "name": "",
+   "address": "info@reform-eloquent.com",
+   "subject": "",
+   "score": 4,
+   "reasons": [
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
@@ -4776,16 +4226,56 @@
    ]
   },
   {
+   "uid": "16316",
+   "folder": "INBOX",
+   "date": "2021-11-03T06:05:28+09:00",
+   "name": "",
+   "address": "conduct-pursue@7a.mmosher.winer.wining.road.com",
+   "subject": "ポイント有効期限のお知らせ",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（7a.mmosher.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（7a.mmosher.winer.wining.road.com）",
+    "あおり文句（「ポイント有効期限」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "16313",
+   "folder": "INBOX",
+   "date": "2021-11-02T09:58:40+09:00",
+   "name": "",
+   "address": "conduct-pursue@i7.c8sc.jt.winer.wining.road.com",
+   "subject": "【週刊実話】痴漢経験談",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（i7.c8sc.jt.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（i7.c8sc.jt.winer.wining.road.com）"
+   ]
+  },
+  {
+   "uid": "16310",
+   "folder": "INBOX",
+   "date": "2021-10-31T17:49:44+09:00",
+   "name": "",
+   "address": "conduct-pursue@lihpkcav.y.winer.wining.road.com",
+   "subject": "ヨドバシ・ドット・コム：ご注文ありがとうございます",
+   "score": 5,
+   "reasons": [
+    "件名に「ヨドバシ」があるが送信元が lihpkcav.y.winer.wining.road.com",
+    "何階層もある使い捨てのような送信元（lihpkcav.y.winer.wining.road.com）"
+   ]
+  },
+  {
    "uid": "16290",
    "folder": "INBOX",
    "date": "2021-10-22T19:25:11+09:00",
    "name": "Softbankお知らせ",
    "address": "mail@scrat-cotton.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 5,
+   "score": 6,
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が scrat-cotton.com",
-    "あおり文句（「当選」など 1 種類）"
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
@@ -4795,11 +4285,11 @@
    "name": "Softbankお知らせ",
    "address": "mail@jxqmyp51.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 7,
+   "score": 8,
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が jxqmyp51.com",
     "でたらめな文字列のドメイン（jxqmyp51.com）",
-    "あおり文句（「当選」など 1 種類）"
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
@@ -4809,10 +4299,10 @@
    "name": "Softbankお知らせ",
    "address": "mail@smog-eerie.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 5,
+   "score": 6,
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が smog-eerie.com",
-    "あおり文句（「当選」など 1 種類）"
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
@@ -4856,6 +4346,46 @@
    ]
   },
   {
+   "uid": "16244",
+   "folder": "INBOX",
+   "date": "2021-10-07T12:29:25+09:00",
+   "name": "",
+   "address": "chorzauplaoprdoikword@xeedv3.94a.winer.wining.road.com",
+   "subject": "◆2000万円分のポイントが欲しいですか",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（xeedv3.94a.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（xeedv3.94a.winer.wining.road.com）"
+   ]
+  },
+  {
+   "uid": "16241",
+   "folder": "INBOX",
+   "date": "2021-10-07T08:29:48+09:00",
+   "name": "",
+   "address": "chorzauplaoprdoikword@4jmk.raf.1.winer.wining.road.com",
+   "subject": "■0ptでメールし放題に…その方法を知り",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（4jmk.raf.1.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（4jmk.raf.1.winer.wining.road.com）"
+   ]
+  },
+  {
+   "uid": "16232",
+   "folder": "INBOX",
+   "date": "2021-10-04T12:05:30+09:00",
+   "name": "",
+   "address": "4j0pobpa@x1r.zzh.uo.winer.wining.road.com",
+   "subject": "年金受給停止、健康保険利用停止となります",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（x1r.zzh.uo.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（x1r.zzh.uo.winer.wining.road.com）",
+    "あおり文句（「利用停止」など 1 種類）"
+   ]
+  },
+  {
    "uid": "16229",
    "folder": "INBOX",
    "date": "2021-10-03T09:30:13+09:00",
@@ -4867,6 +4397,45 @@
     "でたらめな文字列のアドレス",
     "使い捨てのような送信元（bc01.ponos.net）",
     "短縮 URL のリンク"
+   ]
+  },
+  {
+   "uid": "16227",
+   "folder": "INBOX",
+   "date": "2021-10-03T00:08:22+09:00",
+   "name": "",
+   "address": "4j0pobpa@1znfb.jytf.winer.wining.road.com",
+   "subject": "他サイトでは絶対に受け取れません。",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（1znfb.jytf.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（1znfb.jytf.winer.wining.road.com）"
+   ]
+  },
+  {
+   "uid": "16221",
+   "folder": "INBOX",
+   "date": "2021-10-02T21:32:31+09:00",
+   "name": "",
+   "address": "behungryintoaa@voy39t.6n8.winer.wining.road.com",
+   "subject": "急ぎましょう実際(お金)のことですよ",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（voy39t.6n8.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（voy39t.6n8.winer.wining.road.com）"
+   ]
+  },
+  {
+   "uid": "16220",
+   "folder": "INBOX",
+   "date": "2021-10-02T21:03:10+09:00",
+   "name": "",
+   "address": "behungryintoaa@9gfod.6cqg.winer.wining.road.com",
+   "subject": "Re:",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（9gfod.6cqg.winer.wining.road.com）",
+    "何階層もある使い捨てのような送信元（9gfod.6cqg.winer.wining.road.com）"
    ]
   },
   {
@@ -4896,48 +4465,6 @@
    ]
   },
   {
-   "uid": "16197",
-   "folder": "INBOX",
-   "date": "2021-09-25T17:21:42+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "16177",
-   "folder": "INBOX",
-   "date": "2021-09-18T12:34:06+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "16157",
-   "folder": "INBOX",
-   "date": "2021-09-11T12:18:37+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
    "uid": "16138",
    "folder": "INBOX",
    "date": "2021-09-06T09:08:27+09:00",
@@ -4948,20 +4475,6 @@
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が oytym-aaugq.com",
     "あおり文句（「重要なお知らせ」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "16135",
-   "folder": "INBOX",
-   "date": "2021-09-04T12:20:57+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
    ]
   },
   {
@@ -4991,85 +4504,16 @@
    ]
   },
   {
-   "uid": "16105",
-   "folder": "INBOX",
-   "date": "2021-08-28T13:08:39+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
    "uid": "16086",
    "folder": "INBOX",
    "date": "2021-08-25T08:48:23+09:00",
    "name": "Softbankお知らせ",
    "address": "mail@can-other.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 5,
-   "reasons": [
-    "「ソフトバンク」を名乗っているが送信元が can-other.com",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "16079",
-   "folder": "INBOX",
-   "date": "2021-08-21T12:52:24+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "16076",
-   "folder": "INBOX",
-   "date": "2021-08-20T19:36:10+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "Amazonギフト券最大3万円分が当たる！EPARKジャンボキャンペーン第二弾",
    "score": 6,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 4 種類）"
-   ]
-  },
-  {
-   "uid": "16051",
-   "folder": "INBOX",
-   "date": "2021-08-14T11:13:54+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "16032",
-   "folder": "INBOX",
-   "date": "2021-08-07T11:08:18+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "「ソフトバンク」を名乗っているが送信元が can-other.com",
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
@@ -5079,51 +4523,34 @@
    "name": "Softbankお知らせ",
    "address": "mail@allll-and.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 5,
-   "reasons": [
-    "「ソフトバンク」を名乗っているが送信元が allll-and.com",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "16003",
-   "folder": "INBOX",
-   "date": "2021-07-31T16:11:52+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "15996",
-   "folder": "INBOX",
-   "date": "2021-07-30T09:11:47+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【もれなく！対象者全員に】Amazonギフト200円分プレゼントキャンペーン！",
    "score": 6,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
+    "「ソフトバンク」を名乗っているが送信元が allll-and.com",
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
-   "uid": "15985",
+   "uid": "15988",
    "folder": "INBOX",
-   "date": "2021-07-24T11:53:00+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
+   "date": "2021-07-28T01:51:33+09:00",
+   "name": "",
+   "address": "info@equity-eyebrow.com",
+   "subject": "Y1jo",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "件名が空、または意味のない文字だけ"
+   ]
+  },
+  {
+   "uid": "15987",
+   "folder": "INBOX",
+   "date": "2021-07-26T12:42:35+09:00",
+   "name": "",
+   "address": "info@fruitful-burton.com",
+   "subject": "　",
+   "score": 4,
+   "reasons": [
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
@@ -5133,106 +4560,10 @@
    "name": "Softbankお知らせ",
    "address": "mail@truth-flair.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 5,
-   "reasons": [
-    "「ソフトバンク」を名乗っているが送信元が truth-flair.com",
-    "あおり文句（「当選」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "15960",
-   "folder": "INBOX",
-   "date": "2021-07-17T11:09:54+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "15944",
-   "folder": "INBOX",
-   "date": "2021-07-10T11:10:57+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "15922",
-   "folder": "INBOX",
-   "date": "2021-07-03T11:34:08+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "15833",
-   "folder": "INBOX",
-   "date": "2021-06-12T11:27:44+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "15800",
-   "folder": "INBOX",
-   "date": "2021-06-05T11:17:40+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
-   "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
-   ]
-  },
-  {
-   "uid": "15771",
-   "folder": "INBOX",
-   "date": "2021-05-29T12:00:53+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "【最大1,000円割引】父の日ギフトにおすすめの商品に使えるクーポンのご紹介！全国どこでもお届け！",
-   "score": 5,
-   "reasons": [
-    "配送の連絡を名乗るが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 4 種類）"
-   ]
-  },
-  {
-   "uid": "15764",
-   "folder": "INBOX",
-   "date": "2021-05-28T18:04:00+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "入会特典4段構え！★Amazon ギフト券＆EPARKポイントなど進呈！",
    "score": 6,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「重要なお知らせ」など 3 種類）"
+    "「ソフトバンク」を名乗っているが送信元が truth-flair.com",
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
@@ -5242,64 +4573,130 @@
    "name": "Softbankお知らせ",
    "address": "mail@lunar-brain.com",
    "subject": "★ご当選しております★　当選金額と当選理由はこちら",
-   "score": 5,
+   "score": 6,
    "reasons": [
     "「ソフトバンク」を名乗っているが送信元が lunar-brain.com",
-    "あおり文句（「当選」など 1 種類）"
+    "あおり文句（「当選」など 2 種類）"
    ]
   },
   {
-   "uid": "15753",
+   "uid": "15728",
    "folder": "INBOX",
-   "date": "2021-05-26T13:03:52+09:00",
-   "name": "モスバーガー",
-   "address": "info@mos.jp",
-   "subject": "海のおいしさを皆さまにお届け☆期間限定バーガー販売中!!",
+   "date": "2021-05-19T00:29:45+09:00",
+   "name": "",
+   "address": "maga-rakutan@i.jlktzxix.super.chance.time.com",
+   "subject": "[- 働かないで生きていく方法〜-] [- 遊んで暮らして金もある〜 -]",
    "score": 4,
    "reasons": [
-    "配送の連絡を名乗るが送信元が mos.jp",
-    "あおり文句（「ポイントが失効」など 2 種類）"
+    "でたらめな文字列のドメイン（i.jlktzxix.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（i.jlktzxix.super.chance.time.com）"
    ]
   },
   {
-   "uid": "15744",
+   "uid": "15727",
    "folder": "INBOX",
-   "date": "2021-05-22T11:07:20+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
-   "score": 4,
+   "date": "2021-05-18T22:47:30+09:00",
+   "name": "",
+   "address": "maga-rakutan@x7w.jcanyh.super.chance.time.com",
+   "subject": "[- 【写メあり】手マンコ足マン-] [- コ -]",
+   "score": 5,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "使い捨てのような送信元（x7w.jcanyh.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（x7w.jcanyh.super.chance.time.com）",
+    "あおり文句（「写メ」など 1 種類）"
    ]
   },
   {
-   "uid": "15729",
+   "uid": "15725",
    "folder": "INBOX",
-   "date": "2021-05-19T08:10:37+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "EPARKがもっとお得に★もれなくもらえる、Amazon ギフト券",
+   "date": "2021-05-18T13:50:50+09:00",
+   "name": "",
+   "address": "maga-rakutan@gtkwqqqw.b.super.chance.time.com",
+   "subject": "[- 浮気されていませんか？ こ-] [- うするだけですぐにわかっちゃい-] [- ます！ -]",
    "score": 4,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「セキュリティ強化」など 1 種類）"
+    "でたらめな文字列のドメイン（gtkwqqqw.b.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（gtkwqqqw.b.super.chance.time.com）"
    ]
   },
   {
-   "uid": "15711",
+   "uid": "15721",
    "folder": "INBOX",
-   "date": "2021-05-14T18:13:24+09:00",
-   "name": "ｺｺｽ",
-   "address": "no-reply5.grp2602@mbtn.jp",
-   "subject": "ｺｺｽからのお知らせ♪",
+   "date": "2021-05-17T13:05:03+09:00",
+   "name": "",
+   "address": "maga-rakutan@sila.5.3po.super.chance.time.com",
+   "subject": "[- 「nattoh@i.softbank.jp」このメア-] [- ドでお店予約したよー！ -]",
+   "score": 5,
+   "reasons": [
+    "件名に「ソフトバンク」があるが送信元が sila.5.3po.super.chance.time.com",
+    "何階層もある使い捨てのような送信元（sila.5.3po.super.chance.time.com）"
+   ]
+  },
+  {
+   "uid": "15714",
+   "folder": "INBOX",
+   "date": "2021-05-14T21:25:47+09:00",
+   "name": "",
+   "address": "maga-rakutan@jd73ltr.eq.super.chance.time.com",
+   "subject": "[- 【速報】あの国民的女優のお-] [- 泊まり一部始終がネット上に流出-] [- !? お相手は・・ -]",
    "score": 4,
    "reasons": [
-    "でたらめな文字列のアドレス",
-    "あおり文句（「ポイント165Pと交換」など 1 種類）",
-    "短縮 URL のリンク"
+    "使い捨てのような送信元（jd73ltr.eq.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（jd73ltr.eq.super.chance.time.com）"
+   ]
+  },
+  {
+   "uid": "15703",
+   "folder": "INBOX",
+   "date": "2021-05-13T11:35:04+09:00",
+   "name": "",
+   "address": "maga-rakutan@p1oi.usi2b.super.chance.time.com",
+   "subject": "[- 【芸能】覚醒剤所持で次に逮-] [- 捕と話題の芸能人 H.N の本名が流-] [- 出!? -]",
+   "score": 4,
+   "reasons": [
+    "使い捨てのような送信元（p1oi.usi2b.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（p1oi.usi2b.super.chance.time.com）"
+   ]
+  },
+  {
+   "uid": "15702",
+   "folder": "INBOX",
+   "date": "2021-05-12T20:06:13+09:00",
+   "name": "",
+   "address": "maga-rakutan@feu.2agnpj.super.chance.time.com",
+   "subject": "[- 高額当選連発？1等7億円の年-] [- 末ジャンボ宝くじを1000万円分買-] [- った結果 -]",
+   "score": 4,
+   "reasons": [
+    "何階層もある使い捨てのような送信元（feu.2agnpj.super.chance.time.com）",
+    "あおり文句（「高額」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "15698",
+   "folder": "INBOX",
+   "date": "2021-05-12T10:55:45+09:00",
+   "name": "",
+   "address": "maga-rakutan@khoi2w.a.h.super.chance.time.com",
+   "subject": "[- はじめまして、ひろこです -]",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（khoi2w.a.h.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（khoi2w.a.h.super.chance.time.com）",
+    "あおり文句（「副業」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "15691",
+   "folder": "INBOX",
+   "date": "2021-05-11T10:20:19+09:00",
+   "name": "",
+   "address": "maga-rakutan@7tohjoi.gi.super.chance.time.com",
+   "subject": "[- 自宅でできる副業ランキング-]",
+   "score": 5,
+   "reasons": [
+    "使い捨てのような送信元（7tohjoi.gi.super.chance.time.com）",
+    "何階層もある使い捨てのような送信元（7tohjoi.gi.super.chance.time.com）",
+    "あおり文句（「副業」など 1 種類）"
    ]
   },
   {
@@ -5331,29 +4728,52 @@
    ]
   },
   {
-   "uid": "15645",
+   "uid": "15536",
    "folder": "INBOX",
-   "date": "2021-04-26T17:27:35+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "Amazonギフト券がもれなくもらえる！新キャンペーン！！",
+   "date": "2021-03-30T00:22:46+09:00",
+   "name": "",
+   "address": "info@prevent-bryce.com",
+   "subject": "uhHA",
    "score": 4,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「セキュリティ強化」など 1 種類）"
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
-   "uid": "15553",
+   "uid": "15535",
    "folder": "INBOX",
-   "date": "2021-04-02T18:18:23+09:00",
-   "name": "EPARK",
-   "address": "news@epark.jp",
-   "subject": "Amazonギフト券最大3万円分が当たる！EPARKジャンボキャンペーンのお知らせ",
+   "date": "2021-03-29T17:22:44+09:00",
+   "name": "",
+   "address": "info@ashore-relevance.com",
+   "subject": "SNGB",
+   "score": 4,
+   "reasons": [
+    "件名が空、または意味のない文字だけ"
+   ]
+  },
+  {
+   "uid": "15532",
+   "folder": "INBOX",
+   "date": "2021-03-29T09:44:29+09:00",
+   "name": "EDEN 住友社長",
+   "address": "ttapdreqj@tm.clubpert.com",
+   "subject": "eden",
    "score": 5,
    "reasons": [
-    "件名に「Amazon」があるが送信元が epark.jp",
-    "あおり文句（「当選」など 2 種類）"
+    "件名が空、または意味のない文字だけ",
+    "あおり文句（「1000万円が受取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "15530",
+   "folder": "INBOX",
+   "date": "2021-03-27T15:13:53+09:00",
+   "name": "",
+   "address": "info@moisture-weigh.com",
+   "subject": "　",
+   "score": 4,
+   "reasons": [
+    "件名が空、または意味のない文字だけ"
    ]
   },
   {
@@ -5367,19 +4787,6 @@
    "reasons": [
     "でたらめな文字列のアドレス",
     "怪しいドメイン（e3erim.xyz, xbyv.etj1mran.xyz）"
-   ]
-  },
-  {
-   "uid": "15425",
-   "folder": "INBOX",
-   "date": "2021-02-12T22:13:06-08:00",
-   "name": "Instagram",
-   "address": "security@mail.instagram.com",
-   "subject": "InstagramにApple iPhoneのInstagramから新しいログインがありました",
-   "score": 4,
-   "reasons": [
-    "件名に「Apple」があるが送信元が mail.instagram.com",
-    "あおり文句（「不審なログイン」など 1 種類）"
    ]
   },
   {
@@ -5433,19 +4840,6 @@
     "件名に「ソフトバンク」があるが送信元が uqh.corsxdalebreen.xyz",
     "個人名のようなアドレスが uqh.corsxdalebreen.xyz から届いている",
     "怪しいドメイン（uqh.corsxdalebreen.xyz, yobdytung.xyz）"
-   ]
-  },
-  {
-   "uid": "14999",
-   "folder": "INBOX",
-   "date": "2020-11-03T16:13:40+09:00",
-   "name": "info@ts3card.com",
-   "address": "info@ts3card.com",
-   "subject": "【JCB presents】JCBカードを使って当てよう！東京ディズニーリゾート(R)ご招待キャンペーン",
-   "score": 5,
-   "reasons": [
-    "件名に「JCB」があるが送信元が ts3card.com",
-    "あおり文句（「利用を停止」など 2 種類）"
    ]
   },
   {

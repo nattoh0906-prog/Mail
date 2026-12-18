@@ -1,48 +1,5 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-18T16:39:29+00:00",
- "items": [
-  {
-   "uid": "92759",
-   "folder": "INBOX",
-   "date": "2026-12-18T15:04:54+09:00",
-   "name": "東日本旅客鉄道株式会社",
-   "address": "suan@yejhryjxag.jiaozuocl.com",
-   "subject": "【お知らせ】ポイントの有効期限について",
-   "score": 7,
-   "reasons": [
-    "「JR東日本」を名乗っているが送信元が yejhryjxag.jiaozuocl.com",
-    "でたらめな文字列のドメイン（yejhryjxag.jiaozuocl.com）",
-    "あおり文句（「ポイントの有効期限」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "92690",
-   "folder": "INBOX",
-   "date": "2026-12-14T20:35:30+00:00",
-   "name": "バクラク請求書発行",
-   "address": "no-replydoc-issue.layerx.jp@caifuzd.com",
-   "subject": "電子インボイス発行完了のお知らせ",
-   "score": 7,
-   "reasons": [
-    "「バクラク」を名乗っているが送信元が caifuzd.com",
-    "アドレスに別のドメイン名（layerx.jp）を埋め込んでいる"
-   ]
-  },
-  {
-   "uid": "92162",
-   "folder": "INBOX",
-   "date": "2026-11-21T18:14:47+09:00",
-   "name": "イープラス （e+） チケットサービス",
-   "address": "all@sjzhkyy.com",
-   "subject": "【イープラス】 チケット受付完了のお知ら",
-   "score": 11,
-   "reasons": [
-    "「イープラス」を名乗っているが送信元が sjzhkyy.com",
-    "差出人名や件名に見えない文字を混ぜている",
-    "でたらめな文字列のドメイン（sjzhkyy.com）",
-    "あおり文句（「至急」など 2 種類）"
-   ]
-  }
- ]
+ "checked_at": "2026-12-18T16:43:50+00:00",
+ "items": []
 }

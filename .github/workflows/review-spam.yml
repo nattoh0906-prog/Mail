@@ -1,0 +1,55 @@
+# 迷惑メールの候補を一覧にする（list）/ 選んだメールだけ削除する（delete）
+# Claude とのチャットから実行して使う
+name: 迷惑メール確認・削除
+
+on:
+  workflow_dispatch:
+    inputs:
+      provider:
+        description: "メールサービス"
+        type: choice
+        options: [biglobe, softbank]
+        default: biglobe
+      action:
+        description: "list = 候補を一覧表示 / delete = UID を指定して削除"
+        type: choice
+        options: [list, delete]
+        default: list
+      uids:
+        description: "delete のとき：削除する UID（カンマ区切り）"
+        required: false
+        default: ""
+      days:
+        description: "list のとき：直近何日分を調べるか"
+        required: false
+        default: "30"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: review-spam-${{ inputs.provider }}
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 実行
+        env:
+          PROVIDER: ${{ inputs.provider }}
+          ACTION: ${{ inputs.action }}
+          UIDS: ${{ inputs.uids }}
+          DAYS: ${{ inputs.days }}
+          MAIL_USER: ${{ inputs.provider == 'softbank' && secrets.SOFTBANK_USER || secrets.BIGLOBE_USER }}
+          MAIL_PASSWORD: ${{ inputs.provider == 'softbank' && secrets.SOFTBANK_PASSWORD || secrets.BIGLOBE_PASSWORD }}
+        run: |
+          if [ "$ACTION" = "list" ]; then
+            python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300
+          else
+            python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
+          fi

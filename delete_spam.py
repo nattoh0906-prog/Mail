@@ -473,7 +473,10 @@ def scan_folder(conn, raw_folder, mode, args):
     if typ != "OK":
         print(f"  フォルダ「{imap_utf7_decode(raw_folder)}」を開けませんでした。")
         return []
-    uids = search(conn, args)
+    if mode == "uids":
+        uids = [u.encode() for u in args.uids]
+    else:
+        uids = search(conn, args)
     if not uids:
         return []
 
@@ -492,6 +495,13 @@ def scan_folder(conn, raw_folder, mode, args):
             msg = email.message_from_bytes(data[uid])
             if needle in decode_str(msg.get("Subject")).lower():
                 found.append((uid, summarize(msg), []))
+    elif mode == "uids":
+        data = fetch(conn, uids, "BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE)]")
+        for uid in uids:
+            if uid in data:
+                found.append((uid, summarize(email.message_from_bytes(data[uid])), []))
+            else:
+                print(f"  UID {uid.decode()} は見つかりませんでした（削除済みかもしれません）。")
     elif mode == "detect":
         print(f"  {len(uids)} 件を調べています...")
         data = fetch(conn, uids, "BODY.PEEK[]<0.60000>", batch=50)
@@ -559,6 +569,8 @@ def main(argv=None, conn_factory=None):
     mode.add_argument("--list-folders", action="store_true", help="フォルダ一覧を表示して終了")
     mode.add_argument("--subject", metavar="文字列",
                       help='件名にこの文字列を含むメールを対象にする（例: "[spam]"）')
+    mode.add_argument("--uids", metavar="UID",
+                      help="一覧に出た UID を指定して、そのメールだけを対象にする（例: 123,456）")
     mode.add_argument("--detect", action="store_true",
                       help="迷惑メールらしいメールを自動で探す")
 
@@ -581,6 +593,12 @@ def main(argv=None, conn_factory=None):
     p.add_argument("--show", type=int, default=50, help="一覧に表示する最大件数（既定 50）")
     args = p.parse_args(argv)
 
+    if args.uids is not None:
+        args.uids = [u for u in re.split(r"[,\s]+", args.uids.strip()) if u]
+        if not args.uids or not all(u.isdigit() for u in args.uids):
+            p.error("--uids には数字をカンマ区切りで指定してください")
+        if args.folder and len(args.folder) > 1 or args.all_folders:
+            p.error("--uids は 1 つのフォルダにしか使えません")
     if args.detect and args.days is None and args.older_than is None:
         args.days = 30  # 全件を本文まで調べると時間がかかるので既定は 30 日
 
@@ -612,7 +630,8 @@ def main(argv=None, conn_factory=None):
                 print(f"  {imap_utf7_decode(raw)}    [{flags}]")
             return 0
 
-        mode_name = "subject" if args.subject else "detect" if args.detect else "folder"
+        mode_name = ("subject" if args.subject else "detect" if args.detect
+                     else "uids" if args.uids else "folder")
         spam_folder = find_spam_folder(folders)
 
         if args.folder:
@@ -658,7 +677,7 @@ def main(argv=None, conn_factory=None):
         flat = [(raw, item) for raw, found in results.items() for item in found]
         limit = len(flat) if args.pick else args.show
         for no, (raw, (uid, (date, frm, subj), reasons)) in enumerate(flat[:limit], 1):
-            print(f"{no:>3}. [{imap_utf7_decode(raw)}] {date}")
+            print(f"{no:>3}. [{imap_utf7_decode(raw)}] UID {uid.decode()}  {date}")
             print(f"     差出人: {frm}")
             print(f"     件名  : {subj}")
             if reasons:

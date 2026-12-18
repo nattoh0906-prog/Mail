@@ -68,7 +68,7 @@ jobs:
         run: python3 delete_spam.py --provider "$PROVIDER" --uids "$UIDS" --delete --yes
       - name: 全メールの点数を表示（調整用）
         if: steps.check.outputs.skip != 'true' && env.ACTION == 'debug'
-        run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 300
+        run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 5000
       - name: 迷惑メールの候補を調べる
         if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug'
         run: python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"

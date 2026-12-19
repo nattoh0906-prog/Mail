@@ -465,6 +465,13 @@ TRUSTED_SENDERS = [
 ]
 
 
+# 正規の会社がよく使うメール配信サービスの送信ドメイン
+ESP_ENVELOPE = ["cuenote.jp", "hml.jp", "mgzn.jp", "amazonses.com", "mpse.jp", "sendgrid.net",
+                "mcsv.net", "mailchimpapp.net", "rsys.net", "exacttarget.com", "bme.jp", "blastmail.jp",
+                "mkt.co.jp", "mailjet.com", "sparkpostmail.com", "mailgun.org", "postmarkapp.com",
+                "salesforce.com", "marketo.org", "hubspotemail.net", "e-ml.jp", "magazine.co.jp", "eki-net.com"]
+
+
 def is_trusted_sender(addr, from_domain):
     a = addr.lower()
     return any(a == t if "@" in t else domain_matches(from_domain, [t]) for t in TRUSTED_SENDERS)
@@ -512,7 +519,10 @@ def spam_score(msg):
     spoof_known = False
     # 本物の会社が配信業者経由で送るときは、リンク先が自社サイトになっているので除く
     links_to_self = any(h == base or h.endswith("." + base) for h in link_set) if base else False
-    if env_domain and from_domain and not dkim_pass and env_base != from_base2 and not links_to_self \
+    # メール配信サービス（配信業者）経由や、送信元が別の有名企業ドメインのものは偽装とみなさない
+    via_esp = domain_matches(env_domain, ESP_ENVELOPE) \
+        or any(domain_matches(env_domain, lg) for _k, lg in BRANDS.values())
+    if env_domain and from_domain and not dkim_pass and env_base != from_base2 and not links_to_self and not via_esp \
             and not env_domain.endswith(from_base2) and not from_domain.endswith(env_base):
         if any(domain_matches(from_domain, lg) for _k, lg in BRANDS.values()) \
                 or domain_matches(from_domain, PERSONAL_MAIL_DOMAINS):

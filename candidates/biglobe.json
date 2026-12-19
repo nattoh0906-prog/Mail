@@ -1,1 +1,1510 @@
-{"provider": "biglobe", "checked_at": "2026-12-18T22:14:39+00:00", "items": []}
+{
+ "provider": "biglobe",
+ "checked_at": "2026-12-19T00:12:07+00:00",
+ "items": [
+  {
+   "uid": "69186",
+   "folder": "INBOX",
+   "date": "2025-03-08T09:16:41+00:00",
+   "name": "メルカリ",
+   "address": "no-reply@mercari.jp",
+   "subject": "【メルカリ】メールアドレスの変更が完了しました",
+   "score": 4,
+   "reasons": [
+    "差出人を mercari.jp と偽装（実際は srs8920.cuenote.jp から送信）",
+    "あおり文句（「不正に利用」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "69086",
+   "folder": "INBOX",
+   "date": "2025-03-07T00:43:16+00:00",
+   "name": "メルカリ",
+   "address": "no-reply@mercari.jp",
+   "subject": "【メルカリ】ログイン通知",
+   "score": 5,
+   "reasons": [
+    "差出人を mercari.jp と偽装（実際は srs9741.cuenote.jp から送信）",
+    "あおり文句（「不正にログイン」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "69043",
+   "folder": "INBOX",
+   "date": "2025-03-06T02:30:58+00:00",
+   "name": "メルカリ",
+   "address": "no-reply@mercari.jp",
+   "subject": "【重要】メルカリNFT利用規約改定のお知らせ",
+   "score": 5,
+   "reasons": [
+    "差出人を mercari.jp と偽装（実際は srs8920.cuenote.jp から送信）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "67684",
+   "folder": "INBOX",
+   "date": "2025-01-14T11:24:39+00:00",
+   "name": "メルカリ",
+   "address": "no-reply@mercari.jp",
+   "subject": "メルカリ利用規約、メルペイ利用規約およびメルカード利用規約等改定予定のお知らせ",
+   "score": 6,
+   "reasons": [
+    "差出人を mercari.jp と偽装（実際は srs2418.cuenote.jp から送信）",
+    "あおり文句（「利用停止」など 5 種類）"
+   ]
+  },
+  {
+   "uid": "57145",
+   "folder": "INBOX",
+   "date": "2024-01-29T17:01:38+09:00",
+   "name": "「片思い世界」エキストラ担当",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【緊急募集！】2月1日13時集合お台場近辺での撮影",
+   "score": 5,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「緊急」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "57065",
+   "folder": "INBOX",
+   "date": "2024-01-23T18:01:07+09:00",
+   "name": "「片思い世界」エキストラ担当",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "「片思い世界」1月31日撮影エキストラ募集の件",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "57003",
+   "folder": "INBOX",
+   "date": "2024-01-19T12:03:11+09:00",
+   "name": "「片思い世界」エキストラ担当",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "「片思い世界」1月27日（土）＜予備日28日（日）＞川崎市内の撮影の件",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "56971",
+   "folder": "INBOX",
+   "date": "2024-01-17T21:02:52+09:00",
+   "name": "「片思い世界」エキストラ担当",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【「片思い世界」1月25日経堂　募集メール】",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "56970",
+   "folder": "INBOX",
+   "date": "2024-01-17T21:01:06+09:00",
+   "name": "「片思い世界」エキストラ担当",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【1月25日新橋　募集メール】",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "56680",
+   "folder": "INBOX",
+   "date": "2023-12-29T17:19:05+09:00",
+   "name": "フィルムメイカーズ株式会社",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【1月13日撮影募集メール　映画「片思い世界」】",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "56679",
+   "folder": "INBOX",
+   "date": "2023-12-29T17:16:05+09:00",
+   "name": "フィルムメイカーズ株式会社",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【1月9日撮影募集メール　映画「片思い世界」】",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は m2-v2.mgzn.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "56507",
+   "folder": "INBOX",
+   "date": "2023-12-19T04:49:29+08:00",
+   "name": "E T C 利用照会サービス",
+   "address": "prom@netbk.co.jp",
+   "subject": "ETCサービスからの重要なお知らせ（必ずご確認ください）",
+   "score": 5,
+   "reasons": [
+    "差出人を netbk.co.jp と偽装（実際は 81685.org から送信）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "55713",
+   "folder": "INBOX",
+   "date": "2023-11-05T01:52:35+08:00",
+   "name": "三井住友カード",
+   "address": "net789@smbc.co.jp",
+   "subject": "【三井住友カード】お支払い日のご案内",
+   "score": 6,
+   "reasons": [
+    "差出人を smbc.co.jp と偽装（実際は bbaskgf.com から送信）",
+    "あおり文句（「利用を一時停止」など 5 種類）"
+   ]
+  },
+  {
+   "uid": "55668",
+   "folder": "INBOX",
+   "date": "2023-11-02T10:55:19+00:00",
+   "name": "Nintendo",
+   "address": "no-reply@accounts.nintendo.com",
+   "subject": "[ご利用明細] 商品のご購入",
+   "score": 4,
+   "reasons": [
+    "差出人を accounts.nintendo.com と偽装（実際は amazonses.com から送信）",
+    "あおり文句（「返金」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "55237",
+   "folder": "INBOX",
+   "date": "2023-10-10T20:34:58+00:00",
+   "name": "マイナポイント第2弾",
+   "address": "tzs-3666@id.apple.com",
+   "subject": "【まもなく終了】今すぐイベントに参加して20,000円プレゼント！",
+   "score": 5,
+   "reasons": [
+    "差出人を id.apple.com と偽装（実際は jacob44.cfd から送信）",
+    "怪しいドメイン（my-point.japan-get-happy-go.metric1.cfd）"
+   ]
+  },
+  {
+   "uid": "53692",
+   "folder": "INBOX",
+   "date": "2023-07-26T11:00:28+00:00",
+   "name": "Nintendo",
+   "address": "no-reply@accounts.nintendo.com",
+   "subject": "[ご利用明細] 商品のご購入",
+   "score": 4,
+   "reasons": [
+    "差出人を accounts.nintendo.com と偽装（実際は amazonses.com から送信）",
+    "あおり文句（「返金」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52450",
+   "folder": "INBOX",
+   "date": "2023-05-31T19:16:34+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★６月１日募集★急募！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52411",
+   "folder": "INBOX",
+   "date": "2023-05-29T15:22:06+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月３０日募集ナイター★急募",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52410",
+   "folder": "INBOX",
+   "date": "2023-05-29T14:33:59+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★６月１日募集ナイター★急募",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52396",
+   "folder": "INBOX",
+   "date": "2023-05-28T18:05:20+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★６月１日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52393",
+   "folder": "INBOX",
+   "date": "2023-05-28T12:46:02+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★６月２５日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52369",
+   "folder": "INBOX",
+   "date": "2023-05-26T16:59:28+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２９日募集！★DAYシーン",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52366",
+   "folder": "INBOX",
+   "date": "2023-05-26T12:09:55+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２８日募集！★本日まで延長・男性！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52324",
+   "folder": "INBOX",
+   "date": "2023-05-24T10:10:21+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２５日募集★急募！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52296",
+   "folder": "INBOX",
+   "date": "2023-05-22T15:02:54+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２３日募集！★ご協力いただける方！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52293",
+   "folder": "INBOX",
+   "date": "2023-05-22T08:34:11+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２８日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52288",
+   "folder": "INBOX",
+   "date": "2023-05-21T18:33:34+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界  募集メール】★5月29日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52283",
+   "folder": "INBOX",
+   "date": "2023-05-21T14:32:25+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２３日募集！★延長！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52267",
+   "folder": "INBOX",
+   "date": "2023-05-20T19:06:21+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２５日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52259",
+   "folder": "INBOX",
+   "date": "2023-05-20T15:17:15+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２１日募集★男性限定！！",
+   "score": 5,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「緊急」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "52253",
+   "folder": "INBOX",
+   "date": "2023-05-20T12:05:44+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２８日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52247",
+   "folder": "INBOX",
+   "date": "2023-05-20T10:04:19+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２３日募集！★本日まで！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52238",
+   "folder": "INBOX",
+   "date": "2023-05-19T21:24:18+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２１日募集★男性限定！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52217",
+   "folder": "INBOX",
+   "date": "2023-05-18T18:32:57+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２８日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52214",
+   "folder": "INBOX",
+   "date": "2023-05-18T15:08:05+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１９日募集！★急募！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52211",
+   "folder": "INBOX",
+   "date": "2023-05-18T14:07:57+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月20日 緊急募集！★",
+   "score": 5,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「緊急」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "52203",
+   "folder": "INBOX",
+   "date": "2023-05-18T09:33:38+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２３日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52181",
+   "folder": "INBOX",
+   "date": "2023-05-16T18:33:44+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２１日募集★男性限定！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52172",
+   "folder": "INBOX",
+   "date": "2023-05-16T12:33:56+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 】5月20日募集の当選者のご連絡につきまして",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52167",
+   "folder": "INBOX",
+   "date": "2023-05-16T10:06:24+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１９日募集！★受付延長！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52149",
+   "folder": "INBOX",
+   "date": "2023-05-15T12:33:39+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１９日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52144",
+   "folder": "INBOX",
+   "date": "2023-05-15T09:33:53+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集★ナイターシーン男性！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52137",
+   "folder": "INBOX",
+   "date": "2023-05-14T18:46:51+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集★ナイターシーン男性！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52131",
+   "folder": "INBOX",
+   "date": "2023-05-14T12:13:23+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月15日募集★ナイター急募！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52129",
+   "folder": "INBOX",
+   "date": "2023-05-14T10:42:28+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１7日募集！★急募集！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52123",
+   "folder": "INBOX",
+   "date": "2023-05-14T09:34:25+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集！★急募集！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52117",
+   "folder": "INBOX",
+   "date": "2023-05-13T20:33:47+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集★ナイターシーン",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52115",
+   "folder": "INBOX",
+   "date": "2023-05-13T18:12:18+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集！★DAY シーン再送",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52109",
+   "folder": "INBOX",
+   "date": "2023-05-13T14:10:36+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１７日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52082",
+   "folder": "INBOX",
+   "date": "2023-05-12T12:34:38+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52075",
+   "folder": "INBOX",
+   "date": "2023-05-11T18:10:27+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１９日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52059",
+   "folder": "INBOX",
+   "date": "2023-05-10T19:34:35+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月15日募集★ナイター※変更",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52058",
+   "folder": "INBOX",
+   "date": "2023-05-10T18:10:26+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月２１日募集★男性限定！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52044",
+   "folder": "INBOX",
+   "date": "2023-05-10T09:34:22+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界  募集メール】★5月15日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52036",
+   "folder": "INBOX",
+   "date": "2023-05-09T21:26:31+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月11日募集★再募集！！",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52033",
+   "folder": "INBOX",
+   "date": "2023-05-09T19:03:04+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月20日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52023",
+   "folder": "INBOX",
+   "date": "2023-05-09T12:09:04+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１７日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52011",
+   "folder": "INBOX",
+   "date": "2023-05-09T08:09:51+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集！★訂正",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "52003",
+   "folder": "INBOX",
+   "date": "2023-05-08T19:09:42+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★５月１６日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51998",
+   "folder": "INBOX",
+   "date": "2023-05-08T16:33:55+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月15日募集★ナイター※変更",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51962",
+   "folder": "INBOX",
+   "date": "2023-05-06T16:33:45+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月15日募集★ナイター",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51960",
+   "folder": "INBOX",
+   "date": "2023-05-06T14:06:54+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月11日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51950",
+   "folder": "INBOX",
+   "date": "2023-05-05T19:09:59+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月9日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51935",
+   "folder": "INBOX",
+   "date": "2023-05-04T18:41:11+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界  募集メール】★5月20日募集！★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51926",
+   "folder": "INBOX",
+   "date": "2023-05-04T14:32:46+09:00",
+   "name": "映画片思い世界ボランティアエキストラ",
+   "address": "kataomoi2023ex@gmail.com",
+   "subject": "【片思い世界 募集メール】★5月8日募集★",
+   "score": 4,
+   "reasons": [
+    "差出人を gmail.com と偽装（実際は a.hml.jp から送信）",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "51415",
+   "folder": "INBOX",
+   "date": "2023-04-07T22:43:14+00:00",
+   "name": "くすりの勉強堂 - Amazon マーケットプレイス",
+   "address": "6294d420z56xd7y@marketplace.amazon.co.jp",
+   "subject": "[重要]沢野 隆昭様　ご注文誠にありがとうございました【くすりの勉強堂】",
+   "score": 5,
+   "reasons": [
+    "差出人を marketplace.amazon.co.jp と偽装（実際は sellernotifications.amazon.com から送信）",
+    "でたらめな文字列のアドレス"
+   ]
+  },
+  {
+   "uid": "50083",
+   "folder": "INBOX",
+   "date": "2023-01-15T07:17:36+00:00",
+   "name": "ＥＴＣ利用照会サービス事務局",
+   "address": "admin@ml.etc-meisai.jp",
+   "subject": "ETCカードの有効期限についてご確認宜しくお願い致します",
+   "score": 5,
+   "reasons": [
+    "差出人を ml.etc-meisai.jp と偽装（実際は wanhaodianzi.cn から送信）",
+    "怪しいドメイン（www.etdc-co-laubnsdng.ufjtyg.top）"
+   ]
+  },
+  {
+   "uid": "50019",
+   "folder": "INBOX",
+   "date": "2023-01-11T04:35:10+00:00",
+   "name": "ＥＴＣパーソナルカードＷｅｂサービス",
+   "address": "admin@ml.etc-meisai.jp",
+   "subject": "ETCカードの有効期限についてご確認宜しくお願い致します",
+   "score": 5,
+   "reasons": [
+    "差出人を ml.etc-meisai.jp と偽装（実際は popbix.top から送信）",
+    "怪しいドメイン（www.etc-co-lainacbadn.locjrjx.cn）"
+   ]
+  },
+  {
+   "uid": "50012",
+   "folder": "INBOX",
+   "date": "2023-01-10T16:14:11+00:00",
+   "name": "ＥＴＣ利用照会サービス事務局",
+   "address": "admin@ml.etc-meisai.jp",
+   "subject": "ETCカードの有効期限についてご確認宜しくお願い致します",
+   "score": 5,
+   "reasons": [
+    "差出人を ml.etc-meisai.jp と偽装（実際は jdppug.top から送信）",
+    "怪しいドメイン（www.go-etc-co-tiansdac.yvxilfq.cn）"
+   ]
+  },
+  {
+   "uid": "49603",
+   "folder": "INBOX",
+   "date": "2022-12-13T18:50:14+08:00",
+   "name": "えきねっと",
+   "address": "member@eki-net.com",
+   "subject": "【重要】えきねっとアカウントの自動退会処理について",
+   "score": 4,
+   "reasons": [
+    "差出人を eki-net.com と偽装（実際は vm4070320.25ssd.had.wf から送信）",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "49565",
+   "folder": "INBOX",
+   "date": "2022-12-11T23:30:07+08:00",
+   "name": "えきねっと",
+   "address": "member@eki-net.com",
+   "subject": "【重要】えきねっとアカウントの自動退会処理について",
+   "score": 4,
+   "reasons": [
+    "差出人を eki-net.com と偽装（実際は vm4089118.25ssd.had.wf から送信）",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "47919",
+   "folder": "INBOX",
+   "date": "2022-08-17T11:20:43+09:00",
+   "name": "MY TS CUBIC",
+   "address": "info@tscubic.com",
+   "subject": "新メールアドレス開始のお知らせ[TS CUBIC]",
+   "score": 4,
+   "reasons": [
+    "差出人を tscubic.com と偽装（実際は bma.mpse.jp から送信）",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "42509",
+   "folder": "INBOX",
+   "date": "2021-10-14T01:43:47+08:00",
+   "name": "自分を大切に！",
+   "address": "koichiro_omat.a@hotmail.com",
+   "subject": "私に連絡してください！",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "差出人を hotmail.com と偽装（実際は pkr.com から送信）"
+   ]
+  },
+  {
+   "uid": "39981",
+   "folder": "INBOX",
+   "date": "2021-04-19T17:29:20+09:00",
+   "name": "メルペイ",
+   "address": "no-reply@mercari.jp",
+   "subject": "【重要】メルペイ利用規約改定のお知らせ",
+   "score": 4,
+   "reasons": [
+    "差出人を mercari.jp と偽装（実際は srs8920.cuenote.jp から送信）",
+    "あおり文句（「【重要】」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "38328",
+   "folder": "INBOX",
+   "date": "2020-12-27T20:19:09+08:00",
+   "name": "",
+   "address": "blackgoldid@yahoo.com",
+   "subject": "プライベートセキュリティ保護!",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "送信元の認証がない（SPF・DKIM なし）"
+   ]
+  },
+  {
+   "uid": "38212",
+   "folder": "INBOX",
+   "date": "2020-12-20T14:51:50+09:00",
+   "name": "",
+   "address": "info@02.ssmail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（02.ssmail.work）"
+   ]
+  },
+  {
+   "uid": "37769",
+   "folder": "INBOX",
+   "date": "2020-11-22T12:23:51+09:00",
+   "name": "",
+   "address": "info@03.ssmail.work",
+   "subject": "無料で家族で映画やドラマを観よう。",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（03.ssmail.work）"
+   ]
+  },
+  {
+   "uid": "36806",
+   "folder": "INBOX",
+   "date": "2020-09-02T13:18:40+09:00",
+   "name": "",
+   "address": "info@06.systemg1.work",
+   "subject": "あかん。これ以上はまけられへんで。",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（06.systemg1.work）"
+   ]
+  },
+  {
+   "uid": "36787",
+   "folder": "INBOX",
+   "date": "2020-09-01T02:42:17+09:00",
+   "name": "",
+   "address": "info@04.systemg1.work",
+   "subject": "なんぼコロナでも、あかんでかんにんやで。",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systemg1.work）"
+   ]
+  },
+  {
+   "uid": "36773",
+   "folder": "INBOX",
+   "date": "2020-08-30T21:04:31+09:00",
+   "name": "",
+   "address": "info@04.systemg1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systemg1.work）"
+   ]
+  },
+  {
+   "uid": "36753",
+   "folder": "INBOX",
+   "date": "2020-08-29T15:13:57+09:00",
+   "name": "",
+   "address": "info@04.systemg1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systemg1.work）"
+   ]
+  },
+  {
+   "uid": "36747",
+   "folder": "INBOX",
+   "date": "2020-08-29T07:12:58+09:00",
+   "name": "",
+   "address": "info@05.systemg1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（05.systemg1.work）"
+   ]
+  },
+  {
+   "uid": "36668",
+   "folder": "INBOX",
+   "date": "2020-08-21T18:53:17+09:00",
+   "name": "",
+   "address": "info@04.systems1.xyz",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systems1.xyz）"
+   ]
+  },
+  {
+   "uid": "36660",
+   "folder": "INBOX",
+   "date": "2020-08-21T10:15:24+09:00",
+   "name": "",
+   "address": "info@05.systems1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（05.systems1.work）"
+   ]
+  },
+  {
+   "uid": "36589",
+   "folder": "INBOX",
+   "date": "2020-08-14T23:16:44+09:00",
+   "name": "",
+   "address": "info@02.systemv1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（02.systemv1.work）"
+   ]
+  },
+  {
+   "uid": "36584",
+   "folder": "INBOX",
+   "date": "2020-08-14T15:57:24+09:00",
+   "name": "",
+   "address": "info@03.systemv1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（03.systemv1.work）"
+   ]
+  },
+  {
+   "uid": "36565",
+   "folder": "INBOX",
+   "date": "2020-08-13T04:25:56+09:00",
+   "name": "",
+   "address": "info@05.systemv1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（05.systemv1.work）"
+   ]
+  },
+  {
+   "uid": "36549",
+   "folder": "INBOX",
+   "date": "2020-08-11T06:10:41+09:00",
+   "name": "",
+   "address": "info@02.systemv1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（02.systemv1.work）"
+   ]
+  },
+  {
+   "uid": "36519",
+   "folder": "INBOX",
+   "date": "2020-08-07T05:42:51+09:00",
+   "name": "",
+   "address": "info@05.systemz1.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（05.systemz1.work）"
+   ]
+  },
+  {
+   "uid": "36495",
+   "folder": "INBOX",
+   "date": "2020-08-04T01:55:28+09:00",
+   "name": "",
+   "address": "info@04.systemx2.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systemx2.work）"
+   ]
+  },
+  {
+   "uid": "36465",
+   "folder": "INBOX",
+   "date": "2020-08-01T00:23:11+09:00",
+   "name": "",
+   "address": "info@04.systemx2.work",
+   "subject": "さらにもう一枚プレゼントスタートセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（04.systemx2.work）"
+   ]
+  },
+  {
+   "uid": "36183",
+   "folder": "INBOX",
+   "date": "2020-06-27T08:44:43+09:00",
+   "name": "",
+   "address": "info@m01.0622smtp.site",
+   "subject": "コロナ自粛解除記念TV FREEプレゼントセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m01.0622smtp.site）"
+   ]
+  },
+  {
+   "uid": "36152",
+   "folder": "INBOX",
+   "date": "2020-06-25T05:26:22+09:00",
+   "name": "",
+   "address": "info@m01.0622smtp.site",
+   "subject": "コロナ自粛解除記念TV FREEプレゼントセール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m01.0622smtp.site）"
+   ]
+  },
+  {
+   "uid": "35940",
+   "folder": "INBOX",
+   "date": "2020-05-29T09:44:09+09:00",
+   "name": "",
+   "address": "info@m81.29smtp.work",
+   "subject": "コロナウイルス撲滅セール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m81.29smtp.work）"
+   ]
+  },
+  {
+   "uid": "35802",
+   "folder": "INBOX",
+   "date": "2020-05-10T13:47:53+09:00",
+   "name": "",
+   "address": "info@m81.501smtp.work",
+   "subject": "2枚セット3枚セットは古い、これからは4枚セット",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m81.501smtp.work）"
+   ]
+  },
+  {
+   "uid": "35774",
+   "folder": "INBOX",
+   "date": "2020-05-04T17:15:34+09:00",
+   "name": "",
+   "address": "info@m02.410smtp.work",
+   "subject": "コロナウイルス撲滅セール",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m02.410smtp.work）"
+   ]
+  },
+  {
+   "uid": "35760",
+   "folder": "INBOX",
+   "date": "2020-05-02T00:04:28+09:00",
+   "name": "",
+   "address": "info@m84.410smtp.work",
+   "subject": "TV FREE CARD3枚セット激安提供中",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m84.410smtp.work）"
+   ]
+  },
+  {
+   "uid": "35626",
+   "folder": "INBOX",
+   "date": "2020-04-13T22:37:04+09:00",
+   "name": "",
+   "address": "info@m82.401smtp.work",
+   "subject": "新型コロナウイルス対策にFREEなTVCASカード",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m82.401smtp.work）"
+   ]
+  },
+  {
+   "uid": "35618",
+   "folder": "INBOX",
+   "date": "2020-04-12T02:28:07+09:00",
+   "name": "",
+   "address": "info@m82.401smtp.work",
+   "subject": "新型コロナウイルス対策にFREEなTVCASカード",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m82.401smtp.work）"
+   ]
+  },
+  {
+   "uid": "35611",
+   "folder": "INBOX",
+   "date": "2020-04-10T20:35:25+09:00",
+   "name": "",
+   "address": "info@m84.401smtp.work",
+   "subject": "TV FREE CARD3枚セット激安提供中",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m84.401smtp.work）"
+   ]
+  },
+  {
+   "uid": "35570",
+   "folder": "INBOX",
+   "date": "2020-04-05T23:31:46+09:00",
+   "name": "",
+   "address": "info@m82.312smtp.work",
+   "subject": "新型コロナウイルス対策にFREEなTVCASカード",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m82.312smtp.work）"
+   ]
+  },
+  {
+   "uid": "35569",
+   "folder": "INBOX",
+   "date": "2020-04-05T18:21:23+09:00",
+   "name": "",
+   "address": "info@m81.312smtp.work",
+   "subject": "2枚セット3枚セットは古い、これからは4枚セット",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m81.312smtp.work）"
+   ]
+  },
+  {
+   "uid": "35563",
+   "folder": "INBOX",
+   "date": "2020-04-05T09:28:39+09:00",
+   "name": "",
+   "address": "info@m84.312smtp.work",
+   "subject": "TV FREE CARD3枚セット激安提供中",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "短縮 URL のリンク",
+    "怪しいドメイン（m84.312smtp.work）"
+   ]
+  },
+  {
+   "uid": "34303",
+   "folder": "INBOX",
+   "date": "2019-10-21T10:02:36+09:00",
+   "name": "",
+   "address": "ペニス@rcpt-impgw.biglobe.ne.jp",
+   "subject": "返金保障つきのペニス増大さプリ。",
+   "score": 6,
+   "reasons": [
+    "差出人を rcpt-impgw.biglobe.ne.jp と偽装（実際は a.xx-mail.xyz から送信）",
+    "あおり文句（「返金」など 1 種類）",
+    "怪しいドメイン（victory.supermail.work）"
+   ]
+  },
+  {
+   "uid": "34062",
+   "folder": "INBOX",
+   "date": "2019-09-21T22:50:00+09:00",
+   "name": "",
+   "address": "info@xxxmail03.xyz",
+   "subject": "無料プレゼントセールCASCAS",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0900.xyz, xxxmail03.xyz）"
+   ]
+  },
+  {
+   "uid": "34025",
+   "folder": "INBOX",
+   "date": "2019-09-19T12:44:47+09:00",
+   "name": "",
+   "address": "info@xxxmail05.xyz",
+   "subject": "無料プレゼントセールCASCAS",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0900.xyz, xxxmail05.xyz）"
+   ]
+  },
+  {
+   "uid": "34014",
+   "folder": "INBOX",
+   "date": "2019-09-18T07:59:28+09:00",
+   "name": "",
+   "address": "info@xxxmail03.xyz",
+   "subject": "無料プレゼントセールCASCAS",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0900.xyz, xxxmail03.xyz）"
+   ]
+  },
+  {
+   "uid": "34013",
+   "folder": "INBOX",
+   "date": "2019-09-18T03:57:20+09:00",
+   "name": "",
+   "address": "info@xxxmail02.xyz",
+   "subject": "女性会員が多すぎて男性が足りません",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「出会い」など 1 種類）",
+    "怪しいドメイン（aikurumail.work, xxxmail02.xyz）"
+   ]
+  },
+  {
+   "uid": "34005",
+   "folder": "INBOX",
+   "date": "2019-09-17T11:28:32+09:00",
+   "name": "",
+   "address": "info@ppmail03.xyz",
+   "subject": "日給5万円以上",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「副業」など 1 種類）",
+    "怪しいドメイン（grow.otokumail.xyz, ppmail03.xyz）"
+   ]
+  },
+  {
+   "uid": "34004",
+   "folder": "INBOX",
+   "date": "2019-09-17T11:22:41+09:00",
+   "name": "",
+   "address": "info@xxxmail04.xyz",
+   "subject": "無料プレゼントセールCASCAS",
+   "score": 4,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「無料プレゼント」など 1 種類）",
+    "怪しいドメイン（card0900.xyz, xxxmail04.xyz）"
+   ]
+  },
+  {
+   "uid": "33480",
+   "folder": "INBOX",
+   "date": "2019-07-23T10:11:17+08:00",
+   "name": "｡ｾ､讀ｦ､ﾁ､鈬yﾐﾐ｡ｿ",
+   "address": "support@vultr.com",
+   "subject": "��ȫ�˥������󣡡����椦�����J�^���ץ꡹�Υ��`�ӥ��_ʼ��",
+   "score": 4,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "送信元の認証がない（SPF・DKIM なし）"
+   ]
+  },
+  {
+   "uid": "33061",
+   "folder": "INBOX",
+   "date": "2019-06-19T14:38:17+09:00",
+   "name": "モバイルSuica",
+   "address": "info@mobilesuica.com",
+   "subject": "システムメンテナンスに伴うモバイルSuicaサービスの停止について",
+   "score": 5,
+   "reasons": [
+    "差出人を mobilesuica.com と偽装（実際は dmail.eki-net.com から送信）",
+    "あおり文句（「重要なお知らせ」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "32780",
+   "folder": "INBOX",
+   "date": "2019-05-07T12:51:04+01:00",
+   "name": "",
+   "address": "kenichi_fujimura@outlook.jp",
+   "subject": "【2019年5月】請求額のご連絡",
+   "score": 6,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "差出人を outlook.jp と偽装（実際は xg8.so-net.ne.jp から送信）"
+   ]
+  }
+ ]
+}

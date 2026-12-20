@@ -1,1 +1,1 @@
-{"provider": "biglobe", "checked_at": "2026-12-20T03:29:43+00:00", "items": [{"uid": "92801", "folder": "INBOX", "date": "2026-12-20T12:23:17+09:00", "name": "オリコカード", "address": "noreply@wde26.jialvsz.cfd", "subject": "[spam][重要]有効期限が近づいているポイントがあります", "score": 16, "reasons": ["サーバーが迷惑メールと判定済み", "「オリコ」を名乗っているが送信元が wde26.jialvsz.cfd", "使い捨てのような送信元（wde26.jialvsz.cfd）", "あおり文句（「ポイントは自動的に失効」など 3 種類）", "怪しいドメイン（jumaozx.cfd, wde26.jialvsz.cfd）"]}]}
+{"provider": "biglobe", "checked_at": "2026-12-20T03:29:43+00:00", "items": []}

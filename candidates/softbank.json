@@ -1,1 +1,1 @@
-{"provider": "softbank", "checked_at": "2026-12-22T13:38:06+00:00", "items": [{"uid": "23638", "folder": "INBOX", "date": "2026-12-22T19:12:04+09:00", "name": "", "address": "peace.k-19760802@town.rebun.hokkaido.jp", "subject": "", "score": 13, "reasons": ["送信元の認証に失敗（DMARC）", "個人名のようなアドレスが town.rebun.hokkaido.jp から届いている", "件名が空、または意味のない文字だけ", "返信先が別ドメイン（duhtnv.com）", "あおり文句（「至急」など 2 種類）", "本文で「Amazon」を名乗っているが送信元が town.rebun.hokkaido.jp"]}]}
+{"provider": "softbank", "checked_at": "2026-12-22T13:38:06+00:00", "items": []}

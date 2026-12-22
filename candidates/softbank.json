@@ -1,1 +1,1 @@
-{"provider": "softbank", "checked_at": "2026-12-22T06:32:33+00:00", "items": [{"uid": "23636", "folder": "INBOX", "date": "2026-12-22T13:24:27+09:00", "name": "lCIoud カスタマー‍サポート", "address": "physaris@taiyo-himeji.co.jp", "subject": "支払い方法の有効期限が切れています", "score": 13, "reasons": ["送信元の認証に失敗（DMARC）", "「Apple」を名乗っているが送信元が taiyo-himeji.co.jp", "「Apple」の名前を全角や数字で崩して表記", "差出人名や件名に見えない文字を混ぜている"]}]}
+{"provider": "softbank", "checked_at": "2026-12-22T06:32:33+00:00", "items": []}

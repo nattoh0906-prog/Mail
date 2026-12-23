@@ -1,1 +1,1 @@
-{"provider": "softbank", "checked_at": "2026-12-22T22:23:26+00:00", "items": [{"uid": "23639", "folder": "INBOX", "date": "2026-12-23T00:10:07+09:00", "name": "エポスカード", "address": "nattoh@miraiz-works.co.jp", "subject": "【要確認】エポスカードの利用制限および本人確認のお願い", "score": 9, "reasons": ["送信元の認証に失敗（SPF/DKIM）", "「エポス」を名乗っているが送信元が miraiz-works.co.jp", "あおり文句（「利用制限」など 5 種類）"]}]}
+{"provider": "softbank", "checked_at": "2026-12-22T22:23:26+00:00", "items": []}

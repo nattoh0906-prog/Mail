@@ -1,0 +1,128 @@
+{
+ "provider": "biglobe",
+ "checked_at": "2026-12-24T05:36:25+00:00",
+ "items": [
+  {
+   "uid": "92839",
+   "folder": "INBOX",
+   "date": "2026-12-23T03:04:31+09:00",
+   "name": "お届けサポート",
+   "address": "iyn@otgovor.com",
+   "subject": "【更新】配送情報のお知らせ",
+   "score": 9,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "本文で「Amazon」の名前を数字などで崩して表記（a m a z 0 n）",
+    "配送の連絡を名乗るが送信元が otgovor.com",
+    "あおり文句（「再配達」など 1 種類）",
+    "[試験] 無料サイトの使い捨てのようなリンク（qgm9sf2.wixsite.com）"
+   ]
+  },
+  {
+   "uid": "69516",
+   "folder": "INBOX",
+   "date": "2025-03-16T19:18:53+01:00",
+   "name": "ヤマト運輸",
+   "address": "compensation@yamato-hd.co.jp",
+   "subject": "必要な手続きを行わない場合、荷物は差出人に返送されます。",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "あおり文句（「アカウント制限」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "59264",
+   "folder": "INBOX",
+   "date": "2024-05-20T02:39:43+00:00",
+   "name": "エポスカード",
+   "address": "qwjurposx@au.com",
+   "subject": "【エポスカード】アップデート情報！",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "あおり文句（「アカウント使用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "59133",
+   "folder": "INBOX",
+   "date": "2024-05-15T16:28:23+00:00",
+   "name": "Amazon",
+   "address": "cwtn@au.com",
+   "subject": "【重要なお知らせ】Amazonアカウントのセキュリティ更新が必要です（自動配信メール）",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "あおり文句（「アカウントは一時的に凍結」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "56708",
+   "folder": "INBOX",
+   "date": "2023-12-31T16:14:51+00:00",
+   "name": "APP Apple",
+   "address": "R-sawano@uber.com",
+   "subject": "Apple お客様のアカウント認証に関する重要なお知らせ",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "あおり文句（「アカウントは一時的に凍結」など 4 種類）"
+   ]
+  },
+  {
+   "uid": "49133",
+   "folder": "INBOX",
+   "date": "2022-11-14T22:55:25-06:00",
+   "name": "セブンマイルプログラム",
+   "address": "info@sevenmp.omni7.jp",
+   "subject": "【ついに登場】PayPayで使えるギフトカードが特典に！",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "件名に「PayPay」があるが送信元が sevenmp.omni7.jp"
+   ]
+  },
+  {
+   "uid": "45328",
+   "folder": "INBOX",
+   "date": "2022-03-22T13:44:57+09:00",
+   "name": "マスターカード",
+   "address": "info@mastercard.co.jp",
+   "subject": "【マスターカード 】現在カードのご利用が一時停止されました",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "あおり文句（「ご利用が一時停止」など 1 種類）",
+    "怪しいドメイン（www.m.mstacrueacc.icu）"
+   ]
+  },
+  {
+   "uid": "42602",
+   "folder": "INBOX",
+   "date": "2021-10-19T11:23:30+08:00",
+   "name": "VISA JAPAN",
+   "address": "vpass@visa.co.jp",
+   "subject": "【重要】VISAカード からの緊急の連絡",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "あおり文句（「ご利用を一部制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "40627",
+   "folder": "INBOX",
+   "date": "2021-06-10T02:45:35+09:00",
+   "name": "MY TS3",
+   "address": "twcbbe@myts3.com",
+   "subject": "【TS Cubic Card】お知らせ",
+   "score": 4,
+   "reasons": [
+    "[試験] 送信元の認証が通っていない",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ご利用を一部制限」など 1 種類）"
+   ]
+  }
+ ]
+}

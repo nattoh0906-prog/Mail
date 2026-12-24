@@ -863,7 +863,42 @@ def connect(host, port, conn_factory=None):
     return imaplib.IMAP4_SSL(host, port, ssl_context=ctx, timeout=30)
 
 
-def write_json(path, provider, results, error=None, detail=None):
+def kept_previous(conn, args):
+    """前回の候補のうち、今回の調査期間より前に届いていて、まだメールボックスに残っているもの。"""
+    import json
+    try:
+        with open(args.keep_prev, encoding="utf-8") as f:
+            prev = json.load(f)
+    except (OSError, ValueError):
+        return []
+    if not isinstance(prev, dict) or prev.get("error"):
+        return []
+    cutoff = None
+    if args.days:
+        cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=args.days)
+    old = {}
+    for m in prev.get("items", []):
+        try:
+            when = datetime.datetime.fromisoformat(m.get("date") or "")
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=datetime.timezone.utc)
+        except ValueError:
+            continue
+        if cutoff is not None and when < cutoff and str(m.get("uid", "")).isdigit():
+            old.setdefault(m.get("folder") or "INBOX", []).append(m)
+    kept = []
+    for folder, ms in old.items():
+        typ, _ = conn.select(quote(imap_utf7_encode(folder)), readonly=True)
+        if typ != "OK":
+            continue
+        typ, data = conn.uid("SEARCH", None, "UID", ",".join(m["uid"] for m in ms))
+        alive = set(data[0].decode().split()) if typ == "OK" and data and data[0] else set()
+        kept += [m for m in ms if m["uid"] in alive]
+    print(f"  前回の候補から残したもの: {len(kept)} 件")
+    return kept
+
+
+def write_json(path, provider, results, error=None, detail=None, extra_items=()):
     """アプリが読む候補一覧を書き出す。"""
     import json
     items = []
@@ -881,6 +916,8 @@ def write_json(path, provider, results, error=None, detail=None):
             items.append({"uid": uid.decode(), "folder": imap_utf7_decode(raw), "date": ts,
                           "name": name, "address": addr, "subject": subj,
                           "score": score, "reasons": reasons})
+    seen = {(m["folder"], m["uid"]) for m in items}
+    items += [m for m in extra_items if (m.get("folder"), m.get("uid")) not in seen]
     items.sort(key=lambda x: x["date"], reverse=True)
     data = {"provider": provider,
             "checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
@@ -951,6 +988,8 @@ def main(argv=None, conn_factory=None):
                    help="一覧に番号を付け、削除・移動するメールを番号で選ぶ")
     p.add_argument("--json", metavar="ファイル",
                    help="見つかったメールの一覧を JSON で書き出す（アプリ用）")
+    p.add_argument("--keep-prev", metavar="ファイル",
+                   help="前回の候補一覧。今回調べた期間より古い候補のうち、まだ残っているメールを一覧に残す")
     p.add_argument("--show", type=int, default=50, help="一覧に表示する最大件数（既定 50）")
     args = p.parse_args(argv)
 
@@ -1045,7 +1084,8 @@ def main(argv=None, conn_factory=None):
                 total += len(found)
 
         if args.json:
-            write_json(args.json, args.provider, results)
+            extra = kept_previous(conn, args) if args.keep_prev else []
+            write_json(args.json, args.provider, results, extra_items=extra)
 
         if total == 0:
             print("\n対象のメールはありませんでした。")

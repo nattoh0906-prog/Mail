@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read   # 前回うまく動いた日時を調べるため
 
 jobs:
   delete-spam:
@@ -22,4 +23,11 @@ jobs:
         env:
           MAIL_USER: ${{ secrets.BIGLOBE_USER }}
           MAIL_PASSWORD: ${{ secrets.BIGLOBE_PASSWORD }}
-        run: python3 delete_spam.py --provider biglobe --subject "[spam]" --days 14 --delete --yes --show 100
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 前回最後まで動いた日以降だけを調べる（わからなければ 14 日分）
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/biglobe-spam.yml/runs?status=success&per_page=1" \
+            --jq '{checked_at: .workflow_runs[0].created_at}' > last.json 2>/dev/null || echo "{}" > last.json
+          DAYS=$(python3 since_days.py last.json 14)
+          echo "直近 $DAYS 日分を調べます"
+          python3 delete_spam.py --provider biglobe --subject "[spam]" --days "$DAYS" --delete --yes --show 100

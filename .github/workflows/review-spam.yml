@@ -23,9 +23,9 @@ on:
         required: false
         default: ""
       days:
-        description: "直近何日分を調べるか（0 = 全期間）"
+        description: "直近何日分を調べるか（空 = 前回チェックした日以降、0 = 全期間）"
         required: false
-        default: "30"
+        default: ""
 
 permissions:
   contents: write
@@ -45,7 +45,7 @@ jobs:
       PROVIDER: ${{ matrix.provider }}
       ACTION: ${{ inputs.action || 'list' }}
       UIDS: ${{ inputs.uids }}
-      DAYS: ${{ inputs.days || '30' }}
+      DAYS: ${{ inputs.days || 'auto' }}
       MAIL_USER: ${{ matrix.provider == 'softbank' && secrets.SOFTBANK_USER || secrets.BIGLOBE_USER }}
       MAIL_PASSWORD: ${{ matrix.provider == 'softbank' && secrets.SOFTBANK_PASSWORD || secrets.BIGLOBE_PASSWORD }}
       GH_TOKEN: ${{ github.token }}
@@ -82,13 +82,17 @@ jobs:
         if: steps.check.outputs.skip != 'true' && env.ACTION == 'debug'
         run: |
           if [ -n "$UIDS" ]; then python3 dump_mail.py "$UIDS"; else
+            [ "$DAYS" = auto ] && DAYS=30
             python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 5000; fi
       - name: 迷惑メールの候補を調べる
         if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug' && steps.del.outputs.pruned != 'true'
         run: |
-          python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 --json "out/$PROVIDER.json"
-          # 直近の分だけ調べたときは、それより古い前回の候補を残す
-          python3 merge_candidates.py keep-old prev.json "out/$PROVIDER.json" "$DAYS"
+          # 指定がなければ、前回チェックした日以降だけを調べる（前回の一覧がなければ 30 日分）
+          [ "$DAYS" = auto ] && DAYS=$(python3 since_days.py prev.json 30)
+          echo "直近 $DAYS 日分を調べます"
+          # それより古い前回の候補は、まだメールボックスに残っているものだけ一覧に残す
+          python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --show 300 \
+            --json "out/$PROVIDER.json" --keep-prev prev.json
       - name: 未登録であることを記録
         if: steps.check.outputs.skip == 'true'
         run: |

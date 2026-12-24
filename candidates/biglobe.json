@@ -1,5 +1,20 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-24T05:04:07+00:00",
- "items": []
+ "checked_at": "2026-12-24T05:37:57+00:00",
+ "items": [
+  {
+   "uid": "92839",
+   "folder": "INBOX",
+   "date": "2026-12-23T03:04:31+09:00",
+   "name": "お届けサポート",
+   "address": "iyn@otgovor.com",
+   "subject": "【更新】配送情報のお知らせ",
+   "score": 6,
+   "reasons": [
+    "本文で「Amazon」の名前を数字などで崩して表記（a m a z 0 n）",
+    "配送の連絡を名乗るが送信元が otgovor.com",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  }
+ ]
 }

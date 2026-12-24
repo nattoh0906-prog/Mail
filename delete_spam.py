@@ -179,6 +179,14 @@ PHISHING_PHRASES = [
     r"(受給申請|ご入金(処理)?を受け付け)",
 ]
 
+# 試験中のルール（点数を付けて結果を見るだけ。--trial のときだけ有効）
+TRIAL = False
+# 無料でサイトを作れるサービス。迷惑メールが使い捨てのリンク先によく使う
+FREE_HOSTS = ["wixsite.com", "weebly.com", "webflow.io", "glitch.me", "pages.dev", "netlify.app",
+              "vercel.app", "github.io", "firebaseapp.com", "web.app", "blogspot.com", "jimdofree.com",
+              "000webhostapp.com", "carrd.co", "square.site", "mystrikingly.com", "wordpress.com",
+              "framer.website", "notion.site", "gitbook.io", "herokuapp.com", "onrender.com"]
+
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "is.gd", "ow.ly", "cutt.ly", "x.gd",
               "rb.gy", "t.ly", "shorturl.at", "goo.su", "00m.in"}
 SUSPICIOUS_TLDS = {"top", "xyz", "icu", "cn", "buzz", "cyou", "sbs", "click", "rest",
@@ -477,6 +485,36 @@ def is_trusted_sender(addr, from_domain):
     return any(a == t if "@" in t else domain_matches(from_domain, [t]) for t in TRUSTED_SENDERS)
 
 
+# 英字と、それに似せて使われる数字・記号・別の文字
+LOOK = {"o": "o0оοᴏ", "l": "l1|ӏ", "i": "i1íіι", "e": "e3еε", "a": "a4@аα", "s": "s5$ѕ", "c": "cс",
+        "p": "pр", "x": "xх", "y": "yу", "k": "kк", "m": "mм", "n": "nп", "t": "tт", "b": "b8"}
+
+
+def _obf_pattern(k):
+    return re.compile("".join(f"[{re.escape(LOOK.get(c, c))}]" + r"[\s\u3000]?" for c in k)[:-len(r"[\s\u3000]?")])
+
+
+OBF_PATTERNS = [(brand, k, _obf_pattern(k), legit) for brand, (keywords, legit) in BRANDS.items()
+                for k in keywords if k.isascii() and k.isalpha() and len(k) >= 5]
+
+
+def obfuscated_in_body(text, from_domain):
+    """本文に、数字などで崩したブランド名があれば (ブランド, 実際の表記) を返す。"""
+    for brand, k, pat, legit in OBF_PATTERNS:
+        if from_domain and domain_matches(from_domain, legit):
+            continue
+        for m in pat.finditer(text):
+            w = m.group(0)
+            if re.sub(r"[\s\u3000]", "", w) != k:
+                # 前後が英字でつながっている（別の単語の一部）ものは除く
+                a, b = m.start(), m.end()
+                if (a and text[a - 1].isascii() and text[a - 1].isalpha()) or \
+                        (b < len(text) and text[b].isascii() and text[b].isalpha()):
+                    continue
+                return brand, w
+    return None
+
+
 def spam_score(msg):
     """迷惑メールらしさを点数にする。(点数, 理由のリスト) を返す。"""
     score, reasons = 0, []
@@ -533,6 +571,10 @@ def spam_score(msg):
     if "spf=none" in auth and "dkim=none" in auth and "spf=pass" not in auth and not spoof_known:
         score += 1
         reasons.append("送信元の認証がない（SPF・DKIM なし）")
+    elif TRIAL and auth and "spf=pass" not in auth and "dkim=pass" not in auth \
+            and not re.search(r"(spf|dkim|dmarc)=(fail|softfail)", auth) and not spoof_known:
+        score += 1
+        reasons.append("[試験] 送信元の認証が通っていない")
 
     # 3. 有名企業の名前を名乗っているのに、送信ドメインが本物と違う
     brand_hit = False
@@ -568,6 +610,14 @@ def spam_score(msg):
             score += 3
             reasons.append(f"「{brand}」の名前を全角や数字で崩して表記")
             break
+
+    # 3b''. 本文でブランド名を数字やよく似た文字で崩している（Amaz0n、Rakut3n など。全角だけは対象外）
+    body_raw = unicodedata.normalize("NFKC", INVISIBLE_RE.sub("", body_text(msg)[:8000])).lower()
+    if not any("崩して表記" in r for r in reasons):
+        hit = obfuscated_in_body(body_raw, from_domain)
+        if hit:
+            score += 3
+            reasons.append(f"本文で「{hit[0]}」の名前を数字などで崩して表記（{hit[1]}）")
 
     # 3b'. 見えない文字を混ぜてフィルターをすり抜けようとしている
     if INVISIBLE_RE.search(name + subject) or STRAY_ZWJ_RE.search(name + subject):
@@ -712,6 +762,12 @@ def spam_score(msg):
     if junk:
         score += 2
         reasons.append(f"関係のないリンクを大量に埋め込んでいる（.{junk[0]} が {len(by_tld[junk[0]])} 個）")
+    if TRIAL:
+        free = sorted(h for h in hosts if domain_matches(h, FREE_HOSTS) and h.count(".") >= 2
+                      and re.search(r"\d", h.split(".")[0]) and re.search(r"[a-z]", h.split(".")[0]))
+        if free:
+            score += 2
+            reasons.append(f"[試験] 無料サイトの使い捨てのようなリンク（{free[0]}）")
     if any(is_ip(h) for h in hosts):
         score += 2
         reasons.append("IP アドレス直のリンク")
@@ -813,6 +869,17 @@ def scan_folder(conn, raw_folder, mode, args):
                 continue
             msg = email.message_from_bytes(data[uid])
             score, reasons = spam_score(msg)
+            if args.trial:
+                # 試験：試験中のルールや新しいルールのおかげで初めて候補に入るものだけを残す
+                global TRIAL
+                TRIAL = False
+                base, _ = spam_score(msg)
+                TRIAL = True
+                if any("数字などで崩して" in r for r in reasons):
+                    base -= 3
+                if score >= args.threshold > base:
+                    found.append((uid, summarize(msg), [f"{score}点"] + reasons))
+                continue
             if score >= args.threshold:
                 found.append((uid, summarize(msg), [f"{score}点"] + reasons))
     return found
@@ -976,6 +1043,7 @@ def main(argv=None, conn_factory=None):
                    help="ゴミ箱・送信済み・下書き・迷惑メール以外の全フォルダを対象にする")
     p.add_argument("--days", type=int, metavar="日数", help="直近この日数に届いたメールだけを対象にする（0 なら全期間）")
     p.add_argument("--older-than", type=int, metavar="日数", help="この日数より前に届いたメールだけを対象にする")
+    p.add_argument("--trial", action="store_true", help="試験中のルールも点数に入れる（調整用）")
     p.add_argument("--threshold", type=int, default=4,
                    help="--detect で迷惑メールとみなす点数（既定 4。上げるほど慎重）")
 
@@ -992,6 +1060,8 @@ def main(argv=None, conn_factory=None):
                    help="前回の候補一覧。今回調べた期間より古い候補のうち、まだ残っているメールを一覧に残す")
     p.add_argument("--show", type=int, default=50, help="一覧に表示する最大件数（既定 50）")
     args = p.parse_args(argv)
+    global TRIAL
+    TRIAL = args.trial
 
     if args.uids is not None:
         args.uids = [u for u in re.split(r"[,\s]+", args.uids.strip()) if u]

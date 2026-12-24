@@ -16,7 +16,7 @@ on:
       action:
         description: "list = 候補を調べる / delete = UID を指定して削除"
         type: choice
-        options: [list, delete, debug]
+        options: [list, delete, debug, trial]
         default: list
       uids:
         description: "delete のとき：削除する UID（カンマ区切り）"
@@ -64,7 +64,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: 前回の候補一覧を取得
-        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug'
+        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug' && env.ACTION != 'trial'
         run: |
           gh api "repos/$GITHUB_REPOSITORY/contents/candidates/$PROVIDER.json?ref=data" \
             -H "Accept: application/vnd.github.raw" > prev.json 2>/dev/null || echo "" > prev.json
@@ -79,13 +79,22 @@ jobs:
             echo "pruned=true" >> "$GITHUB_OUTPUT"
           fi
       - name: 全メールの点数を表示（調整用）
-        if: steps.check.outputs.skip != 'true' && env.ACTION == 'debug'
+        if: steps.check.outputs.skip != 'true' && (env.ACTION == 'debug' || env.ACTION == 'trial')
         run: |
+          if [ "$ACTION" = trial ]; then
+            [ "$DAYS" = auto ] && DAYS=0
+            # 試験中のルールで新しく候補に入るメールだけを書き出す（記録には件数だけ出す）
+            mkdir -p out
+            python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --trial --show 0 \
+              --json "out/$PROVIDER.json" > /dev/null
+            python3 -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["items"]), "件")' "out/$PROVIDER.json"
+            exit 0
+          fi
           if [ -n "$UIDS" ]; then python3 dump_mail.py "$UIDS"; else
             [ "$DAYS" = auto ] && DAYS=30
             python3 delete_spam.py --provider "$PROVIDER" --detect --days "$DAYS" --threshold 0 --show 5000; fi
       - name: 迷惑メールの候補を調べる
-        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug' && steps.del.outputs.pruned != 'true'
+        if: steps.check.outputs.skip != 'true' && env.ACTION != 'debug' && env.ACTION != 'trial' && steps.del.outputs.pruned != 'true'
         run: |
           # 指定がなければ、前回チェックした日以降だけを調べる（前回の一覧がなければ 30 日分）
           [ "$DAYS" = auto ] && DAYS=$(python3 since_days.py prev.json 30)
@@ -106,6 +115,7 @@ jobs:
           [ -f "out/$PROVIDER.json" ] || { echo "保存するファイルがありません"; exit 0; }
           REPO="$GITHUB_REPOSITORY"
           FILE="candidates/$PROVIDER.json"
+          [ "$ACTION" = trial ] && FILE="trial/$PROVIDER.json"
           if ! gh api "repos/$REPO/branches/data" >/dev/null 2>&1; then
             MAIN_SHA=$(gh api "repos/$REPO/git/ref/heads/main" --jq .object.sha)
             gh api -X POST "repos/$REPO/git/refs" -f ref=refs/heads/data -f sha="$MAIN_SHA" >/dev/null

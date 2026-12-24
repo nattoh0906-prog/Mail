@@ -1,5 +1,51 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-24T05:53:57+00:00",
- "items": []
+ "checked_at": "2026-12-24T22:19:55+00:00",
+ "items": [
+  {
+   "uid": "23647",
+   "folder": "INBOX",
+   "date": "2026-12-24T22:47:33+09:00",
+   "name": "【お客様専用】優待ニュース",
+   "address": "info@elevionyx.com",
+   "subject": "三か月無料トライアルの終了期限が迫っております",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「重要なお知らせ」など 3 種類）",
+    "本文で「ソフトバンク」を名乗っているが送信元が elevionyx.com"
+   ]
+  },
+  {
+   "uid": "23643",
+   "folder": "INBOX",
+   "date": "2026-12-24T15:51:13+09:00",
+   "name": "",
+   "address": "kawashimadenki.1.16@fujiwaraya-ise.jp",
+   "subject": "",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが fujiwaraya-ise.jp から届いている",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（qqrpg.jp）",
+    "あおり文句（「重要なお知らせ」など 2 種類）",
+    "本文で「Amazon」を名乗っているが送信元が fujiwaraya-ise.jp"
+   ]
+  },
+  {
+   "uid": "23646",
+   "folder": "INBOX",
+   "date": "2026-12-24T08:28:52+12:00",
+   "name": "商品お届けセンター",
+   "address": "ibuf6pven@ivotek.com",
+   "subject": "配送情報の更新について",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "配送の連絡を名乗るが送信元が ivotek.com",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  }
+ ]
 }

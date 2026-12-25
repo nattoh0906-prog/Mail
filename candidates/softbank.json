@@ -1,7 +1,80 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-24T22:19:55+00:00",
+ "checked_at": "2026-12-25T22:19:22+00:00",
  "items": [
+  {
+   "uid": "23654",
+   "folder": "INBOX",
+   "date": "2026-12-26T05:43:30+09:00",
+   "name": "",
+   "address": "white-butterfly.0330@city.motomiya.lg.jp",
+   "subject": "",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが city.motomiya.lg.jp から届いている",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（fqsqufy.com）"
+   ]
+  },
+  {
+   "uid": "23653",
+   "folder": "INBOX",
+   "date": "2026-12-25T17:03:42+09:00",
+   "name": "エポスカード",
+   "address": "nattoh@thankslink.co.jp",
+   "subject": "【要確認】エポスカードの利用制限および本人確認のお願い",
+   "score": 9,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "「エポス」を名乗っているが送信元が thankslink.co.jp",
+    "あおり文句（「利用制限」など 5 種類）"
+   ]
+  },
+  {
+   "uid": "23652",
+   "folder": "INBOX",
+   "date": "2026-12-25T15:32:56+09:00",
+   "name": "",
+   "address": "ayuna_park_36@mrc-medical.jp",
+   "subject": "",
+   "score": 8,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "個人名のようなアドレスが mrc-medical.jp から届いている",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（dpwroq.jp）",
+    "あおり文句（「ご利用可能枠」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "23650",
+   "folder": "INBOX",
+   "date": "2026-12-25T10:36:05+09:00",
+   "name": "lCIoud カスタマーサポート",
+   "address": "wilde@higasiginza.co.jp",
+   "subject": "Apple ID に新しいサインインがあります",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が higasiginza.co.jp"
+   ]
+  },
+  {
+   "uid": "23649",
+   "folder": "INBOX",
+   "date": "2026-12-25T01:11:05+00:00",
+   "name": "三井住友カード",
+   "address": "chloe@ieb.jp",
+   "subject": "お支払い金額のお知らせ",
+   "score": 7,
+   "reasons": [
+    "送信元の認証がない（SPF・DKIM なし）",
+    "「三井住友」を名乗っているが送信元が ieb.jp",
+    "返信先が別ドメイン（vpass.ne.jp）",
+    "あおり文句（「重要なお知らせ」など 1 種類）"
+   ]
+  },
   {
    "uid": "23647",
    "folder": "INBOX",

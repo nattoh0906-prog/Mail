@@ -1,7 +1,19 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-25T22:19:22+00:00",
+ "checked_at": "2026-12-26T08:58:13+00:00",
  "items": [
+  {
+   "uid": "23656",
+   "folder": "INBOX",
+   "date": "2026-12-26T14:36:52+09:00",
+   "name": "lCIoud カスタマーサポート",
+   "address": "y-ehara@j-design.co.jp",
+   "subject": "期限までにご確認いただけない場合、iPhoneのバックアップ機能が停止されます",
+   "score": 4,
+   "reasons": [
+    "「Apple」を名乗っているが送信元が j-design.co.jp"
+   ]
+  },
   {
    "uid": "23654",
    "folder": "INBOX",
@@ -15,6 +27,22 @@
     "個人名のようなアドレスが city.motomiya.lg.jp から届いている",
     "件名が空、または意味のない文字だけ",
     "返信先が別ドメイン（fqsqufy.com）"
+   ]
+  },
+  {
+   "uid": "23655",
+   "folder": "INBOX",
+   "date": "2026-12-26T00:09:12+12:00",
+   "name": "発送完了のお知らせ",
+   "address": "z5fxj6n4g6ng2f@suregeek.com",
+   "subject": "A m a z о n配送予定のご案内",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名に「Amazon」があるが送信元が suregeek.com",
+    "「Amazon」の名前を全角や数字で崩して表記",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「再配達」など 1 種類）"
    ]
   },
   {
@@ -73,20 +101,6 @@
     "「三井住友」を名乗っているが送信元が ieb.jp",
     "返信先が別ドメイン（vpass.ne.jp）",
     "あおり文句（「重要なお知らせ」など 1 種類）"
-   ]
-  },
-  {
-   "uid": "23647",
-   "folder": "INBOX",
-   "date": "2026-12-24T22:47:33+09:00",
-   "name": "【お客様専用】優待ニュース",
-   "address": "info@elevionyx.com",
-   "subject": "三か月無料トライアルの終了期限が迫っております",
-   "score": 7,
-   "reasons": [
-    "送信元の認証に失敗（SPF/DKIM）",
-    "あおり文句（「重要なお知らせ」など 3 種類）",
-    "本文で「ソフトバンク」を名乗っているが送信元が elevionyx.com"
    ]
   },
   {

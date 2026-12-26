@@ -1,1 +1,23 @@
-{"provider": "softbank", "checked_at": "2026-12-26T08:58:13+00:00", "items": []}
+{
+ "provider": "softbank",
+ "checked_at": "2026-12-26T22:14:10+00:00",
+ "items": [
+  {
+   "uid": "23657",
+   "folder": "INBOX",
+   "date": "2026-12-27T00:55:51+09:00",
+   "name": "サポートチーム（配送）",
+   "address": "xpume5got6xlf@jobmatch.cn",
+   "subject": "【お届け予定時刻のご案内】配送状況をご確認ください",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」の名前を数字などで崩して表記（a m a z 0 n）",
+    "配送の連絡を名乗るが送信元が jobmatch.cn",
+    "あおり文句（「配達時にご不在」など 2 種類）",
+    "本文で「Amazon」を名乗っているが送信元が jobmatch.cn",
+    "怪しいドメイン（jobmatch.cn）"
+   ]
+  }
+ ]
+}

@@ -1,48 +1,5 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-27T01:08:56+00:00",
- "items": [
-  {
-   "uid": "92884",
-   "folder": "INBOX",
-   "date": "2026-12-27T10:07:47+09:00",
-   "name": "A ‍S I V",
-   "address": "FromVISA@lamb.hnyytiyu.com",
-   "subject": "[spam]【要対応】VISAカードが止‍まる可能‍性｜12/31まで",
-   "score": 14,
-   "reasons": [
-    "サーバーが迷惑メールと判定済み",
-    "件名に「VISA」があるが送信元が lamb.hnyytiyu.com",
-    "「VISA」の名前を全角や数字で崩して表記",
-    "差出人名や件名に見えない文字を混ぜている"
-   ]
-  },
-  {
-   "uid": "92881",
-   "folder": "INBOX",
-   "date": "2026-12-27T09:00:08+09:00",
-   "name": "局務事ンーペンャキ トイサ式公じく宝",
-   "address": "alert@alert.bfwth.com",
-   "subject": "[spam]【ご確認】抽選結果は画面を開いた時点で出ます",
-   "score": 8,
-   "reasons": [
-    "サーバーが迷惑メールと判定済み",
-    "差出人名や件名に見えない文字を混ぜている"
-   ]
-  },
-  {
-   "uid": "92883",
-   "folder": "INBOX",
-   "date": "2026-12-27T08:32:00+08:00",
-   "name": "eオリコ",
-   "address": "abvjm@gahzvz.asia",
-   "subject": "[spam]【eオリコ】銀行振込支払い内容確認のご案内",
-   "score": 11,
-   "reasons": [
-    "サーバーが迷惑メールと判定済み",
-    "「オリコ」を名乗っているが送信元が gahzvz.asia",
-    "怪しいドメイン（gahzvz.asia, tiny.akxjqsy.store）"
-   ]
-  }
- ]
+ "checked_at": "2026-12-27T22:14:33+00:00",
+ "items": []
 }

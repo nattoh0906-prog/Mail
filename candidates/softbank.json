@@ -1,7 +1,56 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-27T01:08:58+00:00",
+ "checked_at": "2026-12-27T22:14:50+00:00",
  "items": [
+  {
+   "uid": "23660",
+   "folder": "INBOX",
+   "date": "2026-12-27T19:47:04+00:00",
+   "name": "三井住友 セキュリティセンター",
+   "address": "DaphneHouston@lqcyhb.com",
+   "subject": "【三井住友カード】カード不正利用防止のための利用制限のお知らせ",
+   "score": 10,
+   "reasons": [
+    "「三井住友」を名乗っているが送信元が lqcyhb.com",
+    "差出人名や件名に見えない文字を混ぜている",
+    "あおり文句（「利用制限」など 3 種類）"
+   ]
+  },
+  {
+   "uid": "23659",
+   "folder": "INBOX",
+   "date": "2026-12-27T14:58:50+09:00",
+   "name": "",
+   "address": "x_x.i.ng@tsushin.do-johodai.ac.jp",
+   "subject": "",
+   "score": 14,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "送信元の認証がない（SPF・DKIM なし）",
+    "個人名のようなアドレスが tsushin.do-johodai.ac.jp から届いている",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（clkvqt.jp）",
+    "あおり文句（「ご利用可能枠」など 1 種類）",
+    "本文で「Amazon」を名乗っているが送信元が tsushin.do-johodai.ac.jp"
+   ]
+  },
+  {
+   "uid": "23658",
+   "folder": "INBOX",
+   "date": "2026-12-27T13:30:00+09:00",
+   "name": "",
+   "address": "shunyuasa0516@antiminss.jp",
+   "subject": "",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが antiminss.jp から届いている",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（pnjpo.jp）",
+    "あおり文句（「ご利用可能枠」など 1 種類）",
+    "本文で「Amazon」を名乗っているが送信元が antiminss.jp"
+   ]
+  },
   {
    "uid": "23657",
    "folder": "INBOX",

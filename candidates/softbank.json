@@ -1,1 +1,22 @@
-{"provider": "softbank", "checked_at": "2026-12-29T05:21:38+00:00", "items": []}
+{
+ "provider": "softbank",
+ "checked_at": "2026-12-29T07:15:35+00:00",
+ "items": [
+  {
+   "uid": "23667",
+   "folder": "INBOX",
+   "date": "2026-12-29T15:08:49+09:00",
+   "name": "",
+   "address": "turbokun-shirius-eve@www-ui.is.s.u-tokyo.ac.jp",
+   "subject": "",
+   "score": 12,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "個人名のようなアドレスが www-ui.is.s.u-tokyo.ac.jp から届いている",
+    "何階層もある使い捨てのような送信元（www-ui.is.s.u-tokyo.ac.jp）",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（rtoktdelc.jp）"
+   ]
+  }
+ ]
+}

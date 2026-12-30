@@ -1,5 +1,117 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-29T22:15:44+00:00",
- "items": []
+ "checked_at": "2026-12-30T23:44:50+00:00",
+ "items": [
+  {
+   "uid": "92915",
+   "folder": "INBOX",
+   "date": "2026-12-31T09:40:04+08:00",
+   "name": "pattie shimon",
+   "address": "djelepovh@jkoi.jp",
+   "subject": "[spam]「仕事ではなく、金曜の楽しみなんです」— 美咲さんのストーリー",
+   "score": 7,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "送信元の認証がない（SPF・DKIM なし）",
+    "あおり文句（「4万円のボーナスを受け取」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "92916",
+   "folder": "INBOX",
+   "date": "2026-12-30T23:37:05+00:00",
+   "name": "Barbara",
+   "address": "kiqlaxquk@maill.clintonemailhearing.com",
+   "subject": "[spam]こんにちは、バーバラより − 温かいメッセージをどうぞ",
+   "score": 6,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "送信元の認証がない（SPF・DKIM なし）"
+   ]
+  },
+  {
+   "uid": "92913",
+   "folder": "INBOX",
+   "date": "2026-12-30T21:58:25+09:00",
+   "name": "東日本旅客鉄道株式会社",
+   "address": "byus@zcorddkcmu.tramtravel.com",
+   "subject": "【お知らせ】ポイントの有効期限について",
+   "score": 8,
+   "reasons": [
+    "「JR東日本」を名乗っているが送信元が zcorddkcmu.tramtravel.com",
+    "でたらめな文字列のドメイン（zcorddkcmu.tramtravel.com）",
+    "あおり文句（「ポイントの有効期限」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "92910",
+   "folder": "INBOX",
+   "date": "2026-12-30T15:51:53+09:00",
+   "name": "イオンカード キャンペーン事務局",
+   "address": "support6d57@lano.ltkql.biz",
+   "subject": "[spam]【イオンカード】USJ キャッシュレス貸切ナイト 2027 ご当選・チケット受取のご案内",
+   "score": 12,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "「イオン」を名乗っているが送信元が lano.ltkql.biz",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「当選」など 1 種類）"
+   ]
+  },
+  {
+   "uid": "92909",
+   "folder": "INBOX",
+   "date": "2026-12-30T13:18:56+08:00",
+   "name": "�ƥ��ե��˩` ��B�����T��",
+   "address": "vyvqtqunb@al.net",
+   "subject": "[spam]Re: 後払い スーパーコピー専門店  安心購入 品質保証",
+   "score": 10,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "送信元の認証がない（SPF・DKIM なし）",
+    "でたらめな文字列のアドレス",
+    "怪しいドメイン（www.topnoobs.store）"
+   ]
+  },
+  {
+   "uid": "92908",
+   "folder": "INBOX",
+   "date": "2026-12-30T12:23:39+09:00",
+   "name": "カブアンド",
+   "address": "noreply@kabuand.com",
+   "subject": "[spam]【クーポン12/31まで🔥】レビューが多い返礼品をチェック👀",
+   "score": 5,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み"
+   ]
+  },
+  {
+   "uid": "92907",
+   "folder": "INBOX",
+   "date": "2026-12-30T09:18:11+09:00",
+   "name": "【 A S I V 】",
+   "address": "SenderByVISA@seed.wuhenjf.com",
+   "subject": "[spam]【 重 要 】VISAカードの確認がま‍だの方はご注意ください",
+   "score": 11,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "件名に「VISA」があるが送信元が seed.wuhenjf.com",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
+   "uid": "92906",
+   "folder": "INBOX",
+   "date": "2026-12-30T07:54:06+09:00",
+   "name": "出荷案内センター",
+   "address": "3ici9si9qw5an@bishkek-airport.com",
+   "subject": "お届けに関するお知らせ",
+   "score": 5,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「再配達」など 1 種類）"
+   ]
+  }
+ ]
 }

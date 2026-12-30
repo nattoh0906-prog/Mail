@@ -1,7 +1,65 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-29T22:16:03+00:00",
+ "checked_at": "2026-12-30T23:45:09+00:00",
  "items": [
+  {
+   "uid": "23672",
+   "folder": "INBOX",
+   "date": "2026-12-31T07:47:08+09:00",
+   "name": "【お客様専用】優待ニュース",
+   "address": "info@ulenvyr.com",
+   "subject": "三か月無料トライアルの終了期限が迫っております",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "あおり文句（「重要なお知らせ」など 3 種類）",
+    "本文で「ソフトバンク」を名乗っているが送信元が ulenvyr.com"
+   ]
+  },
+  {
+   "uid": "23673",
+   "folder": "INBOX",
+   "date": "2026-12-31T07:19:26+08:00",
+   "name": "Amazon",
+   "address": "club@bonusearn.cgsgww.com",
+   "subject": "Amazonお支払い方法を更新してください",
+   "score": 8,
+   "reasons": [
+    "「Amazon」を名乗っているが送信元が bonusearn.cgsgww.com",
+    "でたらめな文字列のドメイン（bonusearn.cgsgww.com）",
+    "あおり文句（「お支払い方法を更新」など 2 種類）"
+   ]
+  },
+  {
+   "uid": "23671",
+   "folder": "INBOX",
+   "date": "2026-12-31T02:26:04+09:00",
+   "name": "lCIoud カスタマーサポート",
+   "address": "j5nqrocr@sencon.jp",
+   "subject": "期限までにご対応いただけない場合、iPhoneのバックアップ機能が停止されます",
+   "score": 7,
+   "reasons": [
+    "送信元の認証に失敗（DMARC）",
+    "「Apple」を名乗っているが送信元が sencon.jp"
+   ]
+  },
+  {
+   "uid": "23670",
+   "folder": "INBOX",
+   "date": "2026-12-30T11:00:21+09:00",
+   "name": "",
+   "address": "fanta1s1e.21_sh00t_@kogire-ren.jp",
+   "subject": "",
+   "score": 13,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "個人名のようなアドレスが kogire-ren.jp から届いている",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（psdrehi.jp）",
+    "あおり文句（「本人確認」など 3 種類）",
+    "本文で「Amazon」を名乗っているが送信元が kogire-ren.jp"
+   ]
+  },
   {
    "uid": "23667",
    "folder": "INBOX",

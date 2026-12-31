@@ -1,7 +1,23 @@
 {
  "provider": "softbank",
- "checked_at": "2026-12-30T23:45:09+00:00",
+ "checked_at": "2026-12-31T03:25:55+00:00",
  "items": [
+  {
+   "uid": "23674",
+   "folder": "INBOX",
+   "date": "2026-12-31T12:00:54+09:00",
+   "name": "お届け窓口担当",
+   "address": "e90aqt8lx4c@wparchitects.com",
+   "subject": "配送情報のご確認について",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "本文で「Amazon」の名前を数字などで崩して表記（a m a z 0 n）",
+    "でたらめな文字列のアドレス",
+    "配送の連絡を名乗るが送信元が wparchitects.com",
+    "あおり文句（「配達時にご不在」など 2 種類）"
+   ]
+  },
   {
    "uid": "23672",
    "folder": "INBOX",
@@ -58,22 +74,6 @@
     "返信先が別ドメイン（psdrehi.jp）",
     "あおり文句（「本人確認」など 3 種類）",
     "本文で「Amazon」を名乗っているが送信元が kogire-ren.jp"
-   ]
-  },
-  {
-   "uid": "23667",
-   "folder": "INBOX",
-   "date": "2026-12-29T15:08:49+09:00",
-   "name": "",
-   "address": "turbokun-shirius-eve@www-ui.is.s.u-tokyo.ac.jp",
-   "subject": "",
-   "score": 12,
-   "reasons": [
-    "送信元の認証に失敗（DMARC）",
-    "個人名のようなアドレスが www-ui.is.s.u-tokyo.ac.jp から届いている",
-    "何階層もある使い捨てのような送信元（www-ui.is.s.u-tokyo.ac.jp）",
-    "件名が空、または意味のない文字だけ",
-    "返信先が別ドメイン（rtoktdelc.jp）"
    ]
   }
  ]

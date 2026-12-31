@@ -1,1 +1,19 @@
-{"provider": "softbank", "checked_at": "2026-12-31T03:25:55+00:00", "items": []}
+{
+ "provider": "softbank",
+ "checked_at": "2026-12-31T22:20:07+00:00",
+ "items": [
+  {
+   "uid": "23675",
+   "folder": "INBOX",
+   "date": "2026-12-31T05:58:14+00:00",
+   "name": "セゾソ カ —ド",
+   "address": "ertghtg@xypdcg.bqivp.com",
+   "subject": "【最終通知】期間限定ポイントがまもなく失効します",
+   "score": 5,
+   "reasons": [
+    "でたらめな文字列のアドレス",
+    "あおり文句（「ポイントは失効」など 3 種類）"
+   ]
+  }
+ ]
+}

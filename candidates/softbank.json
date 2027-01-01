@@ -1,1 +1,22 @@
-{"provider": "softbank", "checked_at": "2027-01-01T04:32:53+00:00", "items": []}
+{
+ "provider": "softbank",
+ "checked_at": "2027-01-01T22:17:25+00:00",
+ "items": [
+  {
+   "uid": "23680",
+   "folder": "INBOX",
+   "date": "2027-01-01T19:42:28+09:00",
+   "name": "",
+   "address": "mocchi-tr13@ginsee.jp",
+   "subject": "",
+   "score": 11,
+   "reasons": [
+    "送信元の認証に失敗（SPF/DKIM）",
+    "件名が空、または意味のない文字だけ",
+    "返信先が別ドメイン（mnvzijhsxr.jp）",
+    "あおり文句（「お荷物を一時保管」など 2 種類）",
+    "本文で「Amazon」を名乗っているが送信元が ginsee.jp"
+   ]
+  }
+ ]
+}

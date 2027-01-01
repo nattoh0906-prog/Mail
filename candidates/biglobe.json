@@ -1,5 +1,63 @@
 {
  "provider": "biglobe",
- "checked_at": "2026-12-31T22:19:49+00:00",
- "items": []
+ "checked_at": "2027-01-01T04:32:57+00:00",
+ "items": [
+  {
+   "uid": "92935",
+   "folder": "INBOX",
+   "date": "2027-01-01T10:58:32+09:00",
+   "name": "カブアンド",
+   "address": "noreply@kabuand.com",
+   "subject": "[spam]🐏 年賀状が届きました 🐏",
+   "score": 5,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み"
+   ]
+  },
+  {
+   "uid": "92934",
+   "folder": "INBOX",
+   "date": "2027-01-01T09:44:03+09:00",
+   "name": "Amazon",
+   "address": "8c6gv3uy@ggnamt.asia",
+   "subject": "[spam]Amazon.co.jp ご注文のキャンセル アカウントが盗まれる危険性があります。",
+   "score": 14,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "「Amazon」を名乗っているが送信元が ggnamt.asia",
+    "あおり文句（「アカウントを凍結」など 3 種類）",
+    "怪しいドメイン（ggnamt.asia）"
+   ]
+  },
+  {
+   "uid": "92933",
+   "folder": "INBOX",
+   "date": "2027-01-01T08:39:28+09:00",
+   "name": "ＡＳＩＶ",
+   "address": "By-VISA@size.wumeige.com",
+   "subject": "[spam]【 要 対 応 】ご登録情‍報の確認と‍書類提出を｜1/31まで",
+   "score": 8,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "差出人名や件名に見えない文字を混ぜている"
+   ]
+  },
+  {
+   "uid": "92932",
+   "folder": "INBOX",
+   "date": "2027-01-01T08:35:45+09:00",
+   "name": "協会けん‍ぽ 被扶養者資格担当",
+   "address": "hpbjt@hpbjt.szhlrlwz.com",
+   "subject": "[spam]【再送】ご家族様の被扶養者資格の確認が必要です",
+   "score": 17,
+   "reasons": [
+    "サーバーが迷惑メールと判定済み",
+    "「協会けんぽ」を名乗っているが送信元が hpbjt.szhlrlwz.com",
+    "差出人名や件名に見えない文字を混ぜている",
+    "でたらめな文字列のドメイン（hpbjt.szhlrlwz.com）",
+    "でたらめな文字列のアドレス",
+    "あおり文句（「確認が必要」など 1 種類）"
+   ]
+  }
+ ]
 }
